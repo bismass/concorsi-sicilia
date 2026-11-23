@@ -1,5 +1,49 @@
 [
  {
+  "prov": "Sicilia",
+  "province": [
+   "Sicilia"
+  ],
+  "ente": "Comune di Salemi",
+  "titolo": "AVVISO DI SELEZIONE PER MOBILITÀ VOLONTARIA ESTERNA, AI SENSI DELL'ART. 30 DEL D.LGS. N. 165/2001, PER LA COPERTURA DI N. 1 POSTO A TEMPO INDETERMINATO E PARZIALE ( 18 ORE SETTIMANALI) DI ISTRUTTORE TECNICO – GEOMETRA (AREA DEGLI ISTRUTTORI – C.C.N.L. FUNZIONI LOCALI)",
+  "profilo": "Tecnico",
+  "studio": "Vari",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-11-23",
+  "scad": "2026-12-23",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=73f646f766fb4d8fabdf9e7c9fd74c87",
+  "categoria": "Avvisi di mobilità",
+  "nota": "",
+  "media": [
+   "2576675e-f3e2-4ad9-8b44-e2cb116727b6"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Sicilia",
+  "province": [
+   "Sicilia"
+  ],
+  "ente": "Azienda Sanitaria Provinciale Ragusa",
+  "titolo": "AVVISO PUBBLICO, PER TITOLI E COLLOQUIO, PER LA FORMULAZIONE DI UNA GRADUATORIA URGENTE PER ASSUNZIONI A TEMPO DETERMINATO DI DIRIGENTE MEDICO DISCIPLINA: GINECOLOGIA ED OSTETRICIA",
+  "profilo": "Sanitario",
+  "studio": "Laurea",
+  "studio_dedotto": false,
+  "posti": 2,
+  "pub": "2026-11-23",
+  "scad": "2026-12-03",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=134dd0fc86b84dd3a668aac02689625c",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "39822b1a-1eab-4343-b184-414b08ba0852"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
   "prov": "Ragusa",
   "province": [
    "Ragusa"

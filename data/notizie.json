@@ -1,5 +1,125 @@
 [
  {
+  "titolo": "PA ancora nel mirino degli hacker: il caso dei 473 account compromessi",
+  "link": "https://lentepubblica.it/pa-digitale/cyberattacchi-pa-account-compromessi-ottobre-2026/",
+  "data": "2026-11-23",
+  "fonte": "Lentepubblica",
+  "estratto": "lentepubblica.it La sicurezza informatica di un Comune può essere compromessa anche senza un attacco diretto ai suoi server. Basta che le credenziali di un dipendente finiscano nelle mani sbagliate…",
+  "categorie": [
+   "Cittadini e Imprese",
+   "PA e Digitale",
+   "ACN"
+  ]
+ },
+ {
+  "titolo": "Smart working, sparisce per 90 minuti: per i giudici la sospensione è legittima",
+  "link": "https://lentepubblica.it/personale-e-previdenza/smart-working-reperibilita-sanzioni/",
+  "data": "2026-11-23",
+  "fonte": "Lentepubblica",
+  "estratto": "lentepubblica.it Lavorare da casa non significa poter interrompere la propria attività senza avvertire il responsabile. La libertà di organizzare tempi e modalità della prestazione, caratteristica…",
+  "categorie": [
+   "Cittadini e Imprese",
+   "Personale e previdenza",
+   "digitalizzazione PA"
+  ]
+ },
+ {
+  "titolo": "Prorogare una gara per aiutare un concorrente non è flessibilità, ma eccesso di potere",
+  "link": "https://lentepubblica.it/cittadini-e-imprese/prorogare-gara-per-aiutare-concorrente/",
+  "data": "2026-11-23",
+  "fonte": "Lentepubblica",
+  "estratto": "lentepubblica.it Nelle gare pubbliche anche poche ore possono fare la differenza. Una pronuncia del TAR Calabria richiama le amministrazioni al rispetto sostanziale della parità di trattamento tra…",
+  "categorie": [
+   "Cittadini e Imprese",
+   "Focus",
+   "appalti"
+  ]
+ },
+ {
+  "titolo": "La ristrutturazione edilizia: dal testo unico del 2001 all’assetto del 2026",
+  "link": "https://lentepubblica.it/cittadini-e-imprese/ristrutturazione-edilizia-testo-unico-del-2001-assetto-del-2026/",
+  "data": "2026-11-23",
+  "fonte": "Lentepubblica",
+  "estratto": "lentepubblica.it Evoluzione, condizioni, limiti, titoli abilitativi e criticità: una panoramica storica completa sulla ristrutturazione edilizia, dal testo unico del 2001 all’assetto del 2026. Focus…",
+  "categorie": [
+   "Cittadini e Imprese",
+   "Focus",
+   "Spalla"
+  ]
+ },
+ {
+  "titolo": "Stipendi NoiPA novembre 2026: perché alcuni dipendenti ricevono meno del previsto",
+  "link": "https://lentepubblica.it/personale-e-previdenza/tipendio-noipa-novembre-2026-accredito/",
+  "data": "2026-11-23",
+  "fonte": "Lentepubblica",
+  "estratto": "lentepubblica.it Stipendi NoiPA novembre 2026 in pagamento oggi, lunedì 23 novembre, per i dipendenti pubblici compresi nell’emissione ordinaria: ma alcuni riceveranno meno soldi. Scopriamo perché…",
+  "categorie": [
+   "Apertura",
+   "Personale e previdenza",
+   "dipendenti pubblici"
+  ]
+ },
+ {
+  "titolo": "Dal Consiglio di Stato ai TAR: l'intelligenza artificiale negli atti degli enti locali e la responsabilità del funzionario",
+  "link": "https://lentepubblica.it/pa-digitale/responsabilita-funzionario-atti-intelligenza-artificiale/",
+  "data": "2026-11-23",
+  "fonte": "Lentepubblica",
+  "estratto": "lentepubblica.it L’impiego dei sistemi di intelligenza artificiale negli uffici comunali è ormai una realtà. Il contributo esamina come l’ordinamento risponda alla domanda che ne deriva, ossia chi…",
+  "categorie": [
+   "Focus",
+   "PA e Digitale",
+   "Spalla"
+  ]
+ },
+ {
+  "titolo": "Asili nido e trasporto disabili, 413 Comuni devono restituire 3,3 milioni",
+  "link": "https://lentepubblica.it/cittadini-e-imprese/fondi-asili-nido-413-comuni-restituzione/",
+  "data": "2026-11-23",
+  "fonte": "Lentepubblica",
+  "estratto": "lentepubblica.it Fondi da restituire per 413 Comuni italiani: il Ministero dell’Interno ha disposto il recupero di quasi 3,3 milioni di euro destinati al potenziamento degli asili nido e del…",
+  "categorie": [
+   "Cittadini e Imprese",
+   "Spalla",
+   "asili nido"
+  ]
+ },
+ {
+  "titolo": "Permessi retribuiti, l'ARAN chiarisce quando il Comune può dire no",
+  "link": "https://lentepubblica.it/personale-e-previdenza/diniego-permessi-personali-enti-locali/",
+  "data": "2026-11-23",
+  "fonte": "Lentepubblica",
+  "estratto": "lentepubblica.it Chiedere qualche ora di assenza per occuparsi di una questione privata non significa dover raccontare al proprio superiore i dettagli della vita personale. Ma neppure avere a…",
+  "categorie": [
+   "Focus",
+   "Personale e previdenza",
+   "Spalla"
+  ]
+ },
+ {
+  "titolo": "Accordo Quadro Consip IaaS e PaaS: come accelerare la trasformazione digitale della PA",
+  "link": "https://www.forumpa.it/pa-digitale/accordo-quadro-consip-iaas-e-paas/",
+  "data": "2026-11-23",
+  "fonte": "FORUM PA",
+  "estratto": "Adottare il cloud permette alla Pubblica Amministrazione di migliorare la sicurezza, la continuità e la capacità di evoluzione dei propri servizi. Il percorso, tuttavia, può essere complesso: occorre…",
+  "categorie": [
+   "PA Digitale",
+   "Consip",
+   "Point of view 2026"
+  ]
+ },
+ {
+  "titolo": "Il patrimonio pubblico da ricomporre: la lezione di Piacenza tra governo della città e transizione energetica",
+  "link": "https://www.forumpa.it/temi-verticali/energia-ambiente/il-patrimonio-pubblico-da-ricomporre-la-lezione-di-piacenza-tra-governo-della-citta-e-transizione-energetica/",
+  "data": "2026-11-23",
+  "fonte": "FORUM PA",
+  "estratto": "Il Comune di Piacenza supera la frammentazione gestionale del patrimonio urbano, unendo efficientamento, digitalizzazione e transizione energetica in una visione sistemica. E lo fa attraverso il…",
+  "categorie": [
+   "Città e Territori",
+   "Energia e Ambiente",
+   "Efficienza Energetica"
+  ]
+ },
+ {
   "titolo": "Circhi senza animali, Viterbo apre la strada al cambiamento",
   "link": "https://lentepubblica.it/cittadini-e-imprese/circhi-senza-animali-viterbo/",
   "data": "2026-11-22",
