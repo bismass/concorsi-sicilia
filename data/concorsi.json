@@ -1,5 +1,115 @@
 [
  {
+  "prov": "Enna",
+  "province": [
+   "Enna"
+  ],
+  "ente": "Comune di Enna - Risorse finanziarie e programmazione economica",
+  "titolo": "Bando di concorso pubblico per il reclutamento e l’assunzione di n. 1 unità di personale a tempo indeterminato e pieno, da inquadrare nell’area dei Funzionari e delle Elevate Qualificazioni di cui al CCNL 16.11.2022, avente il profilo professionale di “Funzionario Amministrativo”.",
+  "profilo": "Amministrativo",
+  "studio": "Laurea",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-11-24",
+  "scad": "2026-12-24",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=8453c76b88124bf18a139d722efc3da8",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "6d16d062-8fcb-4b52-8cc1-a2b9e52824c0"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Enna",
+  "province": [
+   "Enna"
+  ],
+  "ente": "Comune di Enna - Risorse finanziarie e programmazione economica",
+  "titolo": "Bando di concorso pubblico per il reclutamento e l’assunzione di n. 1 unità di personale a tempo indeterminato e pieno, da inquadrare nell’area dei Funzionari e delle Elevate Qualificazioni di cui al CCNL 16.11.2022, avente il profilo professionale di “Funzionario Contabile”.",
+  "profilo": "Contabile",
+  "studio": "Laurea",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-11-24",
+  "scad": "2026-12-24",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=6f4e7b6a0e5d4152b5d41c0908bc8ef9",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "8596080a-3eb5-4f5d-ab91-4db2ad286cf3"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Palermo",
+  "province": [
+   "Palermo"
+  ],
+  "ente": "Universita' degli Studi di Palermo",
+  "titolo": "D.D.G. n. 12776/2026-Procedura selettiva per titoli ed esami, n. 1 posto di Tecnologo a tempo pieno e determinato per la durata di 24 mesi, posizione economica EP1, da destinare al Dipartimenti di Scienze della Terra e del Mare (DiSTeM).",
+  "profilo": "Contabile",
+  "studio": "Vari",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-11-24",
+  "scad": "2026-12-09",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=3997b5b28c424d9fb3430133566d395f",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "24107e37-cfdc-44bf-bc80-2b1dc253caac"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Palermo",
+  "province": [
+   "Palermo"
+  ],
+  "ente": "Comune di Pollina",
+  "titolo": "AVVISO DI SELEZIONE TRAMITE MANIFESTAZIONE DI INTERESSE PER IDONEI IN GRADUATORIE DI CONCORSI PUBBLICI ESPLETATI DA ALTRI ENTI DEL COMPARTO FUNZIONI LOCALI PER LA COPERTURA DI N.1 POSTO CON CONTRATTO DI LAVORO A TEMPO PARZIALE ED INDETERMINATO PER IL PROFILO DI FUNZIONARIO DIRETTIVO TECNICO, AREA FUNZIONARI ED EQ (EX CAT. D) C.C.N.L. FUNZIONI LOCALI",
+  "profilo": "Tecnico",
+  "studio": "Laurea",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-11-24",
+  "scad": "2026-12-14",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=6e361c7e1d34440b9e24f81afd59034d",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "2e2d9ad1-2d65-4e8d-8b97-67d89ac75f70"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Sicilia",
+  "province": [
+   "Sicilia"
+  ],
+  "ente": "Azienda Sanitaria Provinciale Ragusa",
+  "titolo": "Avviso pubblico per la selezione, per titoli e colloquio, per la formulazione di una graduatoria per il conferimento di un incarico di lavoro autonomo libero professionale, ai sensi dell’art. 7, comma 6 del D.lgs. n. 165/2001, a n. 1 TSRM a - progetto “Contributo allo sviluppo di una Breast Unit e potenziamento delle attività di laboratorio di biologia molecolare” e “Percorso Diagnostico terapeutico assistenziale per pazienti con diagnosi di CA mammella nella provincia di Ragusa”",
+  "profilo": "Sanitario",
+  "studio": "Vari",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-11-24",
+  "scad": "2026-12-14",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=2a45865a11d64cba8f205a6ab026cda3",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "c6223f14-545f-42f9-b113-750096e8ee5d"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
   "prov": "Sicilia",
   "province": [
    "Sicilia"
@@ -41,6 +151,110 @@
    "39822b1a-1eab-4343-b184-414b08ba0852"
   ],
   "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Caltanissetta",
+  "province": [
+   "Caltanissetta"
+  ],
+  "ente": "Libero Consorzio Comunale di Caltanissetta",
+  "titolo": "INTERPELLO INTERNO RISERVATO AL PERSONALE DIPENDENTE DEL LIBERO CONSORZIO COMUNALE DI CALTANISSETTA PER IL CONFERIMENTO DI INCARICO A TEMPO PIENO E DETERMINATO PER UN PERIODO PARI ALLA DURATA DEL MANDATO DEL PRESIDENTE PER N. 1 (UNO) INCARICO DI DIRIGENTE CON PROFILO AMMINISTRATIVO CONTABILE, EX ART. 110, c. 1, DEL D. LGS. n° 267/2000 (T.U.E.L.) DA DESTINARE AL SETTORE I AFFARI GENERALI.",
+  "profilo": "Contabile",
+  "studio": "Laurea",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-11-23",
+  "scad": "2026-12-09",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=73ba2fc779594c90b8eeeeb90d823ecc",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "1ca02c60-8d31-4d60-b82c-3d02fd22d14a"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Palermo",
+  "province": [
+   "Palermo"
+  ],
+  "ente": "Comune di Ustica",
+  "titolo": "AVVISO DI SELEZIONE PUBBLICA PER IL CONFERIMENTO DI UN INCARICO DI ISTRUTTORE DIRETTIVO TECNICO (AREA DEI FUNZIONARI E DELL’ELEVATA QUALIFICAZIONE), EXTRA DOTAZIONE ORGANICA, MEDIANTE STIPULA DI CONTRATTO A TEMPO PIENO E DETERMINATO PER MESI 18 (DICIOTTO), AI SENSI DELL’ART. 110, COMMA 2, DEL D.LGS. 267/2000.",
+  "profilo": "Tecnico",
+  "studio": "Laurea",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-11-23",
+  "scad": "2026-12-09",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=66250820479b43d3a4745f4010ce2c14",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "e2f2fbdc-b237-459f-8ad6-540265565451"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Trapani",
+  "province": [
+   "Trapani"
+  ],
+  "ente": "LIBERO CONSORZIO COMUNALE DI TRAPANI",
+  "titolo": "LIBERO CONSORZIO COMUNALE DI TRAPANI",
+  "profilo": "Tecnico",
+  "studio": "Laurea",
+  "studio_dedotto": true,
+  "posti": 1,
+  "pub": "2026-11-23",
+  "scad": "2026-12-03",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=c543883e7c7f41dca7e6f6a88f36cd44",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [],
+  "studio_fonte": "nessun PDF allegato",
+  "analisi": 2
+ },
+ {
+  "prov": "Trapani",
+  "province": [
+   "Trapani"
+  ],
+  "ente": "LIBERO CONSORZIO COMUNALE DI TRAPANI",
+  "titolo": "LIBERO CONSORZIO COMUNALE DI TRAPANI",
+  "profilo": "Contabile",
+  "studio": "Laurea",
+  "studio_dedotto": true,
+  "posti": 1,
+  "pub": "2026-11-23",
+  "scad": "2026-12-03",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d6428c4bc1304594b5839bd045dfab75",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [],
+  "studio_fonte": "nessun PDF allegato",
+  "analisi": 2
+ },
+ {
+  "prov": "Trapani",
+  "province": [
+   "Trapani"
+  ],
+  "ente": "LIBERO CONSORZIO COMUNALE DI TRAPANI",
+  "titolo": "LIBERO CONSORZIO COMUNALE DI TRAPANI",
+  "profilo": "Contabile",
+  "studio": "Laurea",
+  "studio_dedotto": true,
+  "posti": 1,
+  "pub": "2026-11-23",
+  "scad": "2026-12-03",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=15b55eee08fe49e394543280ad9b1a57",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [],
+  "studio_fonte": "nessun PDF allegato",
   "analisi": 2
  },
  {
@@ -2566,7 +2780,9 @@
   "nota": "",
   "media": [
    "3d6533aa-1718-4642-8558-2940dc7bd1c6"
-  ]
+  ],
+  "studio_fonte": "bando PDF (senza testo: scansione?)",
+  "analisi": 2
  },
  {
   "prov": "Messina",
