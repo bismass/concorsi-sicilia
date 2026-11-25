@@ -1,5 +1,89 @@
 [
  {
+  "prov": "Sicilia",
+  "province": [
+   "Sicilia"
+  ],
+  "ente": "Corte dei Conti",
+  "titolo": "CONCORSO “EPCDC - INTERNI” - N. 30 UNITA’ DI PERSONALE NON DIRIGENZIALE APPARTENENTE ALL’AREA DELLE ELEVATE PROFESSIONALITA’ DELLA CORTE DEI CONTI",
+  "profilo": "Contabile",
+  "studio": "Non indicato",
+  "studio_dedotto": false,
+  "posti": 30,
+  "pub": "2026-11-25",
+  "scad": "2026-12-28",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=53bb89a2abc1453382b6df96218a8436",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [],
+  "studio_fonte": "nessun PDF allegato",
+  "analisi": 2
+ },
+ {
+  "prov": "Catania",
+  "province": [
+   "Catania"
+  ],
+  "ente": "Istituto Nazionale di Fisica Nucleare",
+  "titolo": "Avviso di procedura comparativa ai sensi dell’art. 7 comma 6 del decreto legislativo 30 marzo 2001, n. 165 per il conferimento di incarichi di lavoro autonomo occasionale presso le Strutture INFN",
+  "profilo": "Amministrativo",
+  "studio": "Laurea",
+  "studio_dedotto": false,
+  "posti": 54,
+  "pub": "2026-11-25",
+  "scad": "2026-12-10",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=542633e8ff2c4b5a85b665b3f843418d",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "93cd4bc5-d414-43a4-8021-3eb39b5134bd"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Catania",
+  "province": [
+   "Catania"
+  ],
+  "ente": "Azienda Sanitaria Provinciale Catania",
+  "titolo": "Avviso procedura selettiva pubblica finalizzata all'acquisizione di manifestazioni di interesse per la nomina dell'OIV dell'ASP di Catania in forma collegiale",
+  "profilo": "Vari profili",
+  "studio": "Non indicato",
+  "studio_dedotto": false,
+  "posti": 3,
+  "pub": "2026-11-25",
+  "scad": "2026-12-06",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=bd8e8534a6774932a3ab3e1eeec00b58",
+  "categoria": "Avviso OIV ",
+  "nota": "",
+  "media": [],
+  "studio_fonte": "nessun PDF allegato",
+  "analisi": 2
+ },
+ {
+  "prov": "Sicilia",
+  "province": [
+   "Sicilia"
+  ],
+  "ente": "Istituto di Alta Formazione Artistica e Musicale",
+  "titolo": "BANDO PER LA STABILIZZAZIONE DEL PERSONALE IN SERVIZIO PRESSO Il CONSERVATORIO V. BELLINI DI CATANIA CON CONTRATTO A TEMPO DETERMINATO CHE ABBIA MATURATO ALMENO 24 MESI",
+  "profilo": "Amministrativo",
+  "studio": "Diploma",
+  "studio_dedotto": false,
+  "posti": 2,
+  "pub": "2026-11-25",
+  "scad": "2026-12-05",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=e1a5330a207c473ba86252e4e6f14d2e",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "eb7cc3d2-5b08-457b-b8d2-e674d32508e9"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
   "prov": "Enna",
   "province": [
    "Enna"
@@ -105,6 +189,50 @@
   "nota": "",
   "media": [
    "c6223f14-545f-42f9-b113-750096e8ee5d"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Caltanissetta",
+  "province": [
+   "Caltanissetta"
+  ],
+  "ente": "Libero Consorzio Comunale di Caltanissetta",
+  "titolo": "Avviso pubblico per la manifestazione di interesse alla nomina di componente esterno nella commissione esaminatrice per l’interpello interno riservato al personale dipendente Libero consorzio comunale di Caltanissetta di un posto di dirigente amministrativo contabile ex art 110 co.1 Tuel, da destinare al Settore I Affari generali.",
+  "profilo": "Contabile",
+  "studio": "Laurea",
+  "studio_dedotto": true,
+  "posti": 2,
+  "pub": "2026-11-24",
+  "scad": "2026-12-05",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=6a4f1869a64a46e98669fdf338e892fd",
+  "categoria": "Selezione Professionisti ed Esperti",
+  "nota": "",
+  "media": [
+   "9b7c616f-76bd-4d46-b2ce-9e3c120e3b1a"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Palermo",
+  "province": [
+   "Palermo"
+  ],
+  "ente": "Comune di Ustica",
+  "titolo": "CONCORSO PUBBLICO, PER SOLA PROVA SCRITTA, FINALIZZATO ALL’ASSUNZIONE CON CONTRATTO DI LAVORO SUBORDINATO A TEMPO DETERMINATO E PIENO, DELLA DURATA DI 18 (DICIOTTO) MESI, DI N. 1 (UNA) UNITÀ CON PROFILO PROFESSIONALE DI “ISTRUTTORE DI VIGILANZA”, INQUADRATA NELL’AREA DEGLI ISTRUTTORI",
+  "profilo": "Amministrativo",
+  "studio": "Diploma",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-11-24",
+  "scad": "2026-12-09",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9afcfa3148ac40458efe59f5c9924491",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "4b3aab87-a320-4231-91a7-d2ee4c131541"
   ],
   "studio_fonte": "bando PDF",
   "analisi": 2
