@@ -1,5 +1,49 @@
 [
  {
+  "prov": "Catania",
+  "province": [
+   "Catania"
+  ],
+  "ente": "Comune di Randazzo",
+  "titolo": "AVVISO PUBBLICO PER LA SELEZIONE DI N. 2 ISTRUTTORI AMMINISTRATIVI CON CONTRATTO A TEMPO DETERMINATO, PER LA REALIZZAZIONE DELLE AZIONI DI “SEGRETARIATO SOCIALE”, DA FINANZIARE CON I FONDI PAL 2019/2020 (Piano di Attuazione Locale).",
+  "profilo": "Amministrativo",
+  "studio": "Diploma",
+  "studio_dedotto": false,
+  "posti": 2,
+  "pub": "2026-11-26",
+  "scad": "2026-12-26",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=41df34f3f977442e9c4e657102791c61",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "0c2270f2-b378-45b1-a467-b220b98a9c27"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Catania",
+  "province": [
+   "Catania"
+  ],
+  "ente": "Comune di Randazzo",
+  "titolo": "AVVISO PUBBLICO PER LA SELEZIONE DI N. 2 ASSISTENTI SOCIALI CON CONTRATTO A TEMPO DETERMINATO, PER LA REALIZZAZIONE DELL’AZIONE N.1 “INTERVENTI DI POTENZIAMENTO DEL SERVIZIO SOCIALE PROFESSIONALE” DA FINANZIARE CON I FONDI PAL 2019/2020 (Piano di Attuazione Locale).",
+  "profilo": "Vari profili",
+  "studio": "Vari",
+  "studio_dedotto": false,
+  "posti": 2,
+  "pub": "2026-11-26",
+  "scad": "2026-12-26",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9bf59bcb6bf940f9b1756530fab0c30b",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "42064e06-4482-4fa4-b2c2-c0a79ffd182a"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
   "prov": "Sicilia",
   "province": [
    "Sicilia"
