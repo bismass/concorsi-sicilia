@@ -44,6 +44,50 @@
   "analisi": 2
  },
  {
+  "prov": "Caltanissetta",
+  "province": [
+   "Caltanissetta"
+  ],
+  "ente": "Istituto Superiore di Studi Musicali Vincenzo Bellini di Caltanissetta",
+  "titolo": "CONCORSO PER TITOLI ED ESAMI PER IL RECLUTAMENTO A TEMPO PIENO ED INDETERMINATO DI UN FUNZIONARIO TECNICO INFORMATICO",
+  "profilo": "Tecnico",
+  "studio": "Laurea",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-11-26",
+  "scad": "2026-12-31",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=7dccec8699b74f95bb78089e489b461e",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "19742367-0f70-47c6-9f2b-071c537ecc6b"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Trapani",
+  "province": [
+   "Trapani"
+  ],
+  "ente": "Conservatorio di Musica Antonio Scontrino di Trapani",
+  "titolo": "PROCEDURA COMPARATIVA PER TITOLI E COLLOQUIO PER LA PROGRESSIONE VERTICALE INTERNA FINALIZZATA AL RECLUTAMENTO DI N. 1 UNITÀ DI PERSONALE APPARTENENTE AL PROFILO PROFESSIONALE DI FUNZIONARIO AMMINISTRATIVO GESTIONALE A TEMPO PIENO E INDETERMINATO - AREA III, C.C.N.L. COMPARTO ISTRUZIONE E RICERCA-SEZ. AFAM, RISERVATA AI DIPENDENTI CON CONTRATTO INDIVIDUALE DI LAVORO A TEMPO INDETERMINATO NEL PROFILO DI ASSISTENTE - AREA II, IN SERVIZIO PRESSO IL CONSERVATORIO DI MUSICA DI TRAPANI “A. SCONTRINO”",
+  "profilo": "Amministrativo",
+  "studio": "Vari",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-11-26",
+  "scad": "2026-12-28",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9a76ba5529ed4781a19cfc1f827070f4",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "f6414eda-b9a4-40f0-bd4b-f1e250bb646b"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
   "prov": "Sicilia",
   "province": [
    "Sicilia"
