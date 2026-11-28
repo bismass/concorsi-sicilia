@@ -1,5 +1,53 @@
 [
  {
+  "titolo": "Whistleblowing, la ritorsione costa cara: multa al Segretario Generale",
+  "link": "https://lentepubblica.it/personale-e-previdenza/whistleblowing-la-ritorsione-costa-cara-multa-al-segretario-generale/",
+  "data": "2026-11-28",
+  "fonte": "Lentepubblica",
+  "estratto": "lentepubblica.it Whistleblowing, sanzioni disciplinari contro un dipendente comunale: Anac multa il Segretario Generale di un Comune. Una sanzione amministrativa da 10.000 euro è stata inflitta…",
+  "categorie": [
+   "Personale e previdenza",
+   "Spalla",
+   "ANAC"
+  ]
+ },
+ {
+  "titolo": "La prima casa non è pignorabile: lo sostiene la Cassazione",
+  "link": "https://lentepubblica.it/cittadini-e-imprese/prima-casa-non-e-pignorabile-cassazione/",
+  "data": "2026-11-28",
+  "fonte": "Lentepubblica",
+  "estratto": "lentepubblica.it Con l’ordinanza n. 32759 del 16 dicembre 2024, la Corte di Cassazione ha ribadito un principio fondamentale: la prima casa non può essere pignorabile, tutelati i proprietari. La…",
+  "categorie": [
+   "Cittadini e Imprese",
+   "Spalla",
+   "cassazione"
+  ]
+ },
+ {
+  "titolo": "Indennità di turno per i dipendenti pubblici anche nelle giornate di ferie",
+  "link": "https://lentepubblica.it/personale-e-previdenza/indennita-turno-dipendenti-pubblici-ferie/",
+  "data": "2026-11-28",
+  "fonte": "Lentepubblica",
+  "estratto": "lentepubblica.it L’indennità di turno dei dipendenti pubblici va riconosciuta anche durante le ferie: la Cassazione fa chiarezza all’interno di una sua recente sentenza. Un nuovo pronunciamento della…",
+  "categorie": [
+   "Personale e previdenza",
+   "Spalla",
+   "cassazione"
+  ]
+ },
+ {
+  "titolo": "Pause sul lavoro e buoni pasto: l’Aran chiarisce i limiti per i dipendenti pubblici",
+  "link": "https://lentepubblica.it/personale-e-previdenza/pause-lavoro-buoni-pasto-aran-dipendenti-pubblici/",
+  "data": "2026-11-28",
+  "fonte": "Lentepubblica",
+  "estratto": "lentepubblica.it L’Agenzia per la Rappresentanza Negoziale delle Pubbliche Amministrazioni (Aran) ha recentemente chiarito un punto cruciale in materia di pause sul lavoro e diritto ai buoni pasto…",
+  "categorie": [
+   "Personale e previdenza",
+   "Spalla",
+   "ARAN"
+  ]
+ },
+ {
   "titolo": "Assemblea ANCI 2026, il paradosso del PNRR nei Comuni",
   "link": "https://lentepubblica.it/cittadini-e-imprese/assemblea-anci-2026-il-paradosso-del-pnrr-nei-comuni/",
   "data": "2026-11-27",
@@ -120,7 +168,7 @@
   ]
  },
  {
-  "titolo": "FORUM PA Play: Oltre l’alfabeto dei fondi: il Molise laboratorio di ascolto e di “visione in lungo”",
+  "titolo": "FORUM PA Play. Oltre l’alfabeto dei fondi: il Molise laboratorio di ascolto e di “visione in lungo”",
   "link": "https://www.forumpa.it/programmazione-europea/forum-pa-play-oltre-lalfabeto-dei-fondi-il-molise-laboratorio-di-ascolto-e-di-visione-in-lungo/",
   "data": "2026-11-27",
   "fonte": "FORUM PA",
@@ -177,6 +225,30 @@
    "PA Digitale",
    "Competenze Digitali",
    "Infrastruttura It"
+  ]
+ },
+ {
+  "titolo": "Channel manager per affitti brevi: guida per piccoli proprietari",
+  "link": "https://lentepubblica.it/cittadini-e-imprese/channel-manager-affitti-brevi/",
+  "data": "2026-11-27",
+  "fonte": "Lentepubblica",
+  "estratto": "lentepubblica.it Se affitti una seconda casa o un appartamento libero a turisti, prima o poi ti capita di ricevere due richieste per le stesse notti su portali diversi. Un channel manager per affitti…",
+  "categorie": [
+   "Cittadini e Imprese",
+   "affitti",
+   "affitti brevi"
+  ]
+ },
+ {
+  "titolo": "Bandi e dati camera di commercio: come ti aiuta Claude a ottenere informazioni e molto altro",
+  "link": "https://lentepubblica.it/cittadini-e-imprese/bandi-e-dati-camera-di-commercio-come-ti-aiuta-claude-a-ottenere-informazioni-e-molto-altro/",
+  "data": "2026-11-27",
+  "fonte": "Lentepubblica",
+  "estratto": "lentepubblica.it I bandi della Camera di commercio e i dati camerali di un cliente o di un fornitore. Sono due ricerche che una piccola impresa fa spesso, ognuna su un portale diverso e con un…",
+  "categorie": [
+   "Cittadini e Imprese",
+   "bandi",
+   "bandi aziendali"
   ]
  },
  {
@@ -362,7 +434,7 @@
   "link": "https://www.forumpa.it/riforma-pa/competenze/tr-a-in-lab-un-progetto-per-costruire-il-futuro-della-pubblica-amministrazione/",
   "data": "2026-11-25",
   "fonte": "FORUM PA",
-  "estratto": "La digitalizzazione dei processi non basta senza un reale aggiornamento delle competenze di chi li guida. Con Tr.A.In Lab, la Provincia autonoma di Trento supera la formazione tradizionale e crea una…",
+  "estratto": "Con Tr.A.In Lab, la Provincia autonoma di Trento supera la formazione tradizionale e crea una 'palestra' su misura per mappare, sviluppare e certificare le competenze trasversali dei dipendenti. Un…",
   "categorie": [
    "Competenze",
    "Riforma PA",
@@ -374,7 +446,7 @@
   "link": "https://www.forumpa.it/pa-digitale/lintelligenza-civica-come-infrastruttura-pubblica-lesperienza-di-iopartecipa/",
   "data": "2026-11-25",
   "fonte": "FORUM PA",
-  "estratto": "Cosa si impara portando la collaborazione quotidiana tra cittadini e amministrazione dentro un Comune? Che si può trasformare la partecipazione dei cittadini in uno strumento operativo per la…",
+  "estratto": "Cosa si impara portando la collaborazione quotidiana tra cittadini e amministrazione dentro un Comune? Che si può trasformare la partecipazione in uno strumento operativo per la gestione e il…",
   "categorie": [
    "PA Digitale",
    "forumpa2026",
@@ -494,7 +566,7 @@
   "link": "https://www.forumpa.it/riforma-pa/gardiens-ou-passeurs-la-pa-che-trasforma-le-regole-in-passaggi/",
   "data": "2026-11-24",
   "fonte": "FORUM PA",
-  "estratto": "Per un’amministrazione che non si limiti a custodire procedure, ma accompagni persone, diritti e soluzioni attraverso la complessità – e faccia della generazione PNRR una capacità diffusa",
+  "estratto": "Per un’amministrazione che non si limiti a custodire procedure, ma accompagni persone, diritti e soluzioni attraverso la complessità e faccia della generazione PNRR una capacità diffusa",
   "categorie": [
    "Riforma PA",
    "Innovazione Istituzionale",
