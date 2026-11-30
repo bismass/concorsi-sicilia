@@ -1,5 +1,49 @@
 [
  {
+  "prov": "Palermo",
+  "province": [
+   "Palermo"
+  ],
+  "ente": "Conservatorio di Musica di Stato Alessandro Scarlatti",
+  "titolo": "BANDO RECLUTAMENTO a T.I. n. 5 posti appartenenti al profilo professionale Area Funzionari",
+  "profilo": "Amministrativo",
+  "studio": "Laurea",
+  "studio_dedotto": false,
+  "posti": 5,
+  "pub": "2026-11-30",
+  "scad": "2026-12-30",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=ba3a186b1ede4dc6947043d586ee3e02",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "d08efeb6-2e76-4ad7-b8ed-1017091237ad"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Sicilia",
+  "province": [
+   "Sicilia"
+  ],
+  "ente": "Azienda Sanitaria Provinciale Ragusa",
+  "titolo": "Avviso pubblico, per titoli e colloquio, per la formulazione di una graduatoria urgente per assunzioni a tempo determinato di Dirigente Medico disciplina Oftalmologia",
+  "profilo": "Sanitario",
+  "studio": "Laurea",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-11-30",
+  "scad": "2026-12-10",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=924bf59ab80d4303a4034caf2d64d9a3",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "9774dc52-8f3c-4086-9c10-5436a9fff7a2"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
   "prov": "Catania",
   "province": [
    "Catania"
@@ -163,7 +207,7 @@
   "studio_dedotto": false,
   "posti": 3,
   "pub": "2026-11-25",
-  "scad": "2026-12-06",
+  "scad": "2026-11-30",
   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=bd8e8534a6774932a3ab3e1eeec00b58",
   "categoria": "Avviso OIV ",
   "nota": "",
