@@ -62,6 +62,31 @@ MESI = {m: i + 1 for i, m in enumerate(
     "gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre".split())}
 
 
+REGIONI_K = {"abruzzo", "basilicata", "calabria", "campania", "emiliaromagna", "friuliveneziagiulia", "lazio", "liguria", "lombardia",
+             "marche", "molise", "piemonte", "puglia", "sardegna", "sicilia", "toscana", "trentinoaltoadige", "umbria", "valledaosta", "veneto"}
+# Capoluoghi NON siciliani: se compaiono nel nome dell'ente (es. "Conservatorio … di Cosenza") il bando non è in Sicilia.
+FUORI_SICILIA = """Alessandria|Ancona|Aosta|Arezzo|Ascoli Piceno|Asti|Avellino|Bari|Barletta|Belluno|Benevento|Bergamo|Biella|Bologna|Bolzano|Brescia|Brindisi|
+Cagliari|Campobasso|Caserta|Catanzaro|Chieti|Como|Cosenza|Cremona|Crotone|Cuneo|Ferrara|Firenze|Foggia|Forlì|Frosinone|Genova|Gorizia|Imperia|Isernia|
+La Spezia|L'Aquila|Latina|Lecce|Lecco|Livorno|Lodi|Lucca|Macerata|Mantova|Matera|Milano|Modena|Monza|Napoli|Novara|Nuoro|Oristano|Padova|Parma|Pavia|
+Perugia|Pesaro|Pescara|Piacenza|Pisa|Pistoia|Pordenone|Potenza|Prato|Ravenna|Reggio Calabria|Reggio Emilia|Rieti|Rimini|Roma|Rovigo|Salerno|Sassari|
+Savona|Siena|Sondrio|Taranto|Teramo|Terni|Torino|Trento|Treviso|Trieste|Udine|Varese|Venezia|Verbania|Vercelli|Verona|Vibo Valentia|Vicenza|Viterbo"""
+FUORI_SICILIA = [x.strip() for x in FUORI_SICILIA.replace("\n", "").split("|") if x.strip()]
+
+
+def regioni_da_sedi(sedi):
+    out = []
+    for x in sedi:
+        k = re.sub(r"[^a-z]", "", norm(x))
+        if k in REGIONI_K or k.startswith("trentino") or k.startswith("valledaosta"):
+            out.append(x)
+    return out
+
+
+def ente_fuori(ente):
+    n = norm(ente)
+    return any(re.search(r"(?<![a-z])" + re.escape(norm(c)) + r"(?![a-z])", n) for c in FUORI_SICILIA)
+
+
 def richiedi(metodo, url, tentativi=5, **kw):
     """Richiesta con nuovi tentativi: una rete che cade per qualche minuto non deve far perdere il lavoro."""
     for t in range(tentativi):
@@ -279,8 +304,11 @@ def da_portale(it):
         d = deduci_studio(titolo + " " + figura)
         if d:
             studio, dedotto = d, True
+    ente = ", ".join(it.get("entiRiferimento") or []) or "Ente non indicato"
+    regioni = regioni_da_sedi(sedi)
+    fuori = any(re.sub(r"[^a-z]", "", norm(r)) != "sicilia" for r in regioni) or ente_fuori(ente)
     return {
-        "prov": prov, "province": province or [REGIONE], "ente": ", ".join(it.get("entiRiferimento") or []) or "Ente non indicato",
+        "prov": prov, "province": province or [REGIONE], "ente": ente, "regioni": regioni, "fuori_sicilia": fuori,
         "titolo": titolo, "profilo": profilo,
         "studio": studio, "studio_dedotto": dedotto, "posti": it.get("numPosti"),
         "pub": pub, "scad": scad, "url": DETTAGLIO + str(it.get("id")),
@@ -637,6 +665,14 @@ def selftest():
     assert studio_da_bando("Requisiti di ammissione: diploma di scuola secondaria di secondo grado") == "Diploma"
     assert studio_da_bando("Valutazione dei titoli: dottorato di ricerca punti 5, diploma di specializzazione punti 3") == "Non indicato"
     assert studio_da_bando("Possono partecipare coloro in possesso di laurea oppure del diploma di maturità") == "Vari"
+    assert ente_fuori("Conservatorio di Musica 'Stanislao Giacomantonio' di Cosenza") and ente_fuori("Comune di Reggio Calabria")
+    assert all(len(c) >= 4 for c in FUORI_SICILIA) and "La" not in FUORI_SICILIA and "La Spezia" in FUORI_SICILIA
+    assert not ente_fuori("Istituto per la formazione e la ricerca") and not ente_fuori("Regione Siciliana - Dipartimento della Funzione Pubblica")
+    assert ente_fuori("Provincia di Vibo Valentia") and ente_fuori("Università di Roma La Sapienza")
+    assert not ente_fuori("Comune di Paternò") and not ente_fuori("Città Metropolitana di Catania") and not ente_fuori("Università di Palermo")
+    assert da_portale({**ex, "sedi": ["Calabria", "Cosenza", "Sicilia", "Catania"]})["fuori_sicilia"] is True
+    assert da_portale({**ex, "sedi": ["Sicilia", "Catania"]})["fuori_sicilia"] is False
+    assert da_portale({**ex, "sedi": ["Sicilia", "Catania"], "entiRiferimento": ["Conservatorio di Cosenza"]})["fuori_sicilia"] is True
     print("selftest OK")
 
 

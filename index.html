@@ -89,6 +89,15 @@ h1{font-weight:700;font-size:1.75rem}
 .b.nuovo{color:var(--ac);font-weight:700}
 .tl{color:var(--tx);text-decoration:none;font:inherit}.tl:hover{color:var(--ac);text-decoration:underline}
 .ex{margin:8px 0 6px;font:14px/1.5 system-ui,sans-serif;color:var(--mu)}
+.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;align-items:end;max-width:none;margin-bottom:12px}
+.f{display:flex;flex-direction:column;gap:5px;min-width:0}
+.f>span{font:600 11px system-ui,sans-serif!important;color:var(--mu);text-transform:uppercase;letter-spacing:.06em}
+.f select,.f input{width:100%;min-width:0;flex:none;text-overflow:ellipsis;font-size:14px}
+.tools .btn{width:100%}
+.chk{display:flex;align-items:center;gap:8px;margin:0 0 14px;font:13px system-ui,sans-serif!important;color:var(--mu);cursor:pointer}
+.chk input{flex:none;min-width:0;width:auto}
+.chip.warn{color:var(--wa)}
+.hd{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
 </style>
 </head>
 <body>
@@ -96,8 +105,7 @@ h1{font-weight:700;font-size:1.75rem}
 <div class="app">
 <aside id="sb"></aside>
 <main>
-<h1 id="t"></h1>
-<p class="sb" id="s"></p>
+<div class="hd"><div><h1 id="t"></h1><p class="sb" id="s"></p></div><button id="hm" class="btn"></button></div>
 <div id="v"></div>
 </main>
 </div>
@@ -114,7 +122,9 @@ const $=id=>document.getElementById(id);
 try{const t=localStorage.getItem("tema");if(t)document.documentElement.dataset.theme=t}catch(e){}
 const tema=()=>document.documentElement.dataset.theme||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");
 function setTema(t){document.documentElement.dataset.theme=t;try{localStorage.setItem("tema",t)}catch(e){}}
-let st={prov:"Sicilia",view:"attivi",q:"",ente:"",prof:"",studio:"",ord:"auto",w:"",anno:oggi.getFullYear(),demo:false};
+let st={prov:"Sicilia",view:"attivi",q:"",ente:"",prof:"",studio:"",ord:"auto",w:"",fz:false,anno:oggi.getFullYear(),demo:false};
+let HOME=null;try{HOME=JSON.parse(localStorage.getItem("home")||"null")}catch(e){}
+if(HOME&&(HOME.prov==="Sicilia"||PROV.includes(HOME.prov))&&["attivi","scaduti","backlog","stat","news"].includes(HOME.view)){st.prov=HOME.prov;st.view=HOME.view}
 
 // Dati simulati SOLO per anteprima dei grafici (generatore deterministico)
 function simulati(){let x=7,r=()=>(x=(x*9301+49297)%233280)/233280,o=[];
@@ -122,7 +132,7 @@ for(let y=oggi.getFullYear()-3;y<=oggi.getFullYear();y++)for(let m=0;m<12;m++){i
 const n=Math.round(3+r()*9+(m===2||m===8?4:0));for(let i=0;i<n;i++)o.push({pub:`${y}-${String(m+1).padStart(2,"0")}-15`,profilo:PR[Math.floor(r()*r()*PR.length)],studio:SD[Math.floor(r()*r()*SD.length)],province:[PROV[Math.floor(r()*r()*PROV.length)]],ente:"Ente "+(1+Math.floor(r()*r()*12)),categoria:["Concorso","Avvisi di mobilità","Selezione"][Math.floor(r()*r()*3)]})}return o}
 const PR=["Amministrativo","Tecnico","Polizia locale","Contabile","Sanitario","Vari profili"],SD=["Diploma","Laurea","Licenza media","Vari"];
 const inProv=(c,p)=>p==="Sicilia"||(c.province||[c.prov]).includes(p);
-const rows=()=>DATA.filter(c=>inProv(c,st.prov));
+const rows=()=>DATA.filter(c=>inProv(c,st.prov)&&(st.fz||!c.fuori_sicilia));
 
 const SIGLE={Sicilia:"🗺️",Agrigento:"AG",Caltanissetta:"CL",Catania:"CT",Enna:"EN",Messina:"ME",Palermo:"PA",Ragusa:"RG",Siracusa:"SR",Trapani:"TP"};
 const VICON={attivi:"🟢",scaduti:"🕓",backlog:"🗄️",stat:"📊"};
@@ -130,7 +140,7 @@ let min=false;try{min=localStorage.getItem("menu")==="min"}catch(e){}
 function menu(){
 document.querySelector(".app").classList.toggle("min",min);
 const r=rows(),n=k=>r.filter(c=>stato(c)===k).length;
-const att=p=>DATA.filter(c=>inProv(c,p)&&stato(c)==="attivi").length;
+const att=p=>DATA.filter(c=>inProv(c,p)&&(st.fz||!c.fuori_sicilia)&&stato(c)==="attivi").length;
 const nav=(cls,attrs,ic,txt,cnt)=>`<button class="nav ${cls}" ${attrs} title="${txt}"><span class="l">${ic}<span class="tx">${txt}</span></span>${cnt===undefined?"":`<span class="cnt">${cnt}</span>`}</button>`;
 $("sb").innerHTML=`<div class="top">`+nav("tgl",'id="tg"',`<span class="ic">☰</span>`,"📋 Concorsi Sicilia").replace('<span class="tx">','<span class="tx logo">')+`</div><div class="lbl">Territorio</div>`+["Sicilia",...PROV].map(p=>{
 const on=p===st.prov,nome=p==="Sicilia"?"Tutta la Sicilia":p;
@@ -168,6 +178,7 @@ out+=t.slice(last,m.index)+r;last=m.index+w.length});
 out+=t.slice(last);
 return out.replace(/[A-Za-zÀ-ÿ]/,x=>x.toUpperCase());                  // maiuscola iniziale
 }
+const fld=(t,x)=>`<label class="f"><span>${t}</span>${x}</label>`;
 const opt=(a,s,t)=>`<option value="">${t}</option>`+a.map(x=>`<option${x===s?" selected":""}>${x}</option>`).join("");
 const GIORNI_NUOVO=7,GIORNI_SCAD=7;
 const loc=s=>{const[a,m,d]=String(s).slice(0,10).split("-");return new Date(+a,m-1,+d)};
@@ -192,15 +203,22 @@ const ordine=st.ord==="pub"?(a,b)=>(b.pub||"")<(a.pub||"")?-1:1:st.ord==="lontan
 const f=r.filter(c=>(!st.ente||c.ente===st.ente)&&(!st.prof||c.profilo===st.prof)&&(!st.studio||c.studio===st.studio)&&(!st.w||(st.w==="nuovi"?eNuovo(c):inScad(c)))&&(c.titolo+c.ente+c.profilo).toLowerCase().includes(q)).sort(ordine);
 const enti=[...new Set(r.map(c=>c.ente))].sort();
 const sel=(id,v,voci)=>`<select id="${id}">${voci.map(([k,t])=>`<option value="${k}"${v===k?" selected":""}>${t}</option>`).join("")}</select>`;
-$("v").innerHTML=`<div class="tools"><input id="q" type="search" placeholder="Cerca profilo o ente…" value="${st.q}"><select id="e"><option value="">Tutti gli enti</option>${enti.map(e=>`<option${e===st.ente?" selected":""}>${e}</option>`).join("")}</select><select id="p">${opt([...new Set(r.map(c=>c.profilo))].sort(),st.prof,"Tutti i profili")}</select><select id="u">${opt([...new Set(r.map(c=>c.studio))].sort(),st.studio,"Tutti i titoli di studio")}</select>`
-+sel("w",st.w,[["","Tutti i bandi"],["nuovi","🆕 Solo nuovi (7 giorni)"],...(st.view==="attivi"?[["scad","⏳ In scadenza (7 giorni)"]]:[])])
-+sel("o",st.ord,[["auto",st.view==="attivi"?"Scadenza più vicina":"Scaduti di recente"],["pub","Pubblicati di recente"],["lontana","Scadenza più lontana"]])
-+`<button id="x" class="btn" ${f.length?"":"disabled"}>⬇ Esporta CSV (${f.length})</button></div><div id="l"></div><p class="note">Dati dal portale inPA${AGG?", aggiornati al "+AGG:""}: verificare sempre sul bando ufficiale.</p>`;
+const nasc=DATA.filter(c=>inProv(c,st.prov)&&stato(c)===st.view&&c.fuori_sicilia).length;
+$("v").innerHTML=`<div class="tools">`
++fld("Cerca",`<input id="q" type="search" placeholder="Profilo o ente…" value="${esc(st.q)}">`)
++fld("Ente",`<select id="e"><option value="">Tutti</option>${enti.map(e=>`<option${e===st.ente?" selected":""}>${esc(e)}</option>`).join("")}</select>`)
++fld("Profilo",`<select id="p">${opt([...new Set(r.map(c=>c.profilo))].sort(),st.prof,"Tutti")}</select>`)
++fld("Titolo di studio",`<select id="u">${opt([...new Set(r.map(c=>c.studio))].sort(),st.studio,"Tutti")}</select>`)
++fld("Mostra",sel("w",st.w,[["","Tutti"],["nuovi","🆕 Solo nuovi (7 giorni)"],...(st.view==="attivi"?[["scad","⏳ In scadenza (7 giorni)"]]:[])]))
++fld("Ordina per",sel("o",st.ord,[["auto",st.view==="attivi"?"Scadenza più vicina":"Scaduti di recente"],["pub","Pubblicati di recente"],["lontana","Scadenza più lontana"]]))
++`<button id="x" class="btn" ${f.length?"":"disabled"}>⬇ Esporta CSV (${f.length})</button></div>`
++(nasc?`<label class="chk"><input type="checkbox" id="fz"${st.fz?" checked":""}> ${st.fz?"Inclusi":"Includi"} ${nasc} ${nasc==1?"bando":"bandi"} con sede anche fuori Sicilia</label>`:"")
++`<div id="l"></div><p class="note">Dati dal portale inPA${AGG?", aggiornati al "+AGG:""}: verificare sempre sul bando ufficiale.</p>`;
 $("l").innerHTML=f.length?f.map(c=>{
 const g=c.scad?giorniA(c.scad):null,urg=st.view==="attivi"&&g!==null&&g<=GIORNI_SCAD;
 const cls=st.view==="attivi"?(c.scad&&!urg?"ok":"wa"):"no";
 const lab=st.view==="attivi"?(!c.scad?"Scadenza da verificare":g<=0?"Scade oggi":g===1?"Scade domani":urg?`Scade tra ${g} giorni · ${fmt(c.scad)}`:"Scade il "+fmt(c.scad)):"Scaduto il "+fmt(c.scad);
-return`<div class="c"><h3>${esc(bello(c.titolo,c))}</h3><div class="m"><span class="chip"><i class="e">🏛️</i>${esc(c.ente)}</span><span class="chip"><i class="e">📍</i>${(c.province||[c.prov]).join(", ")}</span><span class="chip"><i class="e">💼</i>${c.profilo}</span><span class="chip"><i class="e">🎓</i>${c.studio}${c.studio_dedotto?" (dedotto dal profilo)":""}</span>${c.posti?`<span class="chip"><i class="e">👥</i>${c.posti} ${c.posti==1?"posto":"posti"}</span>`:""}</div><div class="m" style="margin-top:10px">${eNuovo(c)?`<span class="b nuovo">🆕 Nuovo</span>`:""}<span class="b ${cls}">${lab}</span></div>${c.nota?`<div class="m" style="margin-top:6px">${esc(c.nota)}</div>`:""}<div style="margin-top:8px"><a href="${c.url}" target="_blank" rel="noopener">Fonte →</a></div></div>`}).join(""):`<div class="empty">Nessun concorso in questa sezione.</div>`;
+return`<div class="c"><h3>${esc(bello(c.titolo,c))}</h3><div class="m"><span class="chip"><i class="e">🏛️</i>${esc(c.ente)}</span><span class="chip"><i class="e">📍</i>${(c.province||[c.prov]).join(", ")}</span><span class="chip"><i class="e">💼</i>${c.profilo}</span><span class="chip"><i class="e">🎓</i>${c.studio}${c.studio_dedotto?" (dedotto dal profilo)":""}</span>${c.posti?`<span class="chip"><i class="e">👥</i>${c.posti} ${c.posti==1?"posto":"posti"}</span>`:""}${c.fuori_sicilia?`<span class="chip warn"><i class="e">⚠️</i>Sede anche fuori Sicilia</span>`:""}</div><div class="m" style="margin-top:10px">${eNuovo(c)?`<span class="b nuovo">🆕 Nuovo</span>`:""}<span class="b ${cls}">${lab}</span></div>${c.nota?`<div class="m" style="margin-top:6px">${esc(c.nota)}</div>`:""}<div style="margin-top:8px"><a href="${c.url}" target="_blank" rel="noopener">Fonte →</a></div></div>`}).join(""):`<div class="empty">Nessun concorso in questa sezione.</div>`;
 $("q").oninput=e=>{st.q=e.target.value;const p=e.target.selectionStart;lista();$("q").focus();$("q").setSelectionRange(p,p)};
 $("e").onchange=e=>{st.ente=e.target.value;lista()};
 $("p").onchange=e=>{st.prof=e.target.value;lista()};
@@ -208,6 +226,7 @@ $("u").onchange=e=>{st.studio=e.target.value;lista()};
 $("w").onchange=e=>{st.w=e.target.value;lista()};
 $("o").onchange=e=>{st.ord=e.target.value;lista()};
 $("x").onclick=()=>esporta(f);
+if($("fz"))$("fz").onchange=e=>{st.fz=e.target.checked;draw()};
 }
 
 function bars(vals,labels){const mx=Math.max(1,...vals);
@@ -246,16 +265,19 @@ if(NEWS===null){$("v").innerHTML='<div class="empty">Caricamento notizie…</div
 const q=(st.nq||"").toLowerCase(),fonti=[...new Set(NEWS.map(n=>n.fonte))].sort();
 const f=NEWS.filter(n=>(!st.nf||n.fonte===st.nf)&&(n.titolo+" "+(n.estratto||"")+" "+(n.categorie||[]).join(" ")).toLowerCase().includes(q));
 const MAXN=80;
-$("v").innerHTML=`<div class="tools"><input id="nq" type="search" placeholder="Cerca nelle notizie…" value="${esc(st.nq||"")}"><select id="nf">${opt(fonti,st.nf||"","Tutte le fonti")}</select></div><div id="l">`
+$("v").innerHTML=`<div class="tools">${fld("Cerca",`<input id="nq" type="search" placeholder="Parola chiave…" value="${esc(st.nq||"")}">`)}${fld("Fonte",`<select id="nf">${opt(fonti,st.nf||"","Tutte")}</select>`)}</div><div id="l">`
 +(f.length?f.slice(0,MAXN).map(n=>`<div class="c"><h3><a class="tl" href="${esc(n.link)}" target="_blank" rel="noopener">${esc(n.titolo)}</a></h3><div class="m"><span class="chip"><i class="e">📰</i>${esc(n.fonte)}</span><span class="chip"><i class="e">📅</i>${fmt(n.data)}</span>${(n.categorie||[]).map(c=>`<span class="chip">#${esc(c)}</span>`).join("")}</div>${n.estratto?`<p class="ex">${esc(n.estratto)}</p>`:""}<a href="${esc(n.link)}" target="_blank" rel="noopener">Leggi sul sito originale →</a></div>`).join(""):`<div class="empty">${NEWS.length?"Nessuna notizia corrisponde alla ricerca.":"Ancora nessuna notizia: la raccolta parte con il prossimo aggiornamento automatico."}</div>`)
 +`</div><p class="note">${f.length>MAXN?`Mostrate le ${MAXN} più recenti su ${f.length}. `:""}Titoli ed estratti appartengono alle testate indicate: il testo completo è sul loro sito.</p>`;
 $("nq").oninput=e=>{st.nq=e.target.value;const p=e.target.selectionStart;news();$("nq").focus();$("nq").setSelectionRange(p,p)};
 $("nf").onchange=e=>{st.nf=e.target.value;news()};
 }
+const hk=x=>x?(x.view==="news"?"news":x.prov+"|"+x.view):"";
 function draw(){menu();
+$("hm").textContent=hk(HOME)===hk(st)?"★ Pagina iniziale":"☆ Imposta come iniziale";
 $("t").textContent=st.view==="news"?"Notizie dalla PA":st.view==="stat"?"Statistiche – "+st.prov:st.prov+" · "+VIEWS[st.view];
 $("s").textContent={attivi:"Bandi con domanda ancora aperta",scaduti:"Chiusi negli ultimi 12 mesi",backlog:"Archivio dei bandi più vecchi di 12 mesi",stat:"Quanti concorsi vengono pubblicati nel tempo",news:"Aggiornamenti dalle principali testate sulla pubblica amministrazione"}[st.view];
 st.view==="news"?news():st.view==="stat"?stat():lista();}
+$("hm").onclick=()=>{HOME=hk(HOME)===hk(st)?null:{prov:st.prov,view:st.view};try{HOME?localStorage.setItem("home",JSON.stringify(HOME)):localStorage.removeItem("home")}catch(e){}draw()};
 $("mb").onclick=()=>$("sb").classList.toggle("open");
 $("v").innerHTML='<div class="empty">Caricamento…</div>';
 fetch("data/concorsi.json").then(r=>{if(!r.ok)throw new Error("HTTP "+r.status);const lm=r.headers.get("last-modified");if(lm)AGG=new Date(lm).toLocaleString("it-IT",{dateStyle:"long",timeStyle:"short"});return r.json()})
