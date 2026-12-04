@@ -1,5 +1,187 @@
 [
  {
+  "prov": "Siracusa",
+  "province": [
+   "Siracusa"
+  ],
+  "ente": "Comune di Augusta",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Avviso pubblico per la costituzione di un elenco di candidati idonei alla nomina di componente della commissione esaminatrice del concorso pubblico per titoli ed esami per la copertura di n. 1 di Funzionario Amministrativo Contabile, area dei Funzionari e dell'Elevata Qualificazione a tempo pieno e indeterminato",
+  "profilo": "Contabile",
+  "studio": "Laurea",
+  "studio_dedotto": false,
+  "posti": 2,
+  "pub": "2026-12-03",
+  "scad": "2026-12-14",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=17d2be2a4a1844318da197b0eaa07430",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "a6390b22-8a81-4d47-9407-6b2f51820b7c"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Messina",
+  "province": [
+   "Messina"
+  ],
+  "ente": "Comune di Sant'Agata di Militello",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "COMUNE DI SANT'AGATA DI MILITELLO - PROGRESSIONE VERTICALE IN DEROGA AUTISTA SCUOLABUS N. 2 POSTI",
+  "profilo": "Vari profili",
+  "studio": "Non indicato",
+  "studio_dedotto": false,
+  "posti": 2,
+  "pub": "2026-12-03",
+  "scad": "2026-12-24",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=781149a9d5564838b8335f12c3c315c1",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "5523e187-9dfc-424b-a674-b1f1e4b895e8"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Messina",
+  "province": [
+   "Messina"
+  ],
+  "ente": "Comune di Sant'Agata di Militello",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "COMUNE DI SANT'AGATA DI MILITELLO - PROGRESSIONE VERTICALE IN DEROGA MANUTENTORI SERVIZIO IDRICO",
+  "profilo": "Tecnico",
+  "studio": "Non indicato",
+  "studio_dedotto": false,
+  "posti": 2,
+  "pub": "2026-12-03",
+  "scad": "2026-12-24",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=e8fa5ecedf5346f39c43aea0ebd1e751",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "f4cabc3d-884d-433a-b80f-2500779c1da5"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Siracusa",
+  "province": [
+   "Siracusa"
+  ],
+  "ente": "Comune di Siracusa",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Procedura selettiva per la stabilizzazione di n. 2 Agenti di P.M. - art. 2 d. lgs. 75/2017 e art. 3 d.l. 44/2023",
+  "profilo": "Polizia locale",
+  "studio": "Non indicato",
+  "studio_dedotto": false,
+  "posti": 2,
+  "pub": "2026-12-03",
+  "scad": "2026-12-13",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=4a1477dacde14ffdad05859348401e18",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "a2eb1a76-b12b-4571-8764-7b827d92900b"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Catania",
+  "province": [
+   "Catania"
+  ],
+  "ente": "Comune di Aci Sant'Antonio",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Indizione di un concorso pubblico, per Esami, finalizzato alla copertura di n. 1 posto con profilo prof.le di “Funzionario Amministrativo” – Area dei Funzionari e E.Q., del C.C.N.L. del Comparto Funzioni Locali, a tempo indeterminato e parziale 24 ore settimanali – riservato esclusivamente alle categorie protette di cui all'art. 1 della n. legge 68/1999 – Iscritti agli elenchi di cui all'art. 8 della legge 68/1999",
+  "profilo": "Amministrativo",
+  "studio": "Laurea",
+  "studio_dedotto": true,
+  "posti": 1,
+  "pub": "2026-12-03",
+  "scad": "2027-01-05",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=aff3cda2ed844fc98f1ece27f7993958",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "02acb9ad-d21b-4afb-9375-9df867bdb5b2"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Catania",
+  "province": [
+   "Catania"
+  ],
+  "ente": "Comune di Aci Sant'Antonio",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "MOBILITA' ESTERNA TRA ENTI DEL COMPARTO FUNZIONI LOCALI PER N. 1 UNITA' DI PERSONALE AREA DEGLI ISRTRUTTORI PROFILO AGENTE DI POLIZIA LOCALE",
+  "profilo": "Polizia locale",
+  "studio": "Diploma",
+  "studio_dedotto": true,
+  "posti": 1,
+  "pub": "2026-12-03",
+  "scad": "2027-01-05",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d3f473bee5bf4b51a9f5006d9a610c46",
+  "categoria": "Avvisi di mobilità",
+  "nota": "",
+  "media": [
+   "fff7b420-3f5a-4cad-92fa-5c52e1f21647"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Palermo",
+  "province": [
+   "Palermo"
+  ],
+  "ente": "Comune di Palermo",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Avviso di manifestazione di interesse per idonei in graduatorie di concorsi pubblici approvate da altre Amministrazioni pubbliche per la copertura, a tempo pieno e indeterminato, di n. 1 posto di Dirigente Amministrativo e di n. 2 posti di Dirigente Tecnico",
+  "profilo": "Amministrativo",
+  "studio": "Laurea",
+  "studio_dedotto": true,
+  "posti": 3,
+  "pub": "2026-12-03",
+  "scad": "2026-12-23",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=b3c4b4a096624ffaa443b5cddc6e17be",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "eb2092f9-0f41-4cdb-beb2-6302d45de63d"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
   "prov": "Agrigento",
   "province": [
    "Agrigento"
