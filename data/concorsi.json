@@ -1,5 +1,317 @@
 [
  {
+  "prov": "Messina",
+  "province": [
+   "Messina"
+  ],
+  "ente": "Comune di Sant'Agata di Militello",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "COMUNE DI SANT'AGATA DI MILITELLO - COPERTURA 1 POSTO DI FUNZIONARIO EQ AMMINISTRATIVO CON PROGRESSIONE VERTICALE IN DEROGA",
+  "profilo": "Amministrativo",
+  "studio": "Laurea",
+  "studio_dedotto": true,
+  "posti": 1,
+  "pub": "2026-12-04",
+  "scad": "2026-12-19",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=5925534b85dd4ae791bc41f789e85010",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "c2731212-4391-4e7f-be88-c119772ac723"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Trapani",
+  "province": [
+   "Trapani"
+  ],
+  "ente": "comune di misiliscemi",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "PROCEDURA DI COMPARAZIONE RISERVATA ESCLUSIVAMENTE AL PERSONALE INTERNO A TEMPO INDETERMINATO DEL COMUNE DI MISILISCEMI PER PROGRESSIONI VERTICALI ORDINARIE TRA LE AREE AI SENSI DELL'ART. 52, COMMA 1-BIS, DEL D.LGS. N. 165/2001 E DELL'ART. 13 DEL CCNL FUNZIONI LOCALI 2022-2024",
+  "profilo": "Tecnico",
+  "studio": "Vari",
+  "studio_dedotto": false,
+  "posti": 2,
+  "pub": "2026-12-04",
+  "scad": "2026-12-19",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=4f920ce8c67b41e1904e400cbf36e286",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "821620c2-b304-48fa-ab28-093eb002a6ec"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Palermo",
+  "province": [
+   "Palermo"
+  ],
+  "ente": "Comune di Cinisi",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "AVVISO PUBBLICO DI SELEZIONE COMPARATIVA PER IL CONFERIMENTO DI UN INCARICO AI SENSI DELL'ART. 110, COMMA 1, DEL D.LGS. N. 267/2000, DI RESPONSABILE DELL’AREA ECONOMICO-FINANZIARIA",
+  "profilo": "Contabile",
+  "studio": "Laurea",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-04",
+  "scad": "2026-12-16",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=49ee41387ca64daa90c0560def15f0af",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "c71b52af-c3be-41b5-ab5a-0e1a746fea8a"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Catania",
+  "province": [
+   "Catania"
+  ],
+  "ente": "Istituto Nazionale di Geofisica e Vulcanologia - INGV",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "BANDO DI CONCORSO, PER TITOLI ED ESAMI, PER L’ASSUNZIONE A TEMPO DETERMINATO DI N. 1 (UNA) UNITÀ DI PERSONALE NEL PROFILO PROFESSIONALE DI RICERCATORE – III LIVELLO RETRIBUTIVO PRESSO L’ISTITUTO NAZIONALE DI GEOFISICA E VULCANOLOGIA DA DESTINARE ALLA SEZIONE DI CATANIA - OSSERVATORIO ETNEO - CODICE BANDO 1RIC-CTOE-12-2026-TD",
+  "profilo": "Contabile",
+  "studio": "Vari",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-04",
+  "scad": "2027-01-04",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=f195476b1d1b4c16bc6c9e81dfc8fc00",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "88dba8bf-99cb-4802-b0b3-0d632f4a5588"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Sicilia",
+  "province": [
+   "Sicilia"
+  ],
+  "ente": "Comune di Realmonte",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "AVVISO DI SELEZIONE INTERNA PER PROGRESSIONE TRA AREE (VERTICALE) “IN DEROGA” DEL PERSONALE DIPENDENTE DEL COMUNE DI REALMONTE",
+  "profilo": "Vari profili",
+  "studio": "Diploma",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-04",
+  "scad": "2026-12-14",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=86a791175eff48a6bedb8c5baf25be71",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "809ebdc9-ae9a-477e-be5a-b419d59d326d"
+  ],
+  "studio_fonte": "bando PDF (OCR)",
+  "analisi": 2
+ },
+ {
+  "prov": "Palermo",
+  "province": [
+   "Palermo"
+  ],
+  "ente": "Universita' degli Studi di Palermo",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "D.D.G. n. 13233/2026 - Procedura selettiva per titoli ed esami, n. 5 posti di Tecnologo a tempo pieno e determinato per la durata di 20 mesi, posizione economica D3, da destinare al Servizio Speciale Relazioni Internazionali",
+  "profilo": "Contabile",
+  "studio": "Vari",
+  "studio_dedotto": false,
+  "posti": 5,
+  "pub": "2026-12-04",
+  "scad": "2026-12-19",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d4bbe49bdada45e58a43bfb109a17de4",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "d7d3fe9b-f221-4add-93c2-cd83fddc4c88"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Palermo",
+  "province": [
+   "Palermo"
+  ],
+  "ente": "Universita' degli Studi di Palermo",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "D.D.G. n. 13234/2026 - Procedura selettiva per titoli ed esami, di n. 1 posto di Tecnologo a tempo pieno e determinato per la durata di 20 mesi, posizione economica EP1, da destinare al Servizio Speciale Relazioni Internazionali",
+  "profilo": "Contabile",
+  "studio": "Vari",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-04",
+  "scad": "2026-12-19",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=e0b4f0b60b524419bd66efc8f030e259",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "7bd1ab36-a882-44df-8295-ed3d69731c46"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Palermo",
+  "province": [
+   "Palermo"
+  ],
+  "ente": "Universita' degli Studi di Palermo",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "n. 1 incarico di ricerca, ai sensi dell’art. 22-ter della legge 240/2010, della durata di n. 12 mesi TUTOR prof. Giuseppe Maggio- Codice Concorso: I-RIC 39-2026",
+  "profilo": "Vari profili",
+  "studio": "Vari",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-04",
+  "scad": "2027-01-03",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=4bbb7e618dc44498b1b50992bed185c7",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "611ab5bb-47b8-465c-ae5b-452ee4c6f3e2"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Palermo",
+  "province": [
+   "Palermo"
+  ],
+  "ente": "Universita' degli Studi di Palermo",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "n. 1 incarico di ricerca, ai sensi dell’art. 22-ter della legge 240/2010, della durata di n. 12 mesi TUTOR prof. Maria Luisa Saladino- Codice Concorso: I-RIC 36-2026",
+  "profilo": "Vari profili",
+  "studio": "Non indicato",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-04",
+  "scad": "2027-01-03",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=6bbe78a4026c49fdadacf624030329a2",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "846334a4-a597-46fc-bd8b-d2da8e040e97"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Sicilia",
+  "province": [
+   "Sicilia"
+  ],
+  "ente": "Universita' degli Studi di Palermo",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Procedura selettiva, per titoli e colloquio, per l’attribuzione di n. 1 contratto di ricerca ai sensi dell'art. 22 della L. 240/2010, di durata biennale – Progetto \"IMPACT\" – Responsabile della ricerca: Dott.ssa Chiara Modica",
+  "profilo": "Vari profili",
+  "studio": "Non indicato",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-04",
+  "scad": "2027-01-03",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=8324247d8ceb4b83b9a29c53d6d35c2a",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "cd4e80b6-629e-45a7-93a2-9abc15586323"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Sicilia",
+  "province": [
+   "Sicilia"
+  ],
+  "ente": "Universita' degli Studi di Palermo",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Procedura selettiva, per titoli e colloquio, per l’attribuzione di n. 1 contratto di ricerca ai sensi dell'art. 22 della L. 240/2010, di durata biennale – Progetto \"IMPACT\" – Responsabile della ricerca: Dott.ssa Miriam Gaggianesi",
+  "profilo": "Vari profili",
+  "studio": "Non indicato",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-04",
+  "scad": "2027-01-03",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=858c097215194721a2f8e3fab770840a",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "ff8bbb5d-9b93-4ba6-84ea-a67e7ff22508"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Sicilia",
+  "province": [
+   "Sicilia"
+  ],
+  "ente": "Comune di Catania - Direzione Risorse Umane e Organizzazione Ufficio Servizio Civile",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "PROCEDURA DI STABILIZZAZIONE RISERVATA AI SOGGETTI IN POSSESSO DEI REQUISITI PREVISTI DALL'ART. 3, COMMA 5, DEL DECRETO LEGGE N. 44 DEL 22 APRILE 2023, FINALIZZATA ALL'ASSUNZIONE A TEMPO INDETERMINATO E PIENO DI N. 25 UNITA' DI PERSONALE CON IL PROFILO PROFESSIONALE DI \" ASSISTENTE SOCIALE\", AREA DEI FUNZIONARI E DELL'ELEVATA QUALIFICAZIONE.",
+  "profilo": "Educativo/Sociale",
+  "studio": "Laurea",
+  "studio_dedotto": true,
+  "posti": 25,
+  "pub": "2026-12-04",
+  "scad": "2026-12-19",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=0f8da4c5570e44b8b065f8392b6a65a1",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "08352a06-99d3-4552-a526-f785d9d5efda"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
   "prov": "Siracusa",
   "province": [
    "Siracusa"
