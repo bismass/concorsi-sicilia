@@ -1,5 +1,161 @@
 [
  {
+  "prov": "Palermo",
+  "province": [
+   "Palermo"
+  ],
+  "ente": "Universita' degli Studi di Palermo",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "n. 1 incarico di ricerca, ai sensi dell’art. 22-ter della legge 240/2010, della durata di n. 12 mesi TUTOR prof. Gianluca Buffa- Codice Concorso: I-RIC 38-2026",
+  "profilo": "Vari profili",
+  "studio": "Non indicato",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-09",
+  "scad": "2027-01-08",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=6246c9a43d61462dbc7ad60e979184d2",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "d680157d-6bd3-4296-9267-814e56e23db0"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Sicilia",
+  "province": [
+   "Sicilia"
+  ],
+  "ente": "Azienda Sanitaria Provinciale Ragusa",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "AVVISO PUBBLICO, PER TITOLI , PER LA FORMULAZIONE DI UNA GRADUATORIA URGENTE PER ASSUNZIONI A TEMPO DETERMINATO DI INFERMIERE",
+  "profilo": "Sanitario",
+  "studio": "Vari",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-09",
+  "scad": "2026-12-29",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=7b97a5399f3442d9bd100bd64c687186",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "966e96f1-ff44-4635-869f-eeee1695d434"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Catania",
+  "province": [
+   "Catania"
+  ],
+  "ente": "Comune di Caltagirone",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Avviso pubblico assunzione a tempo indeterminato e parziale n. 1 Operatore esperto – p. p. “collaboratore amm.vo\" tramite procedura speciale di reclutamento (cd. stabilizzazione) per esami riservata ai lavoratori impegnati in ASU iscritti nell’elenco reg.le L.R. n. 5/2014 e s.m.i. attualmente assegnati e utilizzati dal Comune di Caltagirone ( ex ASU), ai sensi art.2, c. 1, D. L. n.75/2023, convertito con modificazioni dalla L. 10 agosto 2023, n.112, e dell’art.10 della L.R. 16 gennaio 2024, n.1.",
+  "profilo": "Amministrativo",
+  "studio": "Vari",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-09",
+  "scad": "2026-12-24",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=e5098cf543004613aaecd1897c746512",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "76f87371-4a21-4be5-b2c4-20fc4df48796"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Catania",
+  "province": [
+   "Catania"
+  ],
+  "ente": "Azienda Sanitaria Provinciale Catania",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Avviso di procedura selettiva pubblica finalizzata all'acquisizione di manifestazioni di interesse per la nomina dell'Organismo Indipendente di valutazione della performance dell'ASP di Catania in forma collegiale",
+  "profilo": "Vari profili",
+  "studio": "Non indicato",
+  "studio_dedotto": false,
+  "posti": 3,
+  "pub": "2026-12-09",
+  "scad": "2026-12-18",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=f3257130761f4c70bccb7c141dd918cc",
+  "categoria": "Avviso OIV ",
+  "nota": "",
+  "media": [
+   "59304db9-6b26-4880-927e-f8712d35d6fa"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Sicilia",
+  "province": [
+   "Sicilia"
+  ],
+  "ente": "Azienda Sanitaria Provinciale di Enna",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Avviso pubblico finalizzato alla stabilizzazione del personale precario dell’Area del Comparto - Educatori",
+  "profilo": "Educativo/Sociale",
+  "studio": "Non indicato",
+  "studio_dedotto": false,
+  "posti": 4,
+  "pub": "2026-12-08",
+  "scad": "2026-12-23",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=69254a576ce64202ae71cebac6f1aa5f",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "46830f37-f707-429a-be3d-ba93b3ea47a0"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Trapani",
+  "province": [
+   "Trapani"
+  ],
+  "ente": "Comune di Paceco",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "AVVISO DI MANIFESTAZIONE DI INTERESSE PER IDONEI IN GRADUATORIE DI CONCORSI PUBBLICI ESPLETATI DA ALTRI ENTI PUBBLICI PER L'ASSUNZIONE CON CONTRATTO DI LAVORO A TEMPO PIENO E INDETERMINATO N. 1 UNITÀ DI PERSONALE APPARTENENTE ALL’AREA DEI FUNZIONARI E DEI TITOLARI DI EQ CON PROFILO PROFESSIONALE DI FUNZIONARIO AMMINISTRATIVO.",
+  "profilo": "Amministrativo",
+  "studio": "Laurea",
+  "studio_dedotto": true,
+  "posti": 1,
+  "pub": "2026-12-08",
+  "scad": "2027-01-08",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=2b166ea6e56e43f39ac96c52ebfc3718",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "b0c71191-32d7-4b1c-820b-6f718a3a49b8"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
   "prov": "Messina",
   "province": [
    "Messina"
