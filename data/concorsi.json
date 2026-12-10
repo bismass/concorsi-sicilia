@@ -1,5 +1,83 @@
 [
  {
+  "prov": "Trapani",
+  "province": [
+   "Trapani"
+  ],
+  "ente": "Comune di Marsala - AFFARI GENERALI - ISTITUZIONALI E RISORSE UMANE",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "COMUNE DI MARSALA - manifestazione d'interesse per la stabilizzazione, per il personale della ”Equipe multidisciplinare” in servizio a t. d. presso il Comune di Marsala, Settore Servizi alla Persona con i requisiti previsti all'art. 3, c. 5, D. L. n. 44/23 conv. in L. n. 74/23 in combinato disposto con l'art. 20, c. 1, lett. a) e b) del D. Lgs n. 75/2017 e s.m.i., per la copertura di n. 1 posto nell'area dei Funzionari e dell'elevata qualificazione profilo professionale “Assistente sociale” .",
+  "profilo": "Educativo/Sociale",
+  "studio": "Laurea",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-10",
+  "scad": "2026-12-21",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=aef103324edb48f9ab28e92357f2b455",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "70a90b21-b17b-4a5a-870e-710674581f91"
+  ],
+  "studio_fonte": "bando PDF (OCR)",
+  "analisi": 2
+ },
+ {
+  "prov": "Siracusa",
+  "province": [
+   "Siracusa"
+  ],
+  "ente": "Comune di Palazzolo Acreide",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Copertura di un posto di operaio cimiteriale addetto al servizio necroscopico e cimiteriale, Area degli Operatori Esperti (ex categoria B), a tempo pieno (36 ore settimanali) e indeterminato",
+  "profilo": "Vari profili",
+  "studio": "Non indicato",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-10",
+  "scad": "2026-12-20",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=43ecbf6de875492cbd02d4ddb5e07ef4",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "1c5b3fe1-eef5-48c4-b8db-4a2d81868866"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Sicilia",
+  "province": [
+   "Sicilia"
+  ],
+  "ente": "Azienda Sanitaria Provinciale Ragusa",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Avviso procedura di stabilizzazione n. 1 Collaboratore tecnico professionale ingegnere",
+  "profilo": "Tecnico",
+  "studio": "Laurea",
+  "studio_dedotto": true,
+  "posti": 1,
+  "pub": "2026-12-10",
+  "scad": "2027-01-10",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=ef4cd21bfbe648e0b12f78ac2c32fe0f",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "4de61927-77d2-4d56-b815-99618fea4f8c"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
   "prov": "Palermo",
   "province": [
    "Palermo"
@@ -99,6 +177,162 @@
   "nota": "",
   "media": [
    "59304db9-6b26-4880-927e-f8712d35d6fa"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Trapani",
+  "province": [
+   "Trapani"
+  ],
+  "ente": "Comune di Paceco",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "PROCEDURA DI SELEZIONE PER SOLI TITOLI DI MOBILITÀ ESTERNA VOLONTARIA EX ART. 30 DEL D.LGS N.165/2001 E SS.MM.II., PER LA COPERTURA DI N. 1 POSTO DI “OPERAIO SPECIALIZZATO EDILE” - AREA PROFESSIONALE DEGLI “OPERATORI ESPERTI” DEL C.C.N.L. COMPARTO FUNZIONI LOCALI 16/11/2022 E 28.10.2026.",
+  "profilo": "Vari profili",
+  "studio": "Non indicato",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-09",
+  "scad": "2027-01-11",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=07bc3b7d1fa541d3a00f7c864480df14",
+  "categoria": "Avvisi di mobilità",
+  "nota": "",
+  "media": [
+   "ec4e9793-b701-4e7a-900b-3f9def7e316d"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Agrigento",
+  "province": [
+   "Agrigento"
+  ],
+  "ente": "Comune di Aragona",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Selezione riservata per la stabilizzazione a tempo indeterminato e parziale di n. 34 lavoratori ASU nel profilo professionale Operatore Esperto",
+  "profilo": "Vari profili",
+  "studio": "Non indicato",
+  "studio_dedotto": false,
+  "posti": 34,
+  "pub": "2026-12-09",
+  "scad": "2026-12-25",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=10b11591385543e1aaa7570efd4e550e",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "99c2ae1c-a568-4c41-824a-5ecea71e461c"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Agrigento",
+  "province": [
+   "Agrigento"
+  ],
+  "ente": "Comune di Aragona",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Selezione riservata per la stabilizzazione a tempo indeterminato e parziale di n. 4 unità nel profilo professionale Operatore",
+  "profilo": "Vari profili",
+  "studio": "Non indicato",
+  "studio_dedotto": false,
+  "posti": 4,
+  "pub": "2026-12-09",
+  "scad": "2026-12-25",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d4632e185d1441d8999694426c67c6c5",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "6b6da593-e822-4c48-800e-fa08cae45f4d"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Agrigento",
+  "province": [
+   "Agrigento"
+  ],
+  "ente": "Comune di Aragona",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Selezione riservata per la stabilizzazione a tempo indeterminato e parziale di n. 40 lavoratori ASU nel profilo professionale Istruttore",
+  "profilo": "Amministrativo",
+  "studio": "Vari",
+  "studio_dedotto": false,
+  "posti": 40,
+  "pub": "2026-12-09",
+  "scad": "2026-12-25",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=e69e3134befa4e5d8d317b14f49c85d2",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "ea8e3da4-dbcf-415f-9b7b-8c6826e3e71f"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Messina",
+  "province": [
+   "Messina"
+  ],
+  "ente": "Citta' Metropolitana di Messina",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "AVVISO PUBBLICO DI MOBILITA’ VOLONTARIA ESTERNA AI SENSI DELL’ART. 30 DEL D.LGS. N. 165/2001, PER LA COPERTURA A TEMPO PIENO E INDETERMINATO DI N. 1 POSTO DI FUNZIONARIO AMMINISTRATIVO/CONTABILE – AREA DEI FUNZIONARI E DELL’ELEVATA QUALIFICAZIONE",
+  "profilo": "Contabile",
+  "studio": "Laurea",
+  "studio_dedotto": true,
+  "posti": 1,
+  "pub": "2026-12-09",
+  "scad": "2026-12-31",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=efa73db0cd9848238ef04c700cb86b90",
+  "categoria": "Avvisi di mobilità",
+  "nota": "",
+  "media": [
+   "0476db36-2425-4e48-9501-5a2b2da4a934"
+  ],
+  "studio_fonte": "bando PDF (OCR, nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Palermo",
+  "province": [
+   "Palermo"
+  ],
+  "ente": "Universita' degli Studi di Palermo",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "n. 1 incarico di ricerca, ai sensi dell’art. 22-ter della legge 240/2010, della durata di n. 12 mesi TUTOR prof. Marco Morana- Codice Concorso: I-RIC 37-2026",
+  "profilo": "Vari profili",
+  "studio": "Non indicato",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-09",
+  "scad": "2027-01-08",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=ccbff1871ef94d959105e6f5eed2aca2",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "ae135ad9-9af9-4c38-a0f5-24a71be21ac0"
   ],
   "studio_fonte": "bando PDF (nessun titolo trovato)",
   "analisi": 2
