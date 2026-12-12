@@ -1,5 +1,31 @@
 [
  {
+  "prov": "Palermo",
+  "province": [
+   "Palermo"
+  ],
+  "ente": "Comune di Altofonte",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "selezione di n. 1 esperto per il conferimento di incarico di Coordinatore di progetto e servizio finanziario nell’ambito del programma Interreg Next Italia -Tunisia",
+  "profilo": "Contabile",
+  "studio": "Laurea",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-12",
+  "scad": "2026-12-27",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=2267325831f94f7bac8845ea972f8f30",
+  "categoria": "Selezione Professionisti ed Esperti",
+  "nota": "",
+  "media": [
+   "135c1016-fa5b-4225-a258-d77e5a6e7687"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
   "prov": "Catania",
   "province": [
    "Catania"
@@ -327,7 +353,7 @@
    "Sicilia"
   ],
   "fuori_sicilia": false,
-  "titolo": "STABILIZZAZIONE DELL'ING. PIETRO MILAZZO AI SENSI DELL'ART. 3, COMMA 5, DEL D.L. 22/04/2023 N. 44, CONVERTITO DALLA L. 21/06/2023 N. 74, CON RAPPORTO DI LAVORO A TEMPO INDETERMINATO",
+  "titolo": "OGGETTO: PROCEDURA DI SELEZIONE PER LA STABILIZZAZIONE DI PERSONALE NON DIRIGENZIALE A TEMPO DETERMINATO AI SENSI DELL’ART.3, COMMA 5, DEL D.L. N. 44/2023, CONVERTITO DALLA L. N. 74/2023 PER LA COPERTURA DI N.1 POSTO A TEMPO INDETERMINATO E PARZIALE (30 ORE SETTIMANALI) AREA DEI FUNZIONARI, PROFILO PROFESSIONALE Funzionario incaricato di eq settore tecnico. - INDIZIONE PROCEDURA - APPROVAZIONE AVVISO PUBBLICO.",
   "profilo": "Tecnico",
   "studio": "Laurea",
   "studio_dedotto": false,
