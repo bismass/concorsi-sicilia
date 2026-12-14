@@ -1,5 +1,334 @@
 [
  {
+  "prov": "Caltanissetta",
+  "province": [
+   "Caltanissetta"
+  ],
+  "ente": "Comune di Campofranco",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Selezione pubblica ex art. 110, comma 1, del D.Lgs. n. 267/2000, per il conferimento di un incarico a tempo determinato e parziale (18 ore settimanali) di Funzionario tecnico – Ingegnere Ambientale, Area dei Funzionari e dell’Elevata Qualificazione, presso il Comune di Campofranco.",
+  "profilo": "Tecnico",
+  "studio": "Laurea",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-14",
+  "scad": "2026-12-24",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=cc6d8c5709a74c2593cac63943825868",
+  "categoria": "Selezione Professionisti ed Esperti",
+  "nota": "",
+  "media": [
+   "0237b00d-868a-43df-b187-487c52767bea"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Palermo",
+  "province": [
+   "Palermo"
+  ],
+  "ente": "Comune di Altofonte",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "AVVISO PUBBLICO DI SELEZIONE COMPARATIVA, PER TITOLI E COLLOQUIO, PER IL CONFERIMENTO DI N. 1 INCARICO DI COLLABORAZIONE AUTONOMA ESTERNA PER IL PROFILO DI \"ESPERTO TECNICO INGEGNERE AMBIENTALE\" NELL’AMBITO DEL PROGRAMMA INTERREG NEXT ITALIA - TUNISIA",
+  "profilo": "Tecnico",
+  "studio": "Laurea",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-14",
+  "scad": "2026-12-28",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a807ebb16ef04e61b822f11e2a387690",
+  "categoria": "Selezione Professionisti ed Esperti",
+  "nota": "",
+  "media": [
+   "1a444c89-12b0-473c-a139-d132e58cf4bd"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Agrigento",
+  "province": [
+   "Agrigento"
+  ],
+  "ente": "Comune di Lampedusa e Linosa",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Avvio della procedura di interpello dell’Elenco Idonei ASMEL per la copertura di n.01 posto di Istruttore professionalità tecnica ex profilo di Istruttore Tecnico Geometra Cat C1",
+  "profilo": "Tecnico",
+  "studio": "Diploma",
+  "studio_dedotto": true,
+  "posti": 1,
+  "pub": "2026-12-14",
+  "scad": "2026-12-30",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=870dc67a208740b3abb1ab7744b054f5",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "08a79b73-4352-4f67-9364-bbfdecf0b8d6"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Agrigento",
+  "province": [
+   "Agrigento"
+  ],
+  "ente": "Comune di Lampedusa e Linosa",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Avvio della procedura di interpello dell’Elenco Idonei ASMEL per la copertura di n.01 posto di Funzionario Tecnico ex profilo di Istruttore Direttivo Tecnico Cat D1- part-time 18 ore",
+  "profilo": "Tecnico",
+  "studio": "Laurea",
+  "studio_dedotto": true,
+  "posti": 1,
+  "pub": "2026-12-14",
+  "scad": "2026-12-30",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=b904797281b241b6b3b3d5eb2dfab4af",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "8c0b9472-348f-413f-b8e7-fccd55eb6468"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Agrigento",
+  "province": [
+   "Agrigento"
+  ],
+  "ente": "Comune di Lampedusa e Linosa",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Avvio della procedura di interpello dell’Elenco Idonei ASMEL per la copertura di n.02 posti di Funzionario di Amministrativo ex profilo di Istruttore Direttivo Amministrativo Cat D1- part-time 18 ore",
+  "profilo": "Amministrativo",
+  "studio": "Laurea",
+  "studio_dedotto": true,
+  "posti": 2,
+  "pub": "2026-12-14",
+  "scad": "2026-12-30",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=c51989e56d9547cdb3314f71d656d9ad",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "d5875c14-f62b-4f3f-84c5-567e484c7fff"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Enna",
+  "province": [
+   "Enna"
+  ],
+  "ente": "Comune di Aidone",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Avviso pubblico per l'acquisizione di manifestazioni di interesse finalizzate alla nomina del componente esterno unico dell'Ufficio per i Procedimenti Disciplinari (UPD) del Comune di Aidone.",
+  "profilo": "Vari profili",
+  "studio": "Laurea",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-14",
+  "scad": "2026-12-24",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=51f4bee036c84d01a5a1d016a3f6e7d8",
+  "categoria": "Selezione Professionisti ed Esperti",
+  "nota": "",
+  "media": [
+   "1e1216d1-05e7-479b-bb25-5a6a488db796"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Palermo",
+  "province": [
+   "Palermo"
+  ],
+  "ente": "Comune di Cerda",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Progressione verticale ordinaria dall’Area degli Istruttori all’Area dei Funzionari e dell’Elevata Qualificazione per la copertura di n. 1 posto con profilo di Funzionario giuridico-amministrativo",
+  "profilo": "Amministrativo",
+  "studio": "Laurea",
+  "studio_dedotto": true,
+  "posti": 1,
+  "pub": "2026-12-14",
+  "scad": "2026-12-29",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=92a9ca11a6f5410c8e5e63c2a2035014",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "f3dc7eae-2b16-4322-b256-99d8334ed6f0"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Palermo",
+  "province": [
+   "Palermo"
+  ],
+  "ente": "Comune di Cerda",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Progressione verticale ordinaria dall’Area degli Operatori Esperti all’Area degli Istruttori per la copertura di n. 2 posti con profilo professionale di Istruttore amministrativo",
+  "profilo": "Amministrativo",
+  "studio": "Diploma",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-14",
+  "scad": "2026-12-29",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=7bef881300d74f7c9c052b73c0932b24",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "aeefd6ce-f970-4069-b115-d8f472e40574"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Ragusa",
+  "province": [
+   "Ragusa"
+  ],
+  "ente": "Azienda Sanitaria Provinciale Ragusa",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Avviso pubblico, per titoli e colloquio, per la formulazione di una graduatoria urgente per assunzioni a tempo determinato di Dirigente Medico disciplina Chirurgia Generale",
+  "profilo": "Sanitario",
+  "studio": "Laurea",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-14",
+  "scad": "2026-12-24",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=1304785a6c4d4265ac9c3a245f165956",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "1232bca9-01e9-4656-aeb1-3c86441ff978"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Sicilia",
+  "province": [
+   "Sicilia"
+  ],
+  "ente": "Universita' degli Studi di Palermo",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Procedura selettiva, per titoli e colloquio, per l’attribuzione di n. 1 incarico post-doc ai sensi dell'art. 22-bis della L. 240/2010, della durata di 12 mesi – Progetto “AI-PHOQUS\" – Responsabile Scientifico: Prof.ssa Ilenia Tinnirello",
+  "profilo": "Vari profili",
+  "studio": "Non indicato",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-14",
+  "scad": "2027-01-13",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=c964f642a0d14a07b7fc4010d7403311",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "1d5df3f5-8d2b-4c85-a248-052b2945b67f"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Sicilia",
+  "province": [
+   "Sicilia"
+  ],
+  "ente": "Ministero dell'Interno - Dipartimento dei Vigili del Fuoco - DCAFFGEN Area I - Concorsi d'accesso",
+  "regioni": [
+   "Emilia Romagna",
+   "Liguria",
+   "Veneto",
+   "Lombardia",
+   "Lazio",
+   "Marche",
+   "Molise",
+   "Puglia",
+   "Piemonte",
+   "Basilicata",
+   "Sicilia",
+   "Campania",
+   "Umbria",
+   "Abruzzo",
+   "Calabria",
+   "Toscana",
+   "Sardegna",
+   "Friuli Venezia Giulia"
+  ],
+  "fuori_sicilia": true,
+  "titolo": "Ministero dell'Interno - Dipartimento dei Vigili del fuoco del soccorso pubblico e della difesa civile - Concorso pubblico, per esami, a 15 posti nella qualifica di ispettore antincendi del Corpo nazionale dei vigili del fuoco.",
+  "profilo": "Vari profili",
+  "studio": "Laurea",
+  "studio_dedotto": false,
+  "posti": 15,
+  "pub": "2026-12-14",
+  "scad": "2027-01-13",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9fae75b23d07472e96ee7058d94ef895",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "5f77a065-be4e-4d9d-8fd9-1daf0abec226"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Messina",
+  "province": [
+   "Messina"
+  ],
+  "ente": "Irccs Centro Neurolesi Bonino Pulejo",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "AVVISO DI SELEZIONE PUBBLICA, PER TITOLI E COLLOQUIO, PER LA COPERTURA, A TEMPO DETERMINATO, PER SOSTITUZIONE DI PERSONALE ASSENTE PER MALATTIA E/O GRAVIDANZA, INFORTUNIO O ASPETTATIVA, O ASSENZE PROLUNGATE A QUALSIASI TITOLO PER DIRIGENTE MEDICO DI CHIRURGIA GENERALE.",
+  "profilo": "Sanitario",
+  "studio": "Laurea",
+  "studio_dedotto": true,
+  "posti": 1,
+  "pub": "2026-12-14",
+  "scad": "2026-12-28",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=ad58710b78d540dc8fd089e8d7ea978d",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "e1a97534-43b1-40d2-9059-7cb9f93d5e41"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
   "prov": "Palermo",
   "province": [
    "Palermo"
