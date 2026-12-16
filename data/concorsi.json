@@ -1,5 +1,207 @@
 [
  {
+  "prov": "Siracusa",
+  "province": [
+   "Siracusa"
+  ],
+  "ente": "Comune di Priolo Gargallo",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "PROCEDURA DI INTERPELLO ASMEL A SEGUITO DI ACCORDO PER LA GESTIONE ASSOCIATA DELLA FORMAZIONE DI ELENCHI DI IDONEI PER LE ASSUNZIONI DI PERSONALE DI CUI ALL’ARTICOLO 3 BIS DEL D.L. N. 80/2021 –FUNZIONARIO CONTABILE (AREA DEI FUNZIONARI E DELL’ELEVATA QUALIFICAZIONE) EX PROFILO DI ISTRUTTORE DIRETTIVO CONTABILE CAT. D",
+  "profilo": "Contabile",
+  "studio": "Laurea",
+  "studio_dedotto": true,
+  "posti": 1,
+  "pub": "2026-12-16",
+  "scad": "2026-12-31",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=271bc45c13374aa49632dcdb25e389ab",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "3b8bbd23-0ca3-41d7-94d2-5ca1de269480"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Siracusa",
+  "province": [
+   "Siracusa"
+  ],
+  "ente": "Comune di Priolo Gargallo",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "PROCEDURA DI INTERPELLO ASMEL A SEGUITO DI ACCORDO PER LA GESTIONE ASSOCIATA DELLA FORMAZIONE DI ELENCHI DI IDONEI PER LE ASSUNZIONI DI PERSONALE DI CUI ALL’ARTICOLO 3 BIS DEL D.L. N. 80/2021 –ISTRUTTORE AMMINISTRATIVO (AREA DEGLI ISTRUTTORI) EX PROFILO DI ISTRUTTORE AMMINISTRATIVO CAT. C",
+  "profilo": "Amministrativo",
+  "studio": "Diploma",
+  "studio_dedotto": true,
+  "posti": 1,
+  "pub": "2026-12-16",
+  "scad": "2026-12-31",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=8245f0ae82f04d5fae3e2f391ebc6f22",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "ddc762e2-3b15-4450-bf11-278717027557"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Palermo",
+  "province": [
+   "Palermo"
+  ],
+  "ente": "Azienda Ospedaliera Ospedali Riuniti Villa Sofia Cervello",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "AOOR Villa Sofia - Cervello Palermo - Concorso pubblico a tempo indeterminato di Dirigente Medico per le UU.OO.CC. di Medicina e Chirurgia d'Accettazione e d'Urgenza aziendali",
+  "profilo": "Sanitario",
+  "studio": "Laurea",
+  "studio_dedotto": true,
+  "posti": 5,
+  "pub": "2026-12-16",
+  "scad": "2027-01-15",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=f64ccde36e6a4462a94b4df9ca9608e2",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "fca4003a-20e4-4193-ab3e-64533a5e317e"
+  ]
+ },
+ {
+  "prov": "Siracusa",
+  "province": [
+   "Siracusa"
+  ],
+  "ente": "Comune di Priolo Gargallo",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "PROGRESSIONE VERTICALE IN DEROGA PER VARI PROFILI PROFESSIONALI DI FUNZIONARI ED EQ",
+  "profilo": "Tecnico",
+  "studio": "Laurea",
+  "studio_dedotto": true,
+  "posti": 1,
+  "pub": "2026-12-16",
+  "scad": "2026-12-31",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=63cf77437f4c4513a14e804770201554",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [],
+  "studio_fonte": "nessun PDF allegato",
+  "analisi": 2
+ },
+ {
+  "prov": "Siracusa",
+  "province": [
+   "Siracusa"
+  ],
+  "ente": "Comune di Priolo Gargallo",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "PROGRESSIONE VERTICALE IN DEROGA PER VARI PROFILI PROFESSIONALI DI ISTRUTTORI",
+  "profilo": "Tecnico",
+  "studio": "Diploma",
+  "studio_dedotto": true,
+  "posti": 2,
+  "pub": "2026-12-16",
+  "scad": "2026-12-31",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=bc4615383f95425e8e28f4d92a330e45",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [],
+  "studio_fonte": "nessun PDF allegato",
+  "analisi": 2
+ },
+ {
+  "prov": "Palermo",
+  "province": [
+   "Palermo"
+  ],
+  "ente": "Comune di Cinisi",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "SELEZIONE PUBBLICA PER IL CONFERIMENTO DI UN INCARICO DI ALTA SPECIALIZZAZIONE PROFESSIONALE AI SENSI DELL'ART. 110 COMMA 1 DEL D.LGS. 267/2000 DI UN FUNZIONARIO TECNICO",
+  "profilo": "Tecnico",
+  "studio": "Laurea",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-16",
+  "scad": "2026-12-27",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=f39b4d8703c347b885cc49bfde9a7db5",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "ea8f1538-b21d-4901-8d5b-5ea12b17bfff"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Palermo",
+  "province": [
+   "Palermo"
+  ],
+  "ente": "Universita' degli Studi di Palermo",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Avviso di mobilità volontaria compartimentale ai sensi dell’art. 30 del D.Lgs. 165/01 e ss.mm.ii. e dell’art. 57 del CCNL 2006/2009 del Comparto Università riservato al personale in assegnazione temporanea, in posizione di comando, presso l’Università degli Studi di Palermo - 1 posto Area dei Collaboratori destinato al Centro di sostenibilità e transizione ecologica di Ateneo",
+  "profilo": "Amministrativo",
+  "studio": "Vari",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-16",
+  "scad": "2027-01-15",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=38a7a46db1ec43ed978a2c8e9b9eb5ec",
+  "categoria": "Avvisi di mobilità",
+  "nota": "",
+  "media": [
+   "7a5b6148-e251-4d61-8b3b-fad6ae380c7e"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Palermo",
+  "province": [
+   "Palermo"
+  ],
+  "ente": "Istituto Nazionale di Astrofisica - INAF",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "incarico post-doc, durata 12 mesi, prorogabile/rinnovabile, “Supporto attività di integrazione e verifica del Telescope Assembly missione spaziale Ariel e e alla caratterizzazione e verifica delle relative prestazioni ottiche e optomeccaniche\" Cod: 2026INAFINCPOS-OPA-105042804-001",
+  "profilo": "Vari profili",
+  "studio": "Laurea",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-16",
+  "scad": "2026-12-31",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=c50e122196ae4740976e637e5aeb93a4",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "831ffbc0-dfd0-42b1-a92f-2a1d9a61e954"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
   "prov": "Catania",
   "province": [
    "Catania"
