@@ -1,5 +1,368 @@
 [
  {
+  "prov": "Catania",
+  "province": [
+   "Catania"
+  ],
+  "ente": "Citta' Metropolitana di Catania",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "CITTA' METROPOLITANA DI CATANIA - AVVISO DI PROCEDURA SELETTIVA PUBBLICA FINALIZZATA ALL’ACQUISIZIONE DI MANIFESTAZIONI DI INTERESSE PER LA NOMINA DI COMPONENTE DELL’ORGANISMO INDIPENDENTE DI VALUTAZIONE DELLA PERFORMANCE IN FORMA COLLEGIALE",
+  "profilo": "Vari profili",
+  "studio": "Non indicato",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-15",
+  "scad": "2027-01-14",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=8cc125bce729407f8fce9272f1e31555",
+  "categoria": "Avviso OIV ",
+  "nota": "",
+  "media": [
+   "7a8f5122-d4e3-4812-aa91-8fff16df2b49"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Ragusa",
+  "province": [
+   "Ragusa"
+  ],
+  "ente": "Comune di Ragusa",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "AVVISO FINALIZZATO AD INDIVIDUARE IL PERSONALE NON DIRIGENZIALE IN POSSESSO DEI REQUISITI PER IL RECLUTAMENTO SPECIALE TRANSITORIO (C.D.STABILIZZAZIONE) DI CUI ALL’ART. 3, COMMA 5, DEL DECRETO LEGGE 22 APRILE 2023, N. 44, CONVERTITO CON MODIFICAZIONI DALLA LEGGE 21 GIUGNO 2023, N. 74, PER LA COPERTURA A TEMPO PIENO E INDETERMINATO DI N.1 POSTO DI OPERATORE ESPERTO SERVIZI PER L’INFANZIA (EX CAT.B) PRESSO GLI ASILI NIDO COMUNALI.",
+  "profilo": "Vari profili",
+  "studio": "Non indicato",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-15",
+  "scad": "2026-12-27",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=2143742114fc4780b6dffd8bf871176e",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "4585ec86-565e-41ba-a7cc-d8c1f38abab9"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Agrigento",
+  "province": [
+   "Agrigento"
+  ],
+  "ente": "Comune di Lampedusa e Linosa",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Avvio della procedura di interpello dell’Elenco Idonei ASMEL per la copertura di n.03 posti di Istruttore ex Istruttore Amministrativo Cat. C1 a tempo pieno e determinato",
+  "profilo": "Amministrativo",
+  "studio": "Diploma",
+  "studio_dedotto": true,
+  "posti": 3,
+  "pub": "2026-12-15",
+  "scad": "2026-12-30",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9d7f6b04e186464c9da896c40991985d",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "82a73dd0-2656-43b9-9540-3748cb970e4e"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Ragusa",
+  "province": [
+   "Ragusa"
+  ],
+  "ente": "Comune di Ragusa",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "AVVISO FINALIZZATO AD INDIVIDUARE IL PERSONALE NON DIRIGENZIALE IN POSSESSO DEI REQUISITI PER IL RECLUTAMENTO SPECIALE TRANSITORIO (C.D.STABILIZZAZIONE) DI CUI ALL’ART. 3, COMMA 5, DEL DECRETO LEGGE 22 APRILE 2023, N. 44, CONVERTITO CON MODIFICAZIONI DALLA LEGGE 21 GIUGNO 2023, N. 74, PER LA COPERTURA A TEMPO PIENO E INDETERMINATO DI N.3 POSTI DI ISTRUTTORE SOCIO – EDUCATIVO (EX CAT.C) PRESSO GLI ASILI NIDO COMUNALI.",
+  "profilo": "Amministrativo",
+  "studio": "Diploma",
+  "studio_dedotto": true,
+  "posti": 3,
+  "pub": "2026-12-15",
+  "scad": "2026-12-27",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=811c2f27712443b49417c334ff3197b6",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "aff329bc-ec1d-4ca4-9d96-bc7766d2d61e"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Messina",
+  "province": [
+   "Messina"
+  ],
+  "ente": "Comune di Messina",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "AVVISO PER LA PRESENTAZIONE DELLA DOMANDA DI STABILIZZAZIONE RISERVATA AI SOGGETTI IN POSSESSO DEI REQUISITI PREVISTI DALL’ART. 3, COMMA 5, D.L. 22/04/2023, N. 44 (CONV. L. 21/06/2023, N. 74), E DALL’ART. 20, COMMA 1, D.LGS. 75/2017, FINALIZZATA ALLA COPERTURA CON CONTRATTO A TEMPO PIENO E INDETERMINATO DI N. 2 UNITÀ NEL PROFILO DI “FUNZIONARIO AMMINISTRATIVO” E N. 2 UNITÀ NEL PROFILO DI “FUNZIONARIO LEGALE”- AREA DEI FUNZIONARI E DELL’ELEVATA QUALIFICAZIONE",
+  "profilo": "Amministrativo",
+  "studio": "Laurea",
+  "studio_dedotto": false,
+  "posti": 4,
+  "pub": "2026-12-15",
+  "scad": "2026-12-25",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=7a97008cf803408189d718d7caa99fde",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "9d2f6e12-337c-4099-b2d9-a3293379c946"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Messina",
+  "province": [
+   "Messina"
+  ],
+  "ente": "Comune di Messina",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "AVVISO PER LA PRESENTAZIONE DELLA DOMANDA DI STABILIZZAZIONE RISERVATA AI SOGGETTI IN POSSESSO DEI REQUISITI PREVISTI DALL’ART. 3, COMMA 5, D.L. 22/04/2023, N. 44 (CONV. L. 21/06/2023, N. 74), E DALL’ART. 20, COMMA 1, D.LGS. 75/2017, FINALIZZATA ALLA COPERTURA CON CONTRATTO A TEMPO PIENO E INDETERMINATO DI N. 4 UNITÀ NEL PROFILO PROFESSIONALE DI “ASSISTENTE SOCIALE”- AREA DEI FUNZIONARI E DELL’ELEVATA QUALIFICAZIONE.",
+  "profilo": "Educativo/Sociale",
+  "studio": "Laurea",
+  "studio_dedotto": false,
+  "posti": 4,
+  "pub": "2026-12-15",
+  "scad": "2026-12-25",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=42806e0d38014f3ab7d0301b11989009",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "b63fc471-0d46-470c-aae3-348723177a2d"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Agrigento",
+  "province": [
+   "Agrigento"
+  ],
+  "ente": "Comune di Lampedusa e Linosa",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Avvio della procedura di interpello dell’Elenco Idonei ASMEL per la copertura di n.01 posto di Operatore Esperto ex Collaboratore Amministrativo Cat B1",
+  "profilo": "Amministrativo",
+  "studio": "Non indicato",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-15",
+  "scad": "2026-12-30",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=43ca1b884f19442981c9526d9353b2fa",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "126fffe1-e99b-43ea-b606-617857438e30"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Caltanissetta",
+  "province": [
+   "Caltanissetta"
+  ],
+  "ente": "Comune di San Cataldo",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "AVVISO PUBBLICO DI MOBILITÀ VOLONTARIA EX ART. 30, C.1, D. LGS. N. 165/2001 E SS.MM. II ASSUNZIONE A TEMPO PIENO E INDET. N. 2 ISTRUTTORI TECNICI AREA DEGLI ISTRUTTORI CCNL- COMPARTO FUNZIONI LOCALI",
+  "profilo": "Tecnico",
+  "studio": "Diploma",
+  "studio_dedotto": true,
+  "posti": 2,
+  "pub": "2026-12-15",
+  "scad": "2027-01-15",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9a508a7695bf44bfa963ccf8af30dae0",
+  "categoria": "Avvisi di mobilità",
+  "nota": "",
+  "media": [
+   "dd155d64-7738-44f6-aade-8ed04cc8eeef"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Catania",
+  "province": [
+   "Catania"
+  ],
+  "ente": "Istituto Nazionale di Fisica Nucleare",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Concorso per titoli ed esami per un posto per il profilo professionale di Collaboratore Tecnico E.R. di VI livello professionale con contratto di lavoro a tempo determinato - Cod. TD/LNS/C6/29384",
+  "profilo": "Tecnico",
+  "studio": "Diploma",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-15",
+  "scad": "2026-12-30",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=fe840bb053804907a9e9cdd92bc0d90c",
+  "categoria": "Concorso",
+  "nota": ""
+ },
+ {
+  "prov": "Caltanissetta",
+  "province": [
+   "Caltanissetta"
+  ],
+  "ente": "Comune di San Cataldo",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "AVVISO PUBBLICO DI MOBILITÀ VOLONTARIA EX ART. 30, C.1, D. LGS. N. 165/2001 E SS.MM. II ASSUNZIONE A TEMPO PIENO E INDET. N. 2 ISTRUTTORI AMMINISTRATIVI AREA DEGLI ISTRUTTORI CCNL- COMPARTO FUNZIONI LOCALI",
+  "profilo": "Amministrativo",
+  "studio": "Diploma",
+  "studio_dedotto": true,
+  "posti": 2,
+  "pub": "2026-12-15",
+  "scad": "2027-01-15",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=0c8c4ec393584cb4a0c49a09def1b8bb",
+  "categoria": "Avvisi di mobilità",
+  "nota": "",
+  "media": [
+   "c248c1a7-36d1-4d7f-ab10-81a97372de78"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Caltanissetta",
+  "province": [
+   "Caltanissetta"
+  ],
+  "ente": "Comune di San Cataldo",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "AVVISO PUBBLICO DI MOBILITÀ VOLONTARIA ESTERNA PER PASSAGGIO DIRETTO TRA PUBBLICHE AMMINISTRAZIONI EX ART. 30, COMMA 1, D. LGS. N. 165/2001 E SS.MM. II PER L'ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI N 1 FUNZIONARIO CONTABILE APPARTENENTE ALL'AREA DEI FUNZIONARI E.Q. DEL CCNL- COMPARTO FUNZIONI LOCALI VIGENTE",
+  "profilo": "Contabile",
+  "studio": "Laurea",
+  "studio_dedotto": true,
+  "posti": 1,
+  "pub": "2026-12-15",
+  "scad": "2027-01-15",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=757091120b87486b912f1cd861faa733",
+  "categoria": "Avvisi di mobilità",
+  "nota": "",
+  "media": [
+   "497cdeb3-3284-46df-8bf2-71f34c12f907"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Palermo",
+  "province": [
+   "Palermo"
+  ],
+  "ente": "Regione Siciliana - U.F.E. Dipartimento Funzione Pubblica e Personale",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Avviso pubblico per la stabilizzazione di n. 4 unità di personale non dirigenziale, ai sensi dell’art. 8, comma 5, del decreto-legge n. 25 del 2025, convertito, con modificazioni, dalla legge 9 maggio 2025, n. 69.",
+  "profilo": "Amministrativo",
+  "studio": "Laurea",
+  "studio_dedotto": false,
+  "posti": 4,
+  "pub": "2026-12-15",
+  "scad": "2026-12-17",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=5af78faa83914daabedc107fbcc3d62c",
+  "categoria": "Selezione Professionisti ed Esperti",
+  "nota": "",
+  "media": [
+   "a22c6ebf-1fad-4ef0-a6e2-60f1c1faf83d"
+  ],
+  "studio_fonte": "bando PDF (OCR)",
+  "analisi": 2
+ },
+ {
+  "prov": "Palermo",
+  "province": [
+   "Palermo"
+  ],
+  "ente": "Agenzia Nazionale per L'Amministrazione e La Destinazione Dei Beni Sequestrati e Confiscati alla Criminalita' Organizzata",
+  "regioni": [
+   "Calabria",
+   "Lombardia",
+   "Campania",
+   "Lazio",
+   "Sicilia"
+  ],
+  "fuori_sicilia": true,
+  "titolo": "ANBSC-Concorso per esami riservato alle persone disabili e alle cat. protette di cui agli artt.1,3 e 18,co 2 della L.68/99 per il reclutamento a tempo pieno e indeterminato di n.16 unità di personale",
+  "profilo": "Amministrativo",
+  "studio": "Vari",
+  "studio_dedotto": false,
+  "posti": 7,
+  "pub": "2026-12-15",
+  "scad": "2027-01-14",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=2fe796b07cfd490b927a59e87d949183",
+  "categoria": "Concorsi DFP – Formez Pa",
+  "nota": "",
+  "media": [
+   "c3cf0ae3-ccf6-455b-8997-5d5ead3b36f5"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Sicilia",
+  "province": [
+   "Sicilia"
+  ],
+  "ente": "Universita' degli Studi di Palermo",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Procedura selettiva, per titoli e colloquio, per l’attribuzione di n. 1 incarico post-doc ai sensi dell'art. 22-bis della L. 240/2010, della durata di 12 mesi – Progetto “IGEA\" – Responsabile Scientifico: Dott. Giovanni Cicceri",
+  "profilo": "Vari profili",
+  "studio": "Non indicato",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-15",
+  "scad": "2027-01-14",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=94fe73b59a824486bdb3552fa5f78b27",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "61c2d090-4f46-4e10-b47a-eae17e538e82"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
   "prov": "Caltanissetta",
   "province": [
    "Caltanissetta"
@@ -195,7 +558,7 @@
   "profilo": "Amministrativo",
   "studio": "Diploma",
   "studio_dedotto": false,
-  "posti": 1,
+  "posti": 2,
   "pub": "2026-12-14",
   "scad": "2026-12-29",
   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=7bef881300d74f7c9c052b73c0932b24",
@@ -324,6 +687,58 @@
   "nota": "",
   "media": [
    "e1a97534-43b1-40d2-9059-7cb9f93d5e41"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Catania",
+  "province": [
+   "Catania"
+  ],
+  "ente": "Comune di Linguaglossa",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "AVVISO PROCEDURA DI STABILIZZAZIONE RISERVATA AI SOGGETTI IN POSSESSO DEI REQUISITI PREVISTI DALL'ART. 3, COMMA 5, DEL DECRETO LEGGE N. 44 DEL 22 APRILE 2023, FINALIZZATA ALL'ASSUNZIONE A TEMPO INDETERMINATO E PARZIALE (24 ORE) DI N. 1 UNITÀ DI PERSONALE CON IL PROFILO PROFESSIONALE DI \"ISTRUTTORE AMMINISTRATIVO\", AREA DEGLI ISTRUTTORI. COMUNE DI LINGUAGLOSSA",
+  "profilo": "Amministrativo",
+  "studio": "Diploma",
+  "studio_dedotto": true,
+  "posti": 1,
+  "pub": "2026-12-14",
+  "scad": "2026-12-28",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=f48d4f36c4084eb0805580560d10b697",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "573f1e00-3f06-4feb-a598-3fd5c05197d8"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Catania",
+  "province": [
+   "Catania"
+  ],
+  "ente": "Comune di Linguaglossa",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "AVVISO PROCEDURA DI STABILIZZAZIONE RISERVATA AI SOGGETTI IN POSSESSO DEI REQUISITI PREVISTI DALL'ART. 3, COMMA 5, DEL DECRETO LEGGE N. 44 DEL 22 APRILE 2023, FINALIZZATA ALL'ASSUNZIONE A TEMPO INDETERMINATO E PIENO DI N. 1 UNITÀ DI PERSONALE CON IL PROFILO PROFESSIONALE DI \"ASSISTENTE SOCIALE\", AREA DEI FUNZIONARI E DELL'ELEVATA QUALIFICAZIONE.",
+  "profilo": "Educativo/Sociale",
+  "studio": "Laurea",
+  "studio_dedotto": true,
+  "posti": 1,
+  "pub": "2026-12-14",
+  "scad": "2026-12-28",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=4de9ce48ed76448a8f1b7633dd17afc9",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "0cc9da0e-75a6-46cf-b695-b476746df905"
   ],
   "studio_fonte": "bando PDF (nessun titolo trovato)",
   "analisi": 2
