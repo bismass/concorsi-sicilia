@@ -1,5 +1,81 @@
 [
  {
+  "prov": "Palermo",
+  "province": [
+   "Palermo"
+  ],
+  "ente": "Azienda Ospedaliera Ospedali Riuniti Villa Sofia Cervello",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "AOOR Villa Sofia - Cervello Palermo - Avviso pubblico di mobilità volontaria, ai sensi dell’art. 30 del d.lgs. n. 165/01, di n. 1 posto di Dirigente Medico per l’U.O.C. di Chirurgia Toracica",
+  "profilo": "Sanitario",
+  "studio": "Laurea",
+  "studio_dedotto": true,
+  "posti": 1,
+  "pub": "2026-12-17",
+  "scad": "2027-01-16",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=dd65cf941f324839add8d3aadc20ad6e",
+  "categoria": "Avvisi di mobilità",
+  "nota": "",
+  "media": [],
+  "studio_fonte": "nessun PDF allegato",
+  "analisi": 2
+ },
+ {
+  "prov": "Sicilia",
+  "province": [
+   "Sicilia"
+  ],
+  "ente": "Universita' degli Studi di Palermo",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Procedura selettiva, per titoli e colloquio, per l’attribuzione di n. 1 contratto di ricerca ai sensi dell'art. 22 della L. 240/2010, di durata biennale – Progetto \"BioSlow\" – Responsabile della ricerca: Prof.ssa Carla Gentile",
+  "profilo": "Vari profili",
+  "studio": "Non indicato",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-17",
+  "scad": "2027-01-16",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=4bf2f7d81feb4d4d8f633237a82fe926",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "6444cd74-9a12-4301-9d99-d1b9c49199ae"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Messina",
+  "province": [
+   "Messina"
+  ],
+  "ente": "Comune di Capo D'Orlando",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "AVVISO DI INTERPELLO INTERNO per la manifestazione di interesse finalizzata alla ricontrattualizzazione di n. 90 rapporti di lavoro a tempo parziale (25 ore), mediante incremento permanente a 28 dell'orario settimanale di lavoro del personale dipendente, appartenente a tutte le Aree professionali dell’Ente, di cui alla dotazione organica e di cui dispone oggi l’Ente e corrispondenti ai posti occupati.",
+  "profilo": "Vari profili",
+  "studio": "Laurea",
+  "studio_dedotto": true,
+  "posti": 90,
+  "pub": "2026-12-17",
+  "scad": "2027-01-08",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=3fc3363f02014cae8d6d417070e4011f",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "c1fa3d06-0ab1-45a3-b9c3-a9056419f87e"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
   "prov": "Siracusa",
   "province": [
    "Siracusa"
@@ -15,7 +91,7 @@
   "studio_dedotto": true,
   "posti": 1,
   "pub": "2026-12-16",
-  "scad": "2026-12-31",
+  "scad": "2027-01-02",
   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=271bc45c13374aa49632dcdb25e389ab",
   "categoria": "Concorso",
   "nota": "",
@@ -41,7 +117,7 @@
   "studio_dedotto": true,
   "posti": 1,
   "pub": "2026-12-16",
-  "scad": "2026-12-31",
+  "scad": "2027-01-02",
   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=8245f0ae82f04d5fae3e2f391ebc6f22",
   "categoria": "Concorso",
   "nota": "",
@@ -197,6 +273,214 @@
   "nota": "",
   "media": [
    "831ffbc0-dfd0-42b1-a92f-2a1d9a61e954"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Trapani",
+  "province": [
+   "Trapani"
+  ],
+  "ente": "Azienda Sanitaria Provinciale di Trapani",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Avviso Pubblico di selezione per il conferimento di n.1 incarico libero-professionale di Responsabile Finanziario di progetto, ai sensi dell’art 7. co.6 del D.LGS. n. 165/2001. Progetto “TÉLÉ-MÉD-ISOLÉS - Services innovants de télémédecine a impact euro-méditerranéen pour les sujets en conditions d’isolement”. Codice progetto: A1-4.5.127 - CUP G94D25001170006",
+  "profilo": "Contabile",
+  "studio": "Vari",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-16",
+  "scad": "2026-12-31",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=c61560e741154a2b9fa4a15dc7aabe25",
+  "categoria": "Selezione Professionisti ed Esperti",
+  "nota": "",
+  "media": [
+   "0fad04f5-c82c-4202-aa26-e7cd6a34e942"
+  ],
+  "studio_fonte": "bando PDF (OCR)",
+  "analisi": 2
+ },
+ {
+  "prov": "Trapani",
+  "province": [
+   "Trapani"
+  ],
+  "ente": "Azienda Sanitaria Provinciale di Trapani",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Avviso Pubblico di selezione, mediante valutazione comparativa dei curricula, per il conferimento di incarichi libero professionali ai sensi dell’art. 15 octies del D. Lgs. 502/92 ai fini della realizzazione di un centro semi-residenziale per l’accoglienza e la presa in carico delle persone affette da Gioco d’Azzardo Patologico – GAP, ex co. 946, art. 1, L. 208/2015",
+  "profilo": "Vari profili",
+  "studio": "Laurea",
+  "studio_dedotto": false,
+  "posti": 51,
+  "pub": "2026-12-16",
+  "scad": "2026-12-31",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=39f105501e584d7185a31fe6a659e324",
+  "categoria": "Selezione Professionisti ed Esperti",
+  "nota": "",
+  "media": [
+   "b02132c1-ba80-47e9-92c4-cef2fbf3eab3"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Messina",
+  "province": [
+   "Messina"
+  ],
+  "ente": "Comune di Capo D'Orlando",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "AVVISO DI SELEZIONE INTERNA MEDIANTE VALUTAZIONE COMPARATIVA DEI CURRICULA PER LA PROGRESSIONE VERTICALE, AI SENSI DELL’ART. 3 DEL D.L.80/2021 E SS.MM.II., RISERVATO AI DIPENDENTI DEL COMUNE DI CAPO D’ORLANDO, PER LA COPERTURA DI N. 1 POSTO A TEMPO PIENO E INDETERMINATO DI “FUNZIONARIO/EQ - POLIZIA MUNICIPALE”.",
+  "profilo": "Amministrativo",
+  "studio": "Vari",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-16",
+  "scad": "2027-01-14",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=cec0ea62a1c74134b02a66054d4cb70c",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "3755dc06-d141-49a1-bd71-622735c6c6f2"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Messina",
+  "province": [
+   "Messina"
+  ],
+  "ente": "Comune di Capo D'Orlando",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "AVVISO DI SELEZIONE INTERNA MEDIANTE VALUTAZIONE COMPARATIVA DEI CURRICULA PER LA PROGRESSIONE VERTICALE, AI SENSI DELL’ART. 3 DEL D.L.80/2021 E SS.MM.II., RISERVATO AI DIPENDENTI DEL COMUNE DI CAPO D’ORLANDO, PER LA COPERTURA DI N. 2 POSTI A TEMPO INDETERMINATO DI “FUNZIONARIO/EQ”, AMMINISTRATIVO / CONTABILE NEL SETTORE ECONOMICO- FINANZIARIO SERVIZIO TRIBUTI.",
+  "profilo": "Amministrativo",
+  "studio": "Laurea",
+  "studio_dedotto": false,
+  "posti": 2,
+  "pub": "2026-12-16",
+  "scad": "2027-01-14",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=524a019ced134bad946e47e77e826eaa",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "5e855b5f-19b5-4dbf-b08b-16618fdb5d3d"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Messina",
+  "province": [
+   "Messina"
+  ],
+  "ente": "Comune di Capo D'Orlando",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "AVVISO DI SELEZIONE INTERNA MEDIANTE VALUTAZIONE COMPARATIVA DEI CURRICULA PER LA PROGRESSIONE VERTICALE, AI SENSI DELL’ART. 3 DEL D.L.80/2021 E SS.MM.II., RISERVATO AI DIPENDENTI DEL COMUNE DI CAPO D’ORLANDO, PER LA COPERTURA DI ”N. 1 POSTO NEL SETTORE AA.GG - A TEMPO PARZIALE (25 ORE) E INDETERMINATO DI “ISTRUTTORE”",
+  "profilo": "Amministrativo",
+  "studio": "Diploma",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-16",
+  "scad": "2027-01-14",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=816fd96136134edfbcc4a1562428e99c",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "b13aeb3b-49ad-4c6a-a301-5fd502dc531f"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Messina",
+  "province": [
+   "Messina"
+  ],
+  "ente": "Comune di Capo D'Orlando",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "AVVISO DI SELEZIONE INTERNA MEDIANTE VALUTAZIONE COMPARATIVA DEI CURRICULA PER LA PROGRESSIONE VERTICALE, AI SENSI DELL’ART. 3 DEL D.L.80/2021 E SS.MM.II., RISERVATO AI DIPENDENTI DEL COMUNE DI CAPO D’ORLANDO, PER LA COPERTURA DI ”N. 1 POSTO NEL SETTORE AA.GG. N. 1 NEL SETTORE ECONOMICO-FINANZIARIO - SERVIZIO TRIBUTI E N. 1 NEL SETTORE SERVIZI SOCIALI” A TEMPO PIENO E INDETERMINATO DI “OPERATORE ESPERTO-ESECUTORE.",
+  "profilo": "Contabile",
+  "studio": "Diploma",
+  "studio_dedotto": false,
+  "posti": 3,
+  "pub": "2026-12-16",
+  "scad": "2027-01-14",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=475a4ec70d5c46bf9711947c439c46a0",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "b484ef95-81d3-4609-bd8d-6afe9b56b2d7"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Messina",
+  "province": [
+   "Messina"
+  ],
+  "ente": "Comune di Capo D'Orlando",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "AVVISO DI SELEZIONE INTERNA MEDIANTE VALUTAZIONE COMPARATIVA DEI CURRICULA PER LA PROGRESSIONE VERTICALE, IN DEROGA AI SENSI DELL’ART. 3 DEL D.L.80/2021 E SS.MM.II., RISERVATO AI DIPENDENTI DEL COMUNE DI CAPO D’ORLANDO, PER LA COPERTURA DI ”N. 1 POSTO NEL SETTORE TECNICO – LL.PP. Ufficio CONTRATTI -A TEMPO PARZIALE (25 ORE) E INDETERMINATO DI “ISTRUTTORE”",
+  "profilo": "Amministrativo",
+  "studio": "Diploma",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-16",
+  "scad": "2027-01-14",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=c4e22c8dec02431ba3447c1f11c81070",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "e7841f85-535d-47e7-af39-4c79810b08ae"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Messina",
+  "province": [
+   "Messina"
+  ],
+  "ente": "Comune di Capo D'Orlando",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "AVVISO DI SELEZIONE INTERNA PER LA COPERTURA DI N. 1 POSTO A TEMPO PARZIALE (25 ORE) E INDETERMINATO DI “FUNZIONARIO/EQ AMM_",
+  "profilo": "Amministrativo",
+  "studio": "Laurea",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-16",
+  "scad": "2027-01-14",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=fdf18399dcd245eeb5c6b78619156810",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "5efb1d0c-be6c-4bdb-8317-f8287e5cc1c6"
   ],
   "studio_fonte": "bando PDF",
   "analisi": 2
