@@ -1,5 +1,57 @@
 [
  {
+  "prov": "Messina",
+  "province": [
+   "Messina"
+  ],
+  "ente": "Comune di Naso",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "BANDO DI CONCORSO PUBBLICO, PER ESAMI, PER LA COPERTURA DI N. 2 POSTI A TEMPO PARZIALE E INDETERMINATO DI FUNZIONARIO TECNICO/EQ - indetto dal Comune di Naso",
+  "profilo": "Tecnico",
+  "studio": "Laurea",
+  "studio_dedotto": false,
+  "posti": 2,
+  "pub": "2026-12-18",
+  "scad": "2027-01-18",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=901b1fe1dec14f4788214db8387876bc",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "f8d15834-b560-430f-9256-a73685f3e5b6"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Messina",
+  "province": [
+   "Messina"
+  ],
+  "ente": "Autorita' di Sistema portuale dello Stretto",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Mobilità volontaria tra AdSP per n. 1 posto di Quadro A – Ufficio Appalti e Gare",
+  "profilo": "Vari profili",
+  "studio": "Laurea",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-18",
+  "scad": "2027-01-18",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=5a634f40c5ab4848854e2d42d885b355",
+  "categoria": "Avvisi di mobilità",
+  "nota": "",
+  "media": [
+   "5eaebaf2-95ae-4aef-b77d-60476c5e4d72"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
   "prov": "Palermo",
   "province": [
    "Palermo"
@@ -73,6 +125,200 @@
    "c1fa3d06-0ab1-45a3-b9c3-a9056419f87e"
   ],
   "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Palermo",
+  "province": [
+   "Palermo"
+  ],
+  "ente": "Azienda Ospedaliera Ospedali Riuniti Villa Sofia Cervello",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "AOOR Villa Sofia - Cervello Palermo - Concorso pubblico, per titoli ed esami, di Dirigente Medico di Medicina Fisica e Riabilitazione",
+  "profilo": "Sanitario",
+  "studio": "Laurea",
+  "studio_dedotto": true,
+  "posti": 2,
+  "pub": "2026-12-17",
+  "scad": "2027-01-16",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=7aa59d145a944c91831da4bd084f2c76",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [],
+  "studio_fonte": "nessun PDF allegato",
+  "analisi": 2
+ },
+ {
+  "prov": "Sicilia",
+  "province": [
+   "Sicilia"
+  ],
+  "ente": "Istituto Nazionale per l'Assicurazione contro gli Infortuni sul Lavoro - INAIL",
+  "regioni": [
+   "Veneto",
+   "Friuli Venezia Giulia",
+   "Sardegna",
+   "Molise",
+   "Abruzzo",
+   "Piemonte",
+   "Basilicata",
+   "Toscana",
+   "Lombardia",
+   "Marche",
+   "Lazio",
+   "Liguria",
+   "Umbria",
+   "Sicilia",
+   "Emilia Romagna"
+  ],
+  "fuori_sicilia": true,
+  "titolo": "INAIL - Concorso pubblico, per titoli ed esami, per l’assunzione a tempo pieno e indeterminato di n. 109 unità di personale con profilo professionale di Collaboratore tecnico enti di ricerca.",
+  "profilo": "Tecnico",
+  "studio": "Diploma",
+  "studio_dedotto": false,
+  "posti": 8,
+  "pub": "2026-12-17",
+  "scad": "2027-01-16",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a14cdbbccabc4dc8be92b88ae2e3679d",
+  "categoria": "Concorsi DFP – Formez Pa",
+  "nota": "",
+  "media": [
+   "aee5a1b7-37b3-47a2-ad25-79191667afc8"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Trapani",
+  "province": [
+   "Trapani"
+  ],
+  "ente": "Comune di Favignana",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "APPROVAZIONE AVVISO DI SELEZIONE PUBBLICA PER IL CONFERIMENTO DELL'INCARICO MEDIANTE CONTRATTO A TEMPO DETERMINATO AI SENSI DELL'ART. 110, COMMA 1 DEL D.LGS. N. 267/2000 DI RESPONSABILE DEL CORPO DI POLIZIA LOCALE DI FAVIGNANA",
+  "profilo": "Polizia locale",
+  "studio": "Non indicato",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-17",
+  "scad": "2027-01-04",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=8e2b3510addc4571a66d98dae9b296c4",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "9166fad3-8c64-429f-a6d5-5192e1372cd6"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Trapani",
+  "province": [
+   "Trapani"
+  ],
+  "ente": "Comune di Trapani",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Avviso pubblico esplorativo per manifestazione di disponibilità all'acquisizione temporanea, in regime di comando/ assegnazione temporanea presso il Comune di Trapani, di personale di ruolo con profilo di Dirigente Amministrativo e/o Contabile con contratto a tempo pieno ed indeterminato, in servizio presso Pubbliche Amministrazioni",
+  "profilo": "Contabile",
+  "studio": "Laurea",
+  "studio_dedotto": true,
+  "posti": 1,
+  "pub": "2026-12-17",
+  "scad": "2026-12-31",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=8de031105b514092b7eb4d4b3cc3b9a3",
+  "categoria": "Avvisi di mobilità",
+  "nota": "",
+  "media": [
+   "5e7c9775-8cbe-44a3-96a0-01871cc3cee7"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Trapani",
+  "province": [
+   "Trapani"
+  ],
+  "ente": "Comune di Trapani",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Avviso pubblico esplorativo per manifestazione di disponibilità all'acquisizione temporanea, in regime di comando/assegnazione temporanea presso il Comune di Trapani, di personale di ruolo con profilo di Dirigente Tecnico con contratto a tempo pieno ed indeterminato, in servizio presso pubbliche amministrazioni.",
+  "profilo": "Tecnico",
+  "studio": "Laurea",
+  "studio_dedotto": true,
+  "posti": 1,
+  "pub": "2026-12-17",
+  "scad": "2026-12-31",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=0dff553ee3f2480bbb407a6e4540232d",
+  "categoria": "Avvisi di mobilità",
+  "nota": "",
+  "media": [
+   "ab667c8d-c241-4cc1-8784-542a4b7695a2"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Siracusa",
+  "province": [
+   "Siracusa"
+  ],
+  "ente": "Comune di Palazzolo Acreide",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "BANDO DI CONCORSO PUBBLICO PER SOLI ESAMI PER LA COPERTURA DI N. 1 POSTO A TEMPO PIENO E INDETERMINATO DI ISTRUTTORE DI VIGILANZA – AGENTE DI POLIZIA LOCALE, AREA DEGLI ISTRUTTORI, DA ASSEGNARE AL CORPO DI POLIZIA LOCALE DEL COMUNE DI PALAZZOLO ACREIDE",
+  "profilo": "Polizia locale",
+  "studio": "Diploma",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-17",
+  "scad": "2027-01-18",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a5d0a0832e3c4c9bb9da84d90d72eab6",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "e06fafe7-f9cf-46c2-a332-06e903fd4da1"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Enna",
+  "province": [
+   "Enna"
+  ],
+  "ente": "Libero Consorzio Comunale di Enna",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "BANDO DI MOBILITÀ VOLONTARIA ESTERNA, AI SENSI DELL’ART. 30 DEL D.LGS. 30 MARZO 2001, N. 165, PER LA COPERTURA DI N. 1 POSTO DI \"FUNZIONARIO CONTABILE\" – AREA DEI FUNZIONARI E DELL’ELEVATA QUALIFICAZIONE (EX CAT. D), A TEMPO PIENO E INDETERMINATO",
+  "profilo": "Contabile",
+  "studio": "Laurea",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-17",
+  "scad": "2027-01-16",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=49b1272fc8614734a0dd08b7a7d3607f",
+  "categoria": "Avvisi di mobilità",
+  "nota": "",
+  "media": [
+   "31dd3e79-792e-4722-812a-2b1460495899"
+  ],
+  "studio_fonte": "bando PDF",
   "analisi": 2
  },
  {
@@ -1835,7 +2081,7 @@
   "studio_dedotto": false,
   "posti": 1,
   "pub": "2026-12-10",
-  "scad": "2026-12-29",
+  "scad": "2027-01-08",
   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=dd10e2206c3346d2a1808aa33c93d67a",
   "categoria": "Concorso",
   "nota": "",
