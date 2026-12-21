@@ -1,5 +1,183 @@
 [
  {
+  "prov": "Catania",
+  "province": [
+   "Catania"
+  ],
+  "ente": "Comune di Tremestieri Etneo",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Assunzione a tempo pieno ed indeterminato di n.1 Unità Istrutt. Diret. Amministrativo Contabile Area dei Funz. e della E.Q.",
+  "profilo": "Contabile",
+  "studio": "Laurea",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-21",
+  "scad": "2027-01-11",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=78a9d26aa65a46d19183f8db33510be3",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "b9cbc8fc-6433-45fb-9e2a-01694a6db5bb"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Catania",
+  "province": [
+   "Catania"
+  ],
+  "ente": "Comune di Tremestieri Etneo",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Assunzione a tempo indeterminato e part - time 18 ore settimanali di n.1 Unità Istrutt. Diret. Tecnico Area dei Funz. e della E.Q. Comune Tremestieri Etneo",
+  "profilo": "Tecnico",
+  "studio": "Laurea",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-21",
+  "scad": "2027-01-11",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=f6e64fee4377449ca9fa6dab3897a322",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "2684b55d-6427-45fa-8563-b5bcab378c7b"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Trapani",
+  "province": [
+   "Trapani"
+  ],
+  "ente": "Istituto Autonomo per le Case Popolari della Provincia di Trapani",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "AVVISO DI PROCEDURA SELETTIVA PUBBLICA FINALIZZATA ALL’ACQUISIZIONE DI MANIFESTAZIONI D’INTERESSE PER LA NOMINA DELL’O.I.V. IN COMPOSIZIONE MONOCRATICA TRIENNIO 2027/2029 - ISTITUTO AUTONOMO PER LE CASE POPOLARI DELLA PROVINCIA DI TRAPANI",
+  "profilo": "Vari profili",
+  "studio": "Non indicato",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-21",
+  "scad": "2027-01-10",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=cc3ad2f983844d899d60f7f0f4d156ca",
+  "categoria": "Avviso OIV ",
+  "nota": "",
+  "media": [
+   "6e95da4b-f80c-4624-89b6-7fe3bb0cc082"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Catania",
+  "province": [
+   "Catania"
+  ],
+  "ente": "Comune di Tremestieri Etneo",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Avviso pubblico per l’assunzione a tempo pieno ed indeterminato di n.1 unità area dei Funzionari e della Elevata Qualificazione con il profilo professionale di Istruttore Direttivo Tecnico, tramite utilizzo di graduatorie vigenti in altri Enti. Invio manifestazioni di interesse per la individuazione della graduatoria da utilizzare. Comune Tremestieri Etneo",
+  "profilo": "Tecnico",
+  "studio": "Laurea",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-21",
+  "scad": "2027-01-11",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d307c589ec5944979c8c5e978c73ad10",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "0df789f4-a85c-490a-a096-c15ca87bb2ec"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Catania",
+  "province": [
+   "Catania"
+  ],
+  "ente": "Consiglio per la ricerca in agricoltura e l'analisi dell'economia agraria",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "SELEZIONE PUBBLICA, PER TITOLI E COLLOQUIO, FINALIZZATA ALL’ASSUNZIONE DI N. 1 (UNA) UNITÀ DI PERSONALE CON CONTRATTO DI LAVORO SUBORDINATO A TEMPO DETERMINATO, A TEMPO PIENO (FULL TIME), DELLA DURATA DI N. 10 (DIECI) MESI, DA INQUADRARE NEL PROFILO PROFESSIONALE DI RICERCATORE – III LIVELLO, PRESSO LA SEDE DI ACIREALE (CT) DEL CREA – CENTRO DI RICERCA OLIVICOLTURA, FRUTTICOLTURA E AGRUMICOLTURA",
+  "profilo": "Vari profili",
+  "studio": "Laurea",
+  "studio_dedotto": true,
+  "posti": 1,
+  "pub": "2026-12-21",
+  "scad": "2027-01-08",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=4bc02a93f2fb4a79a5c897a18e9f949f",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [],
+  "studio_fonte": "nessun PDF allegato",
+  "analisi": 2
+ },
+ {
+  "prov": "Catania",
+  "province": [
+   "Catania"
+  ],
+  "ente": "Consiglio per la ricerca in agricoltura e l'analisi dell'economia agraria",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "SELEZIONE PUBBLICA, PER TITOLI E COLLOQUIO, FINALIZZATA ALL’ASSUNZIONE DI N. 1 (UNA) UNITÀ DI PERSONALE CON CONTRATTO DI LAVORO SUBORDINATO A TEMPO DETERMINATO, A TEMPO PIENO, DELLA DURATA DI N. 10 (DIECI) MESI, DA INQUADRARE NEL PROFILO PROFESSIONALE DI COLLABORATORE TECNICO – VI LIVELLO, PRESSO LA SEDE DI ACIREALE (CT) DEL CREA – CENTRO DI RICERCA OLIVICOLTURA, FRUTTICOLTURA E AGRUMICOLTURA",
+  "profilo": "Tecnico",
+  "studio": "Non indicato",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-21",
+  "scad": "2027-01-08",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=11222110650f4f69863465189e19b307",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [],
+  "studio_fonte": "nessun PDF allegato",
+  "analisi": 2
+ },
+ {
+  "prov": "Palermo",
+  "province": [
+   "Palermo"
+  ],
+  "ente": "Comune di Misilmeri",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Comune di Misilmeri – AVVISO PUBBLICO PER L’ACQUISIZIONE DI MANIFESTAZIONI DI INTERESSE PER LA NOMINA DELL’ORGANISMO INDIPENDENTE DI VALUTAZIONE (O.I.V.), IN FORMA MONOCRATICA",
+  "profilo": "Vari profili",
+  "studio": "Non indicato",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-21",
+  "scad": "2027-01-05",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=f0ffc0d94cca46dfb31f3f89c19f635e",
+  "categoria": "Avviso OIV ",
+  "nota": "",
+  "media": [
+   "b5c371b8-8e31-496d-a698-dfd64c29e821"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
   "prov": "Messina",
   "province": [
    "Messina"
