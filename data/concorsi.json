@@ -9,7 +9,7 @@
    "Sicilia"
   ],
   "fuori_sicilia": false,
-  "titolo": "Assunzione a tempo pieno ed indeterminato di n.1 Unità Istrutt. Diret. Amministrativo Contabile Area dei Funz. e della E.Q.",
+  "titolo": "Assunzione a tempo pieno ed indeterminato di n.1 Unità Istrutt. Diret. Amministrativo Contabile Area dei Funz. e della E.Q. -tramite utilizzo di graduatorie vigenti in altri Enti. Invio manifestazioni di interesse per la individuazione della graduatoria da utilizzare. Comune di Tremestieri Etneo",
   "profilo": "Contabile",
   "studio": "Laurea",
   "studio_dedotto": false,
@@ -35,7 +35,7 @@
    "Sicilia"
   ],
   "fuori_sicilia": false,
-  "titolo": "Assunzione a tempo indeterminato e part - time 18 ore settimanali di n.1 Unità Istrutt. Diret. Tecnico Area dei Funz. e della E.Q. Comune Tremestieri Etneo",
+  "titolo": "Assunzione a tempo indeterminato e part - time 18 ore settimanali di n.1 Unità Istrutt. Diret. Tecnico Area dei Funz. e della E.Q. - tramite utilizzo di graduatorie vigenti in altri Enti. Invio manifestazioni di interesse per la individuazione della graduatoria da utilizzare. Comune Tremestieri Etneo",
   "profilo": "Tecnico",
   "studio": "Laurea",
   "studio_dedotto": false,
@@ -173,6 +173,58 @@
   "nota": "",
   "media": [
    "b5c371b8-8e31-496d-a698-dfd64c29e821"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Catania",
+  "province": [
+   "Catania"
+  ],
+  "ente": "Istituto Nazionale di Astrofisica - INAF",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Concorso pubblico per titoli ed esame, per 2 \"Tecnologi”, III Liv.Prof., a tempo pieno e determinato, per 8 mesi, eventualmente prorogabile sul progetto progetto ECHO-TWIN (Azioni 1.1.2 RISE e 1.1.3b NET) Cod: 2026INAFTEC-OCT-ETNETERISE-002",
+  "profilo": "Vari profili",
+  "studio": "Non indicato",
+  "studio_dedotto": false,
+  "posti": 2,
+  "pub": "2026-12-21",
+  "scad": "2027-01-04",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9ace7cc7f672489b88a3db0ea354356c",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "5c5bf75d-a4b6-4a96-8c05-a88103c99f10"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Sicilia",
+  "province": [
+   "Sicilia"
+  ],
+  "ente": "Azienda Sanitaria Provinciale di Agrigento",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Indizione avviso pubblico per il superamento del precariato del personale dirigenziale e non, diverse aree, in possesso dei requisiti di cui all’art. 1 co. 268 lett. b) della l. n. 234/2021 e ss.mm.ii. e dei criteri di priorità di cui al Protocollo di Intesa del 31.03/2023 come integrati dalla Direttiva assessoriale prot./servizio1/n. 43887 del 04/08/2023",
+  "profilo": "Vari profili",
+  "studio": "Non indicato",
+  "studio_dedotto": false,
+  "posti": 24,
+  "pub": "2026-12-21",
+  "scad": "2027-01-11",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=691fd1883843459d9521fdfac1cf4e0d",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "4edbc4ef-3e73-406b-a5e1-a2de82212da5"
   ],
   "studio_fonte": "bando PDF (nessun titolo trovato)",
   "analisi": 2
@@ -3839,7 +3891,7 @@
   "studio_dedotto": false,
   "posti": 2,
   "pub": "2026-11-26",
-  "scad": "2026-12-26",
+  "scad": "2026-12-28",
   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=41df34f3f977442e9c4e657102791c61",
   "categoria": "Concorso",
   "nota": "",
@@ -3865,7 +3917,7 @@
   "studio_dedotto": false,
   "posti": 2,
   "pub": "2026-11-26",
-  "scad": "2026-12-26",
+  "scad": "2026-12-28",
   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9bf59bcb6bf940f9b1756530fab0c30b",
   "categoria": "Concorso",
   "nota": "",
