@@ -1,5 +1,153 @@
 [
  {
+  "prov": "Enna",
+  "province": [
+   "Enna"
+  ],
+  "ente": "Comune di Piazza Armerina",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "concorso pubblico, per soli esami, per la copertura a tempo pieno (36 ore settimanali) e indeterminato di n. 1 posto con profilo professionale di \"Funzionario di Vigilanza\" – Area dei Funzionari e dell'Elevata Qualificazione (ex Cat. D)",
+  "profilo": "Amministrativo",
+  "studio": "Laurea",
+  "studio_dedotto": true,
+  "posti": 1,
+  "pub": "2026-12-23",
+  "scad": "2027-01-22",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=af56a8d4b64c47ba957f559c0b0af482",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [],
+  "studio_fonte": "nessun PDF allegato",
+  "analisi": 2
+ },
+ {
+  "prov": "Enna",
+  "province": [
+   "Enna"
+  ],
+  "ente": "Comune di Piazza Armerina",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "concorso pubblico, per soli esami, per la copertura a tempo pieno (36 ore settimanali) e indeterminato di n. 1 posto con profilo professionale di \"Funzionario contabile\" – Area dei Funzionari e dell'Elevata Qualificazione",
+  "profilo": "Contabile",
+  "studio": "Laurea",
+  "studio_dedotto": true,
+  "posti": 1,
+  "pub": "2026-12-23",
+  "scad": "2027-01-22",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9bfebddfe00342d4a020db8d6c112664",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [],
+  "studio_fonte": "nessun PDF allegato",
+  "analisi": 2
+ },
+ {
+  "prov": "Ragusa",
+  "province": [
+   "Ragusa"
+  ],
+  "ente": "Comune di Ragusa",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "PROCEDURA DI MOBILITÀ VOLONTARIA PER LA COPERTURA AI SENSI DELL’ART. 30 DEL D. LGS. 30 MARZO 2001 N. 165 E DELL’ART. 42 DEL R.O.U.S. DI N. 1 (UNO) POSTO DI “FUNZIONARIO DI POLIZIA MUNICIPALE” - AREA DEI FUNZIONARI E DELLE ELEVATE QUALIFICAZIONI - EX CAT. D .",
+  "profilo": "Amministrativo",
+  "studio": "Laurea",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-23",
+  "scad": "2027-01-22",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=5aaa2c712fed480fa681333a89cd745b",
+  "categoria": "Avvisi di mobilità",
+  "nota": "",
+  "media": [
+   "1fa7f7ab-1bd7-48c3-aacc-2b988351181e"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Enna",
+  "province": [
+   "Enna"
+  ],
+  "ente": "Comune di Piazza Armerina",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Avviso pubblico di mobilità volontaria esterna tra Enti del Comparto Funzioni Locali, ai sensi ex art. 30 del D. Lgs. n. 165/2001 e s.m.i. per la copertura di n. 1 unità di personale da inquadrare a tempo pieno e indeterminato nell' Area degli Istruttori, profilo \" Istruttore di Vigilanza\"",
+  "profilo": "Amministrativo",
+  "studio": "Diploma",
+  "studio_dedotto": true,
+  "posti": 1,
+  "pub": "2026-12-23",
+  "scad": "2027-01-22",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=8c4f99122c9b46f58f3062e0d7fa7d88",
+  "categoria": "Avvisi di mobilità",
+  "nota": "",
+  "media": [],
+  "studio_fonte": "nessun PDF allegato",
+  "analisi": 2
+ },
+ {
+  "prov": "Palermo",
+  "province": [
+   "Palermo"
+  ],
+  "ente": "Azienda Ospedaliera Ospedali Riuniti Villa Sofia Cervello",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "AOOR Villa Sofia - Cervello di Palermo - INDIZIONE CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER LA COPERTURA A TEMPO INDETERMINATO ED A TEMPO PIENO DI N. 3 POSTI DI DIRIGENTE MEDICO DELLA DISCIPLINA CHIRURGIA GENERALE, DA ASSEGNARE ALL'U.O.C. CHIRURGIA GENERALEN E ONCOLOGICA",
+  "profilo": "Sanitario",
+  "studio": "Laurea",
+  "studio_dedotto": true,
+  "posti": 3,
+  "pub": "2026-12-22",
+  "scad": "2027-01-21",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=1f354908e8f54d6a9a3948dd620e548c",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "8da051b6-e257-423a-af8c-963d1191ee57"
+  ]
+ },
+ {
+  "prov": "Palermo",
+  "province": [
+   "Palermo"
+  ],
+  "ente": "Comune di Monreale",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "COMUNE DI MONREALE - CONCORSO PUBBLICO PER TITOLI ED ESAMI PER L’ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI N.1 FUNZIONARIO GESTIONE EVENTI E BENI CULTURALI DA INQUADRARE NELL’AREA DEI FUNZIONARI E DELLE ELEVATE QUALIFICAZIONI",
+  "profilo": "Amministrativo",
+  "studio": "Laurea",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-22",
+  "scad": "2026-12-22",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=3f5d5ab6dfc24e008e2f737c6da9717c",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "934fa08f-e4c3-4acd-bc68-16528ab9ef73"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
   "prov": "Catania",
   "province": [
    "Catania"
