@@ -1,5 +1,57 @@
 [
  {
+  "prov": "Palermo",
+  "province": [
+   "Palermo"
+  ],
+  "ente": "Comune di Cerda",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Bando di concorso pubblico per titoli ed esami un posto di Istruttore tecnico a tempo pieno e indeterminato Area degli Istruttori – Comparto Funzioni Locali.",
+  "profilo": "Tecnico",
+  "studio": "Vari",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-24",
+  "scad": "2027-01-11",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=4241a58888a7467ab9a1dce6b940a2fc",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "dfee832f-7f97-4f7a-aa77-1af95138ab5f"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Messina",
+  "province": [
+   "Messina"
+  ],
+  "ente": "Universita' degli Studi di Messina",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Selezione pubblica, per titoli ed esami, per il reclutamento di n. 2 unità di Tecnologo a tempo determinato per 18 mesi, Area delle Elevate Professionalità, Settore Scientifico Tecnologico, in regime di tempo pieno per un totale di 36 ore settimanali medie nell’arco di un trimestre, nell’ambito del Progetto “EMBRC\"",
+  "profilo": "Vari profili",
+  "studio": "Laurea",
+  "studio_dedotto": false,
+  "posti": 2,
+  "pub": "2026-12-24",
+  "scad": "2027-01-23",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=75f9c1a77e044da289a376ae331adfaf",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "85663712-eeec-4df7-9590-d68d8b988413"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
   "prov": "Enna",
   "province": [
    "Enna"
@@ -95,6 +147,188 @@
   "nota": "",
   "media": [],
   "studio_fonte": "nessun PDF allegato",
+  "analisi": 2
+ },
+ {
+  "prov": "Trapani",
+  "province": [
+   "Trapani"
+  ],
+  "ente": "Azienda Sanitaria Provinciale di Trapani",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Avviso pubblico per l’acquisizione di manifestazioni di interesse finalizzate al conferimento dell’incarico di Direttore Sanitario dell’Azienda Sanitaria Provinciale di Trapani.",
+  "profilo": "Vari profili",
+  "studio": "Non indicato",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-23",
+  "scad": "2027-01-04",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=c31bff18bf1a4114a83998a109fce4c7",
+  "categoria": "Selezione Professionisti ed Esperti",
+  "nota": "",
+  "media": [
+   "a3234115-f6dc-45d7-9971-8ea57b8f6537"
+  ],
+  "studio_fonte": "bando PDF (OCR, nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Palermo",
+  "province": [
+   "Palermo"
+  ],
+  "ente": "Federazione Regionale Degli Ordini Dei Dottori Agronomi e Dei Dottori Forestali della Sicilia",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Concorso pubblico Federazione Regionale degli Ordini dei Dottori Agronomi e dei Dottori Forestali della Sicilia.",
+  "profilo": "Amministrativo",
+  "studio": "Vari",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-23",
+  "scad": "2027-01-23",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9cabc4d3773e416387809cd1fd1bba70",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "96226e3e-4aa3-480e-badc-e29161ac6057"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Palermo",
+  "province": [
+   "Palermo"
+  ],
+  "ente": "Consiglio Nazionale delle Ricerche - CNR",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "BANDO CNR N. 367.666 TEC IBF",
+  "profilo": "Vari profili",
+  "studio": "Laurea",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-23",
+  "scad": "2027-01-22",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=f1d9890b70e0475f9e7293c03db9e5fd",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "1818a213-3ae6-46aa-a5fb-abcb29e75f96"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Catania",
+  "province": [
+   "Catania"
+  ],
+  "ente": "Consiglio Nazionale delle Ricerche - CNR",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "BANDO CNR N. 367.667 TEC IMM",
+  "profilo": "Vari profili",
+  "studio": "Vari",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-23",
+  "scad": "2027-01-22",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=34ad7eeabaf54926998a01e18ca482a3",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "1c564d2b-eaac-4952-ae33-fddb37ac7133"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Palermo",
+  "province": [
+   "Palermo"
+  ],
+  "ente": "Comune di Cerda",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Avviso pubblico di manifestazione di interesse Un posto di Funzionario tecnico a tempo pieno e indeterminato mediante utilizzo di graduatorie di concorsi pubblici di altre amministrazioni.",
+  "profilo": "Tecnico",
+  "studio": "Laurea",
+  "studio_dedotto": true,
+  "posti": 1,
+  "pub": "2026-12-23",
+  "scad": "2027-01-11",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=24ceadf47a6f4337b457ded0c6414dfd",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "ee771bca-ecba-4236-bcc7-e9c28383cda5"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Agrigento",
+  "province": [
+   "Agrigento"
+  ],
+  "ente": "Comune di Campobello di Licata",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "COMUNE DI CAMPOBELLO DI LICATA AVVISO PUBBLICO DI SELEZIONE COMPARATIVA EX ART. 110, COMMA 1, DEL T.U.E.L., PER TITOLI E COLLOQUIO, PER IL CONFERIMENTO DI N. 1 INCARICO A TEMPO DETERMINATO E PARZIALE A 18 ORE SETTIMANALI – PROFILO PROFESSIONALE ESPERTO IN AFFARI TECNICI E PRODUTTIVI – AREA DEI FUNZIONARI ED ELEVATA QUALIFICAZIONE –EX CAT. D",
+  "profilo": "Tecnico",
+  "studio": "Laurea",
+  "studio_dedotto": true,
+  "posti": 1,
+  "pub": "2026-12-23",
+  "scad": "2027-01-22",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d1b6e3b92c824c47975c84722ff19951",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "09747deb-d9ad-4b8e-b49d-2d5e3378dd22"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Trapani",
+  "province": [
+   "Trapani"
+  ],
+  "ente": "Comune di Gibellina",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "COMUNE DI GIBELLINA: MANIFESTAZIONE DI INTERESSE PER IDONEI COLLOCATI IN GRADUATORIE DI CONCORSI PUBBLICI IN CORSO DI VALIDITÀ APPROVATE DA ALTRI ENTI, FINALIZZATA ALLA COPERTURA DI N. 1 POSTO DI “FUNZIONARIO AMMINISTRATIVO-CONTABILE” – AREA DEI FUNZIONARI E DELL’ELEVATA QUALIFICAZIONE – A TEMPO PIENO E INDETERMINATO",
+  "profilo": "Contabile",
+  "studio": "Laurea",
+  "studio_dedotto": true,
+  "posti": 1,
+  "pub": "2026-12-23",
+  "scad": "2027-01-07",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=cf24dbad87cd453587a6548bb88fbc75",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "9b26d14b-ab56-47f0-9b5e-75a3eb7ad8c2"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
   "analisi": 2
  },
  {
@@ -2839,7 +3073,7 @@
    "Sicilia"
   ],
   "fuori_sicilia": false,
-  "titolo": "Concorso pubblico per titoli ed esame,per un “CTER”, VI Liv.Prof., a tempo determinato e regime di impegno a tempo pieno, di 2 anni, eventualmente prorogabile.Titolo\"Supporto alla progettazione e integrazione del nuovo telescopio solare di Catania\" Cod: 2026INAFCTER-OCT-105210301-001",
+  "titolo": "Concorso pubbl. per titoli ed esame,per un “CTER”,VI Liv.Prof.,tempo pieno e det.,di 2 anni(rettificato a 12 mesi con DD n.292 del 17/12/26),eventualmente prorogabile.Titolo\"Supporto alla progettazione e integrazione del telescopio solare di Catania\"",
   "profilo": "Tecnico",
   "studio": "Non indicato",
   "studio_dedotto": false,
@@ -7607,9 +7841,7 @@
   "nota": "",
   "media": [
    "3d6533aa-1718-4642-8558-2940dc7bd1c6"
-  ],
-  "studio_fonte": "bando PDF (senza testo: scansione?)",
-  "analisi": 2
+  ]
  },
  {
   "prov": "Messina",
