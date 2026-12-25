@@ -52,6 +52,124 @@
   "analisi": 2
  },
  {
+  "prov": "Catania",
+  "province": [
+   "Catania"
+  ],
+  "ente": "Citta' Metropolitana di Catania",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Concorso pubblico, in forma associata, per l'assunzione di 15 Istruttori e 4 Funzionari ed Elevata Qualificazione - Profilo Vigilanza",
+  "profilo": "Amministrativo",
+  "studio": "Laurea",
+  "studio_dedotto": true,
+  "posti": 10,
+  "pub": "2026-12-24",
+  "scad": "2027-01-08",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=26f31f8a385a435ea8a0eaf215a267bd",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "0271bb78-aa16-43eb-b92b-337c8e9ca727"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Catania",
+  "province": [
+   "Catania"
+  ],
+  "ente": "Istituto Nazionale di Fisica Nucleare",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Concorso per titoli ed esami per un posto per il profilo professionale di Collaboratore Tecnico E.R. di VI livello professionale con contratto di lavoro a tempo determinato - Cod. TD/CT/C6/29462",
+  "profilo": "Tecnico",
+  "studio": "Diploma",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-24",
+  "scad": "2027-01-18",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=74822fb42ca54f9e8e9b955a548d7e89",
+  "categoria": "Concorso",
+  "nota": ""
+ },
+ {
+  "prov": "Catania",
+  "province": [
+   "Catania"
+  ],
+  "ente": "Istituto Nazionale di Fisica Nucleare",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Concorso per titoli ed esami per un posto per il profilo professionale di Collaboratore Tecnico E.R. di VI livello professionale con contratto di lavoro a tempo determinato - Cod. TD/CT/C6/29464",
+  "profilo": "Tecnico",
+  "studio": "Diploma",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-24",
+  "scad": "2027-01-18",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=883cca5ab3a54026accfd694d5940a94",
+  "categoria": "Concorso",
+  "nota": ""
+ },
+ {
+  "prov": "Palermo",
+  "province": [
+   "Palermo"
+  ],
+  "ente": "Comune di Monreale",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "AVVISO PUBBLICO DI MOBILITA’ ESTERNA, AI SENSI DELL’ART. 30, DEL D. LGS. N.165/2001 SS.MM.II., PER LA COPERTURA, CON CONTRATTO A TEMPO PIENO E INDETERMINATO, MEDIANTE PASSAGGIO DIRETTO TRA PUBBLICHE AMMINISTRAZIONI, DI N. 1 POSTO DI EDUCATORE ASILO NIDO - AREA DEGLI ISTRUTTORI",
+  "profilo": "Educativo/Sociale",
+  "studio": "Diploma",
+  "studio_dedotto": true,
+  "posti": 1,
+  "pub": "2026-12-24",
+  "scad": "2027-01-25",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=13ed54cff246442a98bc41472867a5ea",
+  "categoria": "Avvisi di mobilità",
+  "nota": "",
+  "media": [
+   "f7cf50b6-ba90-4776-813e-a53a755aa412"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Trapani",
+  "province": [
+   "Trapani"
+  ],
+  "ente": "Comune di Favignana",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "APPROVAZIONE AVVISO DI MANIFESTAZIONE DI INTERESSE RIVOLTO AI SOGGETTI COLLOCATI IN GRADUATORIE IN CORSO DI VALIDITA' APPROVATE DA ENTI DEL COMPARTO REGIONI E AUTONOMIE LOCALI IN SEGUI ALL'ESPLETAMENTO DI PUBBLICHE SELEZIONI PER LA COPERTURA DI 1 POSTO A TEMPO INDETERMINATO CON PROFILO PROFESSIONALE DI ASSISTENTE SOCIALE-",
+  "profilo": "Educativo/Sociale",
+  "studio": "Laurea",
+  "studio_dedotto": true,
+  "posti": 1,
+  "pub": "2026-12-24",
+  "scad": "2027-01-15",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a937d8321d224bce8609f179de1cf5db",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "0efde8f3-654a-48e8-a82c-6a88fb6d072e"
+  ]
+ },
+ {
   "prov": "Enna",
   "province": [
    "Enna"
