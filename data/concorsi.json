@@ -1,5 +1,31 @@
 [
  {
+  "prov": "Messina",
+  "province": [
+   "Messina"
+  ],
+  "ente": "Universita' degli Studi di Messina",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Selezione pubblica, per titoli ed esami, per il reclutamento di n. 1 unità di personale Tecnologo a tempo determinato, Area EP, per un periodo di 18 mesi, nell’ambito dell’accordo di collaborazione scientifica tra il Dipartimento di Ingegneria e il DRPC Sicilia .",
+  "profilo": "Tecnico",
+  "studio": "Laurea",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-27",
+  "scad": "2027-01-26",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=916df2dda0fd4a8f8fde019c2a34e789",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "87673cca-bb36-42e9-a063-efddc9757c80"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
   "prov": "Palermo",
   "province": [
    "Palermo"
@@ -59016,7 +59042,7 @@
    "Sicilia"
   ],
   "fuori_sicilia": false,
-  "titolo": "RETTIFICA BANDO E PROROGA TERMINI - CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA DI N. 1 POSTO A TEMPO PIENO ED INDETERMINATO DI DIRIGENTE AMMINISTRATIVO CONTABILE",
+  "titolo": "REVOCA BANDO - CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA DI N. 1 POSTO A TEMPO PIENO ED INDETERMINATO DI DIRIGENTE AMMINISTRATIVO CONTABILE",
   "profilo": "Contabile",
   "studio": "Laurea",
   "studio_dedotto": false,
