@@ -1,5 +1,133 @@
 [
  {
+  "prov": "Siracusa",
+  "province": [
+   "Siracusa"
+  ],
+  "ente": "Comune di Priolo Gargallo",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "COPERTURA A TEMPO INDETERMINATO E PIENO DI N. 1 POSTO VACANTE DI D.O. CON PROFILO DI ISTRUTTORE DIRETTIVO AMMINISTRATIVO - AREA DEI FUNZIONARI ED EQ – EX CAT. D-D1- RISERVATO ESCLUSIVAMENTE AI DISABILI DI CUI ALL'ART. 1 DELLA LEGGE N. 68/1999.",
+  "profilo": "Amministrativo",
+  "studio": "Laurea",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-28",
+  "scad": "2027-01-13",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=6055abd4a2a34a1e9725007269f256a1",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "02435e30-4670-48fa-854b-73301ef29284"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Siracusa",
+  "province": [
+   "Siracusa"
+  ],
+  "ente": "Comune di Priolo Gargallo",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "PROGRESSIONE VERTICALE IN ORDINARIA, RISERVATA AL PERSONALE A TEMPO INDETERMINATO AREA DEGLI ISTRUTTORI (EX CAT.C) PER 2 FUNZIONARI (EX CAT.D)-VARI PROFILI",
+  "profilo": "Contabile",
+  "studio": "Laurea",
+  "studio_dedotto": true,
+  "posti": 1,
+  "pub": "2026-12-28",
+  "scad": "2027-01-13",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=bd32b7a0ed4047c8b6aea801fd0170f2",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [],
+  "studio_fonte": "nessun PDF allegato",
+  "analisi": 2
+ },
+ {
+  "prov": "Agrigento",
+  "province": [
+   "Agrigento"
+  ],
+  "ente": "Comune di Burgio",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "AVVISO PUBBBLICO Dl SELEZIONE PER TITOLI E COLLOQUIO Dl SELEZIONE PER IL CONFERIMENTO DELL'INCARICO DI FUNZIONARIO TECNICO - AREA DELLE ELEVATE QUALIFICAZIONI (EX CAT. D - POS. ECONOMICA D1) - TITOLARE DI EQ, AI SENSI DELL'ART. 110, 1° COMMA D.LGS. 267/2000 MEDIANTE CONTRATTO A TEMPO DETERMINATO E PARZIALE",
+  "profilo": "Contabile",
+  "studio": "Laurea",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-28",
+  "scad": "2027-01-12",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=6302d07e81c34a82bedb204fa534e653",
+  "categoria": "Selezione Professionisti ed Esperti",
+  "nota": "",
+  "media": [
+   "4ef98144-af0b-4721-96ab-a0d83b7ed952"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Catania",
+  "province": [
+   "Catania"
+  ],
+  "ente": "Comune di Tremestieri Etneo",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Comune di Tremestieri Etneo - Selezione interna per progressione tra le aree dall'Area degli Istruttori all'Area dei Funzionari e dell'E.Q. - riservata al personale interno",
+  "profilo": "Contabile",
+  "studio": "Laurea",
+  "studio_dedotto": false,
+  "posti": 3,
+  "pub": "2026-12-28",
+  "scad": "2027-01-12",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=c0d443bfb1964d24b28a69d6d8e479a5",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "ec43aa15-99ca-46d1-817d-26abec959083"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Catania",
+  "province": [
+   "Catania"
+  ],
+  "ente": "Comune di Tremestieri Etneo",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Comune di Tremestieri Etneo - Selezione interna per progressione tra le aree dall'Area degli Operatori Esperti all'Area degli Istruttori - riservata al personale interno",
+  "profilo": "Contabile",
+  "studio": "Diploma",
+  "studio_dedotto": false,
+  "posti": 4,
+  "pub": "2026-12-28",
+  "scad": "2027-01-12",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d11772b93e994a639ba8837c606393b9",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "13fb55e9-69ed-420f-91e0-050f81b58bda"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
   "prov": "Messina",
   "province": [
    "Messina"
