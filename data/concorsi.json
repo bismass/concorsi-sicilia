@@ -1,5 +1,199 @@
 [
  {
+  "prov": "Trapani",
+  "province": [
+   "Trapani"
+  ],
+  "ente": "Conservatorio di Musica Antonio Scontrino di Trapani",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "RIAPERTURA TERMINI PROCEDURA COMPARATIVA PER TITOLI E COLLOQUIO PER LA PROGRESSIONE VERTICALE INTERNA FINALIZZATA AL RECLUTAMENTO DI N. 1 UNITÀ DI PERSONALE APPARTENENTE AL PROFILO PROFESSIONALE DI FUNZIONARIO AMMINISTRATIVO GESTIONALE A TEMPO PIENO E INDETERMINATO - AREA TERZA, CCNL COMP. ISTRUZIONE E RICERCA - SEZ. AFAM, RISERVATA AI DIPENDENTI CON CONTRATTO INDIVIDUALE DI LAVORO A T.I. NEL PROFILO DI ASSISTENTE - AREA II, IN SERVIZIO PRESSO IL CONSERVATORIO DI MUSICA DI TRAPANI “A. SCONTRINO”",
+  "profilo": "Amministrativo",
+  "studio": "Laurea",
+  "studio_dedotto": true,
+  "posti": 1,
+  "pub": "2026-12-29",
+  "scad": "2027-01-17",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=ba0dea0336db44b7a12e3bab93f843b6",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [],
+  "studio_fonte": "nessun PDF allegato",
+  "analisi": 2
+ },
+ {
+  "prov": "Sicilia",
+  "province": [
+   "Sicilia"
+  ],
+  "ente": "Ministero dell'Interno",
+  "regioni": [
+   "Calabria",
+   "Sardegna",
+   "Veneto",
+   "Friuli Venezia Giulia",
+   "Campania",
+   "Puglia",
+   "Piemonte",
+   "Toscana",
+   "Lombardia",
+   "Marche",
+   "Lazio",
+   "Liguria",
+   "Umbria",
+   "Emilia Romagna",
+   "Sicilia"
+  ],
+  "fuori_sicilia": true,
+  "titolo": "Concorso pubblico per il reclutamento di n. 317 unità di personale non dirigenziale da inquadrare nei ruoli del Ministero dell’interno, nell’Area dei funzionari e degli assistenti",
+  "profilo": "Amministrativo",
+  "studio": "Laurea",
+  "studio_dedotto": false,
+  "posti": 77,
+  "pub": "2026-12-29",
+  "scad": "2027-01-28",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=433c5b1a5b644905848be9743aa247e0",
+  "categoria": "Concorsi DFP – Formez Pa",
+  "nota": "",
+  "media": [
+   "a9c92ca7-188f-4f43-8325-5eed488052e2"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Messina",
+  "province": [
+   "Messina"
+  ],
+  "ente": "Comune di Venetico",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Procedura di stabilizzazione ai sensi dell'art. 3, comma 5, D.L. n. 44/2023, convertito dalla L. n. 74/2023, per la copertura a tempo indeterminato e parziale (24 ore settimanali) di n. 1 posto di Istruttore Amministrativo, Area degli Istruttori",
+  "profilo": "Amministrativo",
+  "studio": "Diploma",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-29",
+  "scad": "2027-01-13",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=e07f87d12f8846888e54406794270e53",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "b637ff0e-461f-43ec-b763-b59992f5b3a7"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Ragusa",
+  "province": [
+   "Ragusa"
+  ],
+  "ente": "Azienda Sanitaria Provinciale Ragusa",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "AVVISO PUBBLICO per attribuzione incarico di Direttori di varie UOC",
+  "profilo": "Vari profili",
+  "studio": "Laurea",
+  "studio_dedotto": false,
+  "posti": 11,
+  "pub": "2026-12-29",
+  "scad": "2027-01-23",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=4444e84a14ed4ca39b606029f2a1ac49",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "8f6e6e11-51d1-4e0f-b857-c5b321ba00a9"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Messina",
+  "province": [
+   "Messina"
+  ],
+  "ente": "Irccs Centro Neurolesi Bonino Pulejo",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "AVVISO PUBBLICO, PER TITOLI E COLLOQUIO, PER LA COPERTURA A TEMPO PIENO E DETERMINATO, DI N. 1 POSTO DI DIRIGENTE DEL RUOLO AMMINISTRATIVO, PER L’INCARICO DI DIRETTORE DI STRUTTURA COMPLESSA U.O.C. RISORSE UMANE E AFFARI GENERALI AREA PTA FUNZIONI LOCALI",
+  "profilo": "Amministrativo",
+  "studio": "Laurea",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-29",
+  "scad": "2027-01-27",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=6879d5ac673f4b068c9ed81eadeaf018",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "122de07d-3ae7-404d-880a-b8b73508d27c"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Messina",
+  "province": [
+   "Messina"
+  ],
+  "ente": "Irccs Centro Neurolesi Bonino Pulejo",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "AVVISO PUBBLICO, PER TITOLI E COLLOQUIO, PER LA COPERTURA A TEMPO PIENO E DETERMINATO, DI N. 1 POSTO DI DIRIGENTE PTA, CON L’INCARICO DI DIRETTORE DI STRUTTURA COMPLESSA U.O.C. PROGRAMMAZIONE, CONTROLLO DI GESTIONE E SISTEMI INFORMATIVI AREA PTA FUNZIONI LOCALI",
+  "profilo": "Informatico",
+  "studio": "Laurea",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-29",
+  "scad": "2027-01-27",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=641b94e8453946ccb7bba58faf28def4",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "d77d9ae4-5683-4a15-b746-641bcda6661d"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Palermo",
+  "province": [
+   "Palermo"
+  ],
+  "ente": "Comune di Bagheria",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Indizione procedura selettiva riservata al personale dipendente a tempo indeterminato per la progressione tra le Aree (cd. progressione verticale in deroga), ai sensi dell'art. 52, comma 1-bis, penultimo periodo D. Lgs 165/2001 e dell'art 13 CCNL per n. 7 posti di Funzionari di Vigilanza, n. 4 posti di Funzionari Amministrativi e n. 2 posti di Funzionari Contabili da inquadrare nell'area dei Funzionari e della Elevata Qualificazione CCNL 16/11/2026.",
+  "profilo": "Contabile",
+  "studio": "Laurea",
+  "studio_dedotto": true,
+  "posti": 13,
+  "pub": "2026-12-29",
+  "scad": "2027-01-18",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=06c121a60f114f5cbbd38a1412171a91",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "2e871832-2cb1-4baa-9b68-879817e9f728"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
   "prov": "Siracusa",
   "province": [
    "Siracusa"
@@ -123,6 +317,32 @@
   "nota": "",
   "media": [
    "13fb55e9-69ed-420f-91e0-050f81b58bda"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Palermo",
+  "province": [
+   "Palermo"
+  ],
+  "ente": "Istituto Superiore per la Protezione e la Ricerca Ambientale",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Bando di concorso pubblico per titoli ed esami a n. 1 posto nel profilo di Dirigente Tecnologo, I livello professionale, del CCNL del comparto Istruzione e Ricerca, a tempo pieno e determinato della durata di 35 mesi (e comunque non oltre il 31 dicembre 2029), per le funzioni di Manager dell’infrastruttura di ricerca, con sede di riferimento presso l’ISPRA di Palermo, nell’ambito del progetto «GeoSciences RISE",
+  "profilo": "Amministrativo",
+  "studio": "Laurea",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-28",
+  "scad": "2027-01-27",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=b8ada30e385f46a7b3dcebd35011112e",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "bcc8a112-c7fa-4549-93a3-daf1cad78b2c"
   ],
   "studio_fonte": "bando PDF",
   "analisi": 2
