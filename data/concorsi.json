@@ -1,5 +1,109 @@
 [
  {
+  "prov": "Siracusa",
+  "province": [
+   "Siracusa"
+  ],
+  "ente": "Comune di Priolo Gargallo",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER N. 2 POSTI A TEMPO PIENO E INDETERMINATO DI ISTRUTTORE AMMINISTRATIVO - AREA DEGLI ISTRUTTORI – EX CAT. C-C1- RISERVATO AI DISABILI DI CUI ALL'ART. 1 DELLA LEGGE N. 68/1999.",
+  "profilo": "Amministrativo",
+  "studio": "Diploma",
+  "studio_dedotto": false,
+  "posti": 2,
+  "pub": "2026-12-30",
+  "scad": "2027-01-29",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=e67da7868fcc4d9387e8fe6b8f6b53fd",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "039373ab-adcd-4950-bf8a-e32dbbf7010d"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Enna",
+  "province": [
+   "Enna"
+  ],
+  "ente": "Comune di Troina",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER LA COPERTURA DI N. 1 POSTO DI EDUCATORE – AREA “FUNZIONARI ED E.Q.” A TEMPO PIENO E INDETERMINATO - COMUNE DI TROINA",
+  "profilo": "Educativo/Sociale",
+  "studio": "Laurea",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-30",
+  "scad": "2027-01-29",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=f46f77d99f3f4c828307e0ef2526dd20",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "97a41f24-89dd-4c29-8f29-d1279c5dfaf6"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Ragusa",
+  "province": [
+   "Ragusa"
+  ],
+  "ente": "Comune di Ragusa",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "PROCEDURA DI MOBILITÀ VOLONTARIA PER LA COPERTURA AI SENSI DELL’ART. 30 DEL D. LGS. 30 MARZO 2001 N. 165 E DELL’ART. 42 DEL R.O.U.S. DI N. 3 (TRE) POSTI DI “AGENTE DI POLIZIA MUNICIPALE” - AREA DEGLI ISTRUTTORI - EX CAT. C .",
+  "profilo": "Polizia locale",
+  "studio": "Diploma",
+  "studio_dedotto": false,
+  "posti": 3,
+  "pub": "2026-12-30",
+  "scad": "2027-01-29",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a3f42f0301d44caa9f331c8aa6d13c24",
+  "categoria": "Avvisi di mobilità",
+  "nota": "",
+  "media": [
+   "5607120d-d5fa-4378-be60-37c2e5f2d1f7"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Caltanissetta",
+  "province": [
+   "Caltanissetta"
+  ],
+  "ente": "Comune di Santa Caterina Villarmosa",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Stabilizzazione a tempo indeterminato e pieno di n. 1 unità appartenente al bacino dei lavoratori impegnati in Attività Socialmente Utili (ASU)",
+  "profilo": "Amministrativo",
+  "studio": "Licenza media",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-30",
+  "scad": "2027-01-09",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=691c7c9bc18a44fab0fd3dc4ee9a7e6e",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "13dd3b50-9574-4007-b2a3-09eb6f7e2bb1"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
   "prov": "Trapani",
   "province": [
    "Trapani"
@@ -194,6 +298,442 @@
   "analisi": 2
  },
  {
+  "prov": "Ragusa",
+  "province": [
+   "Ragusa"
+  ],
+  "ente": "Libero Consorzio Comunale di Ragusa",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "BANDO DI CONCORSO PUBBLICO, PER SOLI ESAMI, PER LA COPERTURA A TEMPO PIENO ED INDETERMINATO DI N. 2 POSTI DI AREA DEGLI ISTRUTTORI (EX CAT. C), CON PROFILO PROFESSIONALE DI “CAPOCANTONIERE” (PIAO 2026–2028).",
+  "profilo": "Vari profili",
+  "studio": "Vari",
+  "studio_dedotto": false,
+  "posti": 2,
+  "pub": "2026-12-29",
+  "scad": "2027-01-29",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=bfdf2bc15c2f4d1c9a18fb128c65c27e",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "0bc71609-f2e8-46e4-90a9-013f9e1c20ff"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Ragusa",
+  "province": [
+   "Ragusa"
+  ],
+  "ente": "Libero Consorzio Comunale di Ragusa",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "BANDO DI CONCORSO PUBBLICO, PER SOLI ESAMI, PER LA COPERTURA A TEMPO PIENO ED INDETERMINATO DI N. 2 POSTI DI AREA DEGLI ISTRUTTORI (EX CAT. C), CON PROFILO PROFESSIONALE DI “ISTRUTTORE CONTABILE” (PIAO 2026–2028).",
+  "profilo": "Contabile",
+  "studio": "Vari",
+  "studio_dedotto": false,
+  "posti": 2,
+  "pub": "2026-12-29",
+  "scad": "2027-01-29",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=61213296f9394b509293fec7160179df",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "177f3bd0-b2a0-4ce0-a4fc-62103eb0b193"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Ragusa",
+  "province": [
+   "Ragusa"
+  ],
+  "ente": "Libero Consorzio Comunale di Ragusa",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "BANDO DI CONCORSO PUBBLICO, PER SOLI ESAMI, PER LA COPERTURA A TEMPO PIENO ED INDETERMINATO DI N. 3 POSTI DI AREA DEI FUNZIONARI E DELL’ELEVATA QUALIFICAZIONE (EX CAT. D), CON PROFILO PROFESSIONALE DI “FUNZIONARIO CONTABILE” (PIAO 2026–2028).",
+  "profilo": "Contabile",
+  "studio": "Laurea",
+  "studio_dedotto": false,
+  "posti": 3,
+  "pub": "2026-12-29",
+  "scad": "2027-01-29",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=94191714df8d43dbaa700308ffae4103",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "7faabd2a-5967-489d-801d-f24d9638756c"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Ragusa",
+  "province": [
+   "Ragusa"
+  ],
+  "ente": "Libero Consorzio Comunale di Ragusa",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "BANDO DI CONCORSO PUBBLICO, PER SOLI ESAMI, PER LA COPERTURA A TEMPO PIENO ED INDETERMINATO DI N. 4 POSTI DI AREA DEI FUNZIONARI E DELL’ELEVATA QUALIFICAZIONE (EX CAT. D), CON PROFILO PROFESSIONALE DI “FUNZIONARIO (UFFICIALE) DI POLIZIA PROVINCIALE” (PIAO 2026–2028).",
+  "profilo": "Amministrativo",
+  "studio": "Vari",
+  "studio_dedotto": false,
+  "posti": 4,
+  "pub": "2026-12-29",
+  "scad": "2027-01-29",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=1c91949931fa4a58a3cc713584b51281",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "e8a58141-0d35-4dd8-b945-faa48b6861b2"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Ragusa",
+  "province": [
+   "Ragusa"
+  ],
+  "ente": "Libero Consorzio Comunale di Ragusa",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "BANDO DI CONCORSO PUBBLICO, PER SOLI ESAMI, PER LA COPERTURA A TEMPO PIENO ED INDETERMINATO DI N. 6 POSTI DI AREA DEGLI ISTRUTTORI (EX CAT. C), CON PROFILO PROFESSIONALE DI “ISTRUTTORE TECNICO” (PIAO 2026–2028).",
+  "profilo": "Tecnico",
+  "studio": "Vari",
+  "studio_dedotto": false,
+  "posti": 6,
+  "pub": "2026-12-29",
+  "scad": "2027-01-29",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=8be8b34c544449119380ed9c18c6e1ad",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "64ff0ac2-3ceb-457b-bfc1-0e5cfd1057ee"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Sicilia",
+  "province": [
+   "Sicilia"
+  ],
+  "ente": "Comune di Avola",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "AVVISO DI MOBILITA’ ESTERNA AI SENSI DELL’ART. 30 DEL D.LGS. N. 165/2001, PER LA COPERTURA DI N. 2 POSTI DI “AGENTE DI POLIZIA LOCALE”, AREA DEGLI ISTRUTTORI (EX CAT. C) CON RAPPORTO DI LAVORO A TEMPO PIENO E INDETERMINATO.",
+  "profilo": "Polizia locale",
+  "studio": "Diploma",
+  "studio_dedotto": false,
+  "posti": 2,
+  "pub": "2026-12-29",
+  "scad": "2027-01-29",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=db7db2a9530946089e4c0023cec68a11",
+  "categoria": "Avvisi di mobilità",
+  "nota": "",
+  "media": [
+   "99c1fe4a-1588-4823-a734-5ecdaa3d0636"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Siracusa",
+  "province": [
+   "Siracusa"
+  ],
+  "ente": "Comune di Avola",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "AVVISO DI SELEZIONE INTERNA PER LE PROGRESSIONI TRA LE AREE",
+  "profilo": "Vari profili",
+  "studio": "Non indicato",
+  "studio_dedotto": false,
+  "posti": 13,
+  "pub": "2026-12-29",
+  "scad": "2027-01-29",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=fcf719772d614baa83794594683b122e",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [],
+  "studio_fonte": "nessun PDF allegato",
+  "analisi": 2
+ },
+ {
+  "prov": "Messina",
+  "province": [
+   "Messina"
+  ],
+  "ente": "Consorzio di Gestione dell'Area Marina Protetta Capo Milazzo",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Procedura selettiva, per titoli e colloquio, finalizzata a due assunzioni a tempo determinato e parziale per le esigenze temporanee del progetto CIRCULARIS.",
+  "profilo": "Amministrativo",
+  "studio": "Diploma",
+  "studio_dedotto": false,
+  "posti": 2,
+  "pub": "2026-12-29",
+  "scad": "2027-01-13",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=f74c20d4ed304826a4ad2681cc00e699",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "b06c3133-341d-4dc7-bb08-fe9fccaff214"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Catania",
+  "province": [
+   "Catania"
+  ],
+  "ente": "Citta' Metropolitana di Catania",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "PROCEDURA COMPARATIVA PER LA PROGRESSIONE TRA LE AREE RISERVATA AL PERSONALE DI RUOLO NON DIRIGENZIALE DELLA CITTA’ METROPOLITANA DI CATANIA PER LA COPERTURA DI N. 24 POSTI–VARI PROFILI PROFESSIONALI",
+  "profilo": "Informatico",
+  "studio": "Diploma",
+  "studio_dedotto": false,
+  "posti": 2,
+  "pub": "2026-12-29",
+  "scad": "2027-01-28",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=16f1583a32574119a4b18b83e575100d",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "a850e16c-47c5-4528-ba1b-e873b6fe48ca"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Messina",
+  "province": [
+   "Messina"
+  ],
+  "ente": "Comune di Capo D'Orlando",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Avviso per la copertura in mobilità volontaria di un posto di “Funzionario / E.Q.” con profilo di “Funzionario di Polizia Locale” ai sensi dell'art. 30, comma 1, del D.Lgs. 165/2001 e ss.mm.ii.",
+  "profilo": "Polizia locale",
+  "studio": "Laurea",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-29",
+  "scad": "2027-01-28",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=12412c47e3d646aba812ccc2d1cfd28b",
+  "categoria": "Avvisi di mobilità",
+  "nota": "",
+  "media": [
+   "38f79f18-c0d7-49f7-a520-d0654e5f568e"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Messina",
+  "province": [
+   "Messina"
+  ],
+  "ente": "Comune di Piraino",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "CONCORSO PUBBLICO PER ESAMI (CON EVENTUALE PRESELEZIONE) PER LA COPERTURA DI N. 1 POSTO A TEMPO PARZIALE (24 ORE SETTIMANALI) ED A TEMPO INDETERMINATO, PRESSO IL COMUNE DI PIRAINO (ME), DA INQUADRARE NELL'AREA DEGLI ISTRUTTORI (EX CATEGORIA C), PROFILO PROFESSIONALE \"AGENTE DI POLIZIA LOCALE\"",
+  "profilo": "Polizia locale",
+  "studio": "Diploma",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-29",
+  "scad": "2027-01-28",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=07c506f39f4046aca524c510fd260539",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "62e10944-6116-4f99-86d3-049e0ca0a0ae"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Messina",
+  "province": [
+   "Messina"
+  ],
+  "ente": "Comune di Venetico",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Comune di Venetico - Stabilizzazione di n. 4 Operatori Esperti (ex Cat. B), operai a tempo pieno e indeterminato",
+  "profilo": "Vari profili",
+  "studio": "Non indicato",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-29",
+  "scad": "2027-01-13",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=5a5619fe2dad4ffdbee48c5a9131706f",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [],
+  "studio_fonte": "nessun PDF allegato",
+  "analisi": 2
+ },
+ {
+  "prov": "Siracusa",
+  "province": [
+   "Siracusa"
+  ],
+  "ente": "Comune di Priolo Gargallo",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "INTERPELLO ASMEL PER ASSUNZIONI DI PERSONALE A TEMPO INDETERMINATO E PART TIME 66,67% –N.1 ISTRUTTORE CONTABILE (AREA DEGLI ISTRUTTORI) EX CAT C1",
+  "profilo": "Contabile",
+  "studio": "Diploma",
+  "studio_dedotto": true,
+  "posti": 1,
+  "pub": "2026-12-29",
+  "scad": "2027-01-13",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d64a80d7a3c243eba078c8a713c99f4f",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [],
+  "studio_fonte": "nessun PDF allegato",
+  "analisi": 2
+ },
+ {
+  "prov": "Palermo",
+  "province": [
+   "Palermo"
+  ],
+  "ente": "Citta' Metropolitana di Palermo",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Concorso pubblico, per titoli ed esami, per il reclutamento a tempo indeterminato e pieno di n. 7 Funzionari Amministrativi Contabili della Città Metropolitana di Palermo – Area Funzionari/E.Q.",
+  "profilo": "Contabile",
+  "studio": "Laurea",
+  "studio_dedotto": false,
+  "posti": 7,
+  "pub": "2026-12-29",
+  "scad": "2027-01-28",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=1fbc50686c3c41a3a75d19d22a302415",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "508bfab9-a044-483b-a5a2-9e767cfcfe04"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Catania",
+  "province": [
+   "Catania"
+  ],
+  "ente": "Comune di Caltagirone",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "AVVISO PUBBLICO PER UTILIZZO GRADUATORIE CONCORSUALI DI ALTRE PUBBLICHE AMMINISTRAZIONI/ENTI - N. 1 UNITA' A TEMPO PIENO E INDETERMINATO \"FUNZIONARIO AVVOCATO\"",
+  "profilo": "Amministrativo",
+  "studio": "Laurea",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-29",
+  "scad": "2027-01-13",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=47063c00c6c54b5b89d9f2749331035a",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "b7f17cf1-8085-45bc-a744-d080893f0d3e"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Agrigento",
+  "province": [
+   "Agrigento"
+  ],
+  "ente": "Comune di Favara",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "COMUNE DI FAVARA bando di mobilità",
+  "profilo": "Polizia locale",
+  "studio": "Laurea",
+  "studio_dedotto": true,
+  "posti": 1,
+  "pub": "2026-12-29",
+  "scad": "2027-01-28",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=6b6a83c597cd4128bc0a613f11924f06",
+  "categoria": "Avvisi di mobilità",
+  "nota": "",
+  "media": [
+   "49636bea-cdb4-4bb9-be21-cfb52fc41f85"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Agrigento",
+  "province": [
+   "Agrigento"
+  ],
+  "ente": "Comune di Favara",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "COMUNE DI FAVARA bando di mobilità",
+  "profilo": "Contabile",
+  "studio": "Laurea",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-29",
+  "scad": "2027-01-28",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=786e513e11b149ceb7c690e018204f66",
+  "categoria": "Avvisi di mobilità",
+  "nota": "",
+  "media": [
+   "73b667d1-1a28-4651-a4eb-de6a7f738387"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
   "prov": "Siracusa",
   "province": [
    "Siracusa"
@@ -209,7 +749,7 @@
   "studio_dedotto": false,
   "posti": 1,
   "pub": "2026-12-28",
-  "scad": "2027-01-13",
+  "scad": "2027-01-29",
   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=6055abd4a2a34a1e9725007269f256a1",
   "categoria": "Concorso",
   "nota": "",
@@ -441,7 +981,7 @@
   "studio_dedotto": true,
   "posti": 10,
   "pub": "2026-12-24",
-  "scad": "2027-01-08",
+  "scad": "2027-01-23",
   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=26f31f8a385a435ea8a0eaf215a267bd",
   "categoria": "Concorso",
   "nota": "",
