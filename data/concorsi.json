@@ -4,6 +4,212 @@
   "province": [
    "Siracusa"
   ],
+  "ente": "Comune di Melilli",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Comune di Melilli – Procedura di stabilizzazione di n. 1 Funzionario Amministrativo Specialista – Psicologo, ai sensi dell'art. 3, comma 5, del D.L. n. 44/2023",
+  "profilo": "Educativo/Sociale",
+  "studio": "Laurea",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-31",
+  "scad": "2027-02-01",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=2eb4a70a6a164ea4a3d379192407b5da",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "0f7a3a57-db3c-4fbf-93d5-f9382cac1d43"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Siracusa",
+  "province": [
+   "Siracusa"
+  ],
+  "ente": "Comune di Carlentini",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "INDIZIONE PROCEDURA CONCORSUALE PUBBLICA, PER ESAMI, PER LA COPERTURA A TEMPO PIENO E INDETERMINATO DI N. 3 POSTI NEL PROFILO PROFESSIONALE DI \"ISTRUTTORE TECNICO\" AREA DEGLI ISTRUTTORI.",
+  "profilo": "Tecnico",
+  "studio": "Diploma",
+  "studio_dedotto": true,
+  "posti": 3,
+  "pub": "2026-12-31",
+  "scad": "2027-01-30",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=625f616d00dc4a2987e20c77ae8f8604",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "e5d72471-ae9e-402a-9518-e75381e75f5e"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Enna",
+  "province": [
+   "Enna"
+  ],
+  "ente": "Comune di Troina",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "MOBILITA’ ESTERNA VOLONTARIA PER LA COPERTURA DI N. 1 POSTO DI EDUCATORE – AREA FUNZIONARI ED E.Q. - COMUNE DI TROINA",
+  "profilo": "Educativo/Sociale",
+  "studio": "Laurea",
+  "studio_dedotto": true,
+  "posti": 1,
+  "pub": "2026-12-31",
+  "scad": "2027-01-30",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=05d3be9543dd46ffb5c8a577a8e52c1c",
+  "categoria": "Avvisi di mobilità",
+  "nota": "",
+  "media": [],
+  "studio_fonte": "nessun PDF allegato",
+  "analisi": 2
+ },
+ {
+  "prov": "Sicilia",
+  "province": [
+   "Sicilia"
+  ],
+  "ente": "Comune di Sinagra",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "AVVISO DI SELEZIONE INTERNA PER PROGRESSIONE VERTICALE IN DEROGA Funzionario tecnico PV 2026 C–D – Allegato 1 alla determinazione n. 721 del 18/12/2026",
+  "profilo": "Amministrativo",
+  "studio": "Vari",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-31",
+  "scad": "2027-02-01",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=17f5e6047b4742239dc1096c82951538",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "f41759e0-b1dd-41fe-bfc0-f4a976e358fc"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Sicilia",
+  "province": [
+   "Sicilia"
+  ],
+  "ente": "Comune di Sinagra",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "AVVISO DI SELEZIONE INTERNA PER PROGRESSIONE VERTICALE IN DEROGA Istruttore amministrativo e/o contabile PV 2026 B–C – Allegato 1 alla determinazione n. 720 del 18/12/2026",
+  "profilo": "Amministrativo",
+  "studio": "Diploma",
+  "studio_dedotto": false,
+  "posti": 2,
+  "pub": "2026-12-31",
+  "scad": "2027-02-01",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=fc52372a904948ff97093d36c2d7be4d",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "a488f2f4-d1b4-44df-b2cf-e952c7e0eced"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Sicilia",
+  "province": [
+   "Sicilia"
+  ],
+  "ente": "Comune di Sinagra",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "AVVISO DI SELEZIONE INTERNA PER PROGRESSIONE VERTICALE IN DEROGA Operatore esperto addetto ai servizi generali e di supporto PV 2026 A–B – Allegato 1 alla determinazione n. 719 del 18/12/2026",
+  "profilo": "Vari profili",
+  "studio": "Licenza media",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-31",
+  "scad": "2027-02-01",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=7e2ffbd316ed4dfabe3603ea8863bac5",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "98776ba5-42ca-44ee-aec8-dca8ab51c8dc"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Enna",
+  "province": [
+   "Enna"
+  ],
+  "ente": "Azienda Sanitaria Provinciale di Enna",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Avviso pubblico finalizzato alla stabilizzazione del personale precario della Dirigenza Area Sanità",
+  "profilo": "Sanitario",
+  "studio": "Laurea",
+  "studio_dedotto": true,
+  "posti": 1,
+  "pub": "2026-12-31",
+  "scad": "2027-01-15",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=58d6f6ffe1b242ed924316b528e73165",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "555d3811-3a3f-48a3-9a6f-ab3b6b72dec4"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Sicilia",
+  "province": [
+   "Sicilia"
+  ],
+  "ente": "Azienda Sanitaria Provinciale di Enna",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Avviso pubblico finalizzato alla stabilizzazione del personale precario dell’Area del Comparto",
+  "profilo": "Tecnico",
+  "studio": "Diploma",
+  "studio_dedotto": true,
+  "posti": 1,
+  "pub": "2026-12-31",
+  "scad": "2027-01-14",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=14a49e7b9bd44007aff0eae9f7d6cd58",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "0ad18e68-cfcf-46d1-b45c-a27c453b275f"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Siracusa",
+  "province": [
+   "Siracusa"
+  ],
   "ente": "Comune di Priolo Gargallo",
   "regioni": [
    "Sicilia"
@@ -101,6 +307,524 @@
    "13dd3b50-9574-4007-b2a3-09eb6f7e2bb1"
   ],
   "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Siracusa",
+  "province": [
+   "Siracusa"
+  ],
+  "ente": "Comune di Buccheri",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "CONCORSO PUBBLICO PER OPERATORE ESPERTO TECNICO-MANUTENTIVO",
+  "profilo": "Tecnico",
+  "studio": "Licenza media",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-30",
+  "scad": "2027-01-30",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=88421abac9ce4a3295b885dbd3bc902b",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "71869277-a57c-4372-bd7f-3795a98fc0ae"
+  ],
+  "studio_fonte": "bando PDF (OCR)",
+  "analisi": 2
+ },
+ {
+  "prov": "Siracusa",
+  "province": [
+   "Siracusa"
+  ],
+  "ente": "Comune di Buccheri",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "CONCORSO PUBBLICO PER OPERATORE GENERICO (OPERAIO)",
+  "profilo": "Vari profili",
+  "studio": "Licenza media",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-30",
+  "scad": "2027-01-30",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=ca18b0ccfe614e9c946ba1056c40d8c5",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "4bfc2396-1393-4f56-8198-859fb2853897"
+  ],
+  "studio_fonte": "bando PDF (OCR)",
+  "analisi": 2
+ },
+ {
+  "prov": "Messina",
+  "province": [
+   "Messina"
+  ],
+  "ente": "Comune di Milazzo",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "BANDO DI MOBILITA' VOLONTARIA ESTERNA",
+  "profilo": "Vari profili",
+  "studio": "Licenza media",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-30",
+  "scad": "2027-01-29",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=ba23da9ba69646db87e4eaa2219f9ea0",
+  "categoria": "Avvisi di mobilità",
+  "nota": "",
+  "media": [
+   "3159d85e-5a92-4b96-b3cc-25d0f8d7eeb9"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Messina",
+  "province": [
+   "Messina"
+  ],
+  "ente": "Comune di Messina",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "AVVISO PER LA PRESENTAZIONE DELLA DOMANDA DI MOBILITÀ ESTERNA VOLONTARIA EX ART. 30 DEL D. LGS. N. 165/2001, FINALIZZATA ALL'ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI N. 1 DIRIGENTE CON PROFILO AMMINISTRATIVO.",
+  "profilo": "Amministrativo",
+  "studio": "Laurea",
+  "studio_dedotto": true,
+  "posti": 1,
+  "pub": "2026-12-30",
+  "scad": "2027-01-29",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=863bfc8be12f409f8888ed0f3a27a40f",
+  "categoria": "Avvisi di mobilità",
+  "nota": "",
+  "media": [
+   "20f9a89e-8003-478b-9420-fa3669e4888e"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Messina",
+  "province": [
+   "Messina"
+  ],
+  "ente": "Comune di Messina",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "AVVISO PER LA PRESENTAZIONE DELLA DOMANDA DI MOBILITÀ ESTERNA VOLONTARIA EX ART. 30 DEL D. LGS. N. 165/2001, FINALIZZATA ALL'ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI N. 1 DIRIGENTE CON PROFILO FINANZIARIO",
+  "profilo": "Contabile",
+  "studio": "Laurea",
+  "studio_dedotto": true,
+  "posti": 1,
+  "pub": "2026-12-30",
+  "scad": "2027-01-29",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=86222c257f9d4ddb8f30bc4ea7e2f91e",
+  "categoria": "Avvisi di mobilità",
+  "nota": "",
+  "media": [
+   "af74cbd2-f74c-4c85-89fa-cfe9fa1f442d"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Messina",
+  "province": [
+   "Messina"
+  ],
+  "ente": "Comune di San Fratello",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "BANDO PUBBLICO DI CONCORSO PUBBLICO PER ESAMI, CON EVENTUALE PRESELEZIONE, PER LA COPERTURA A TEMPO PART TIME (18 ORE SETTIMANALI) ED INDETERMINATO DI N. 2 POSTI “AREA DEGLI OPERATORI ESPERTI - Conduttore di macchine operatrici complesse – Autista di scuolabus e mezzi pesanti” - COMPARTO FUNZIONI LOCALI.",
+  "profilo": "Vari profili",
+  "studio": "Vari",
+  "studio_dedotto": false,
+  "posti": 2,
+  "pub": "2026-12-30",
+  "scad": "2027-01-14",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=e514a741a56f43df8a8ad5e3014638a3",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "b05de35d-a5d2-46ec-bae0-97db4959d2ef"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Sicilia",
+  "province": [
+   "Sicilia"
+  ],
+  "ente": "Istituto Nazionale di Geofisica e Vulcanologia - INGV",
+  "regioni": [
+   "Toscana",
+   "Emilia Romagna",
+   "Lombardia",
+   "Lazio",
+   "Campania",
+   "Sicilia"
+  ],
+  "fuori_sicilia": true,
+  "titolo": "Bando di concorso, per titoli e colloquio, riservato al personale in possesso dei requisiti di cui all’articolo 1, commi 312-315 della legge 30 dicembre 2025, n. 199, per l’assunzione a tempo indeterminato a tempo pieno di n. 8 (otto) unità nel profilo professionale di Tecnologo – III livello retributivo presso l’Istituto Nazionale di Geofisica e Vulcanologia (INGV) da destinare a varie sedi dell’Istituto - 8TEC-STAB-VS-12-2026 PROFILO A.",
+  "profilo": "Contabile",
+  "studio": "Vari",
+  "studio_dedotto": false,
+  "posti": 3,
+  "pub": "2026-12-30",
+  "scad": "2027-01-29",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a8fc30249fe04d3782e05b57385f5ecc",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "5c191d08-35ca-4312-b55e-bc21e192abac"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Sicilia",
+  "province": [
+   "Sicilia"
+  ],
+  "ente": "Istituto Nazionale di Geofisica e Vulcanologia - INGV",
+  "regioni": [
+   "Toscana",
+   "Campania",
+   "Emilia Romagna",
+   "Lombardia",
+   "Lazio",
+   "Sicilia"
+  ],
+  "fuori_sicilia": true,
+  "titolo": "Bando di concorso, per titoli e colloquio, riservato al personale in possesso dei requisiti di cui all’articolo 1, commi 312-315 della legge 30 dicembre 2025, n. 199, per l’assunzione a tempo indeterminato a tempo pieno di n. 8 (otto) unità nel profilo professionale di Tecnologo – III livello retributivo presso l’Istituto Nazionale di Geofisica e Vulcanologia (INGV) da destinare a varie sedi dell’Istituto - 8TEC-STAB-VS-12-2026 PROFILO B.",
+  "profilo": "Contabile",
+  "studio": "Vari",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-30",
+  "scad": "2027-01-29",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=c3f1bf77d6014fc7843e4208a7c0a0ec",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "d2153596-ef0a-47a0-ac81-441fb9eef15e"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Sicilia",
+  "province": [
+   "Sicilia"
+  ],
+  "ente": "Istituto Nazionale di Geofisica e Vulcanologia - INGV",
+  "regioni": [
+   "Emilia Romagna",
+   "Toscana",
+   "Lombardia",
+   "Sicilia",
+   "Campania",
+   "Lazio"
+  ],
+  "fuori_sicilia": true,
+  "titolo": "Bando di concorso, per titoli e colloquio, riservato al personale in possesso dei requisiti di cui all’articolo 1, commi 312-315 della legge 30 dicembre 2025, n. 199, per l’assunzione a tempo indeterminato a tempo pieno di n. 8 (otto) unità nel profilo professionale di Tecnologo – III livello retributivo presso l’Istituto Nazionale di Geofisica e Vulcanologia (INGV) da destinare a varie sedi dell’Istituto - 8TEC-STAB-VS-12-2026 PROFILO C.",
+  "profilo": "Contabile",
+  "studio": "Vari",
+  "studio_dedotto": false,
+  "posti": 2,
+  "pub": "2026-12-30",
+  "scad": "2027-01-29",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=58a9c6e9d1fa4c93921d14226e05bbc0",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "dc5fbe86-0e45-4b95-b94c-794e7b495370"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Sicilia",
+  "province": [
+   "Sicilia"
+  ],
+  "ente": "Istituto Nazionale di Geofisica e Vulcanologia - INGV",
+  "regioni": [
+   "Lombardia",
+   "Lazio",
+   "Toscana",
+   "Campania",
+   "Sicilia",
+   "Emilia Romagna"
+  ],
+  "fuori_sicilia": true,
+  "titolo": "Bando di concorso, per titoli e colloquio, riservato al personale in possesso dei requisiti di cui all’articolo 1, commi 312-315 della legge 30 dicembre 2025, n. 199, per l’assunzione a tempo indeterminato a tempo pieno di n. 8 (otto) unità nel profilo professionale di Tecnologo – III livello retributivo presso l’Istituto Nazionale di Geofisica e Vulcanologia (INGV) da destinare a varie sedi dell’Istituto - 8TEC-STAB-VS-12-2026 PROFILO D.",
+  "profilo": "Contabile",
+  "studio": "Vari",
+  "studio_dedotto": false,
+  "posti": 2,
+  "pub": "2026-12-30",
+  "scad": "2027-01-29",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=aeef67659b36499cb3b9cbbe8a23b933",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "d5577582-a252-4065-a097-335fc9fa418f"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Sicilia",
+  "province": [
+   "Sicilia"
+  ],
+  "ente": "Istituto Nazionale di Geofisica e Vulcanologia - INGV",
+  "regioni": [
+   "Emilia Romagna",
+   "Sicilia",
+   "Campania",
+   "Toscana",
+   "Lazio",
+   "Lombardia"
+  ],
+  "fuori_sicilia": true,
+  "titolo": "Bando di concorso, per titoli e colloquio, riservato al personale in possesso dei requisiti di cui all’articolo 1, commi 312-315 della legge 30 dicembre 2025, n. 199, per l’assunzione a tempo indeterminato a tempo pieno di n. 9 (nove) unità nel profilo professionale di Ricercatore – III livello retributivo presso l’Istituto Nazionale di Geofisica e Vulcanologia (INGV) da destinare a varie sedi dell’Istituto - 9RIC-STAB-VS-12-2026 PROFILO A.",
+  "profilo": "Contabile",
+  "studio": "Vari",
+  "studio_dedotto": false,
+  "posti": 2,
+  "pub": "2026-12-30",
+  "scad": "2027-01-29",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=7545ad666a704f6cb7740354bdee5026",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "7dc04014-9d43-4c3e-8061-383b177edb4b"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Sicilia",
+  "province": [
+   "Sicilia"
+  ],
+  "ente": "Istituto Nazionale di Geofisica e Vulcanologia - INGV",
+  "regioni": [
+   "Sicilia",
+   "Lazio",
+   "Emilia Romagna",
+   "Campania",
+   "Toscana",
+   "Lombardia"
+  ],
+  "fuori_sicilia": true,
+  "titolo": "Bando di concorso, per titoli e colloquio, riservato al personale in possesso dei requisiti di cui all’articolo 1, commi 312-315 della legge 30 dicembre 2025, n. 199, per l’assunzione a tempo indeterminato a tempo pieno di n. 9 (nove) unità nel profilo professionale di Ricercatore – III livello retributivo presso l’Istituto Nazionale di Geofisica e Vulcanologia (INGV) da destinare a varie sedi dell’Istituto - 9RIC-STAB-VS-12-2026 PROFILO B.",
+  "profilo": "Contabile",
+  "studio": "Vari",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-30",
+  "scad": "2027-01-29",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=3ef88431c63f4a37a29c7e2adce451df",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "525f8b82-e621-458e-a0c0-3677af52c463"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Sicilia",
+  "province": [
+   "Sicilia"
+  ],
+  "ente": "Istituto Nazionale di Geofisica e Vulcanologia - INGV",
+  "regioni": [
+   "Emilia Romagna",
+   "Campania",
+   "Sicilia",
+   "Lombardia",
+   "Toscana",
+   "Lazio"
+  ],
+  "fuori_sicilia": true,
+  "titolo": "Bando di concorso, per titoli e colloquio, riservato al personale in possesso dei requisiti di cui all’articolo 1, commi 312-315 della legge 30 dicembre 2025, n. 199, per l’assunzione a tempo indeterminato a tempo pieno di n. 9 (nove) unità nel profilo professionale di Ricercatore – III livello retributivo presso l’Istituto Nazionale di Geofisica e Vulcanologia (INGV) da destinare a varie sedi dell’Istituto - 9RIC-STAB-VS-12-2026 PROFILO C.",
+  "profilo": "Contabile",
+  "studio": "Vari",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-30",
+  "scad": "2027-01-29",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=ceee23af8ddd485a990ac01cf893ac8c",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "d7329795-2434-4e67-88dc-6e19fe7a039a"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Sicilia",
+  "province": [
+   "Sicilia"
+  ],
+  "ente": "Istituto Nazionale di Geofisica e Vulcanologia - INGV",
+  "regioni": [
+   "Sicilia",
+   "Toscana",
+   "Campania",
+   "Emilia Romagna",
+   "Lazio",
+   "Lombardia"
+  ],
+  "fuori_sicilia": true,
+  "titolo": "Bando di concorso, per titoli e colloquio, riservato al personale in possesso dei requisiti di cui all’articolo 1, commi 312-315 della legge 30 dicembre 2025, n. 199, per l’assunzione a tempo indeterminato a tempo pieno di n. 9 (nove) unità nel profilo professionale di Ricercatore – III livello retributivo presso l’Istituto Nazionale di Geofisica e Vulcanologia (INGV) da destinare a varie sedi dell’Istituto - 9RIC-STAB-VS-12-2026 PROFILO D.",
+  "profilo": "Contabile",
+  "studio": "Vari",
+  "studio_dedotto": false,
+  "posti": 2,
+  "pub": "2026-12-30",
+  "scad": "2027-01-29",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=8d9b4d5d550b4c2ea57d471d9c2e350a",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "1c564a92-dcc8-42f9-bb1b-88d10c948fed"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Sicilia",
+  "province": [
+   "Sicilia"
+  ],
+  "ente": "Istituto Nazionale di Geofisica e Vulcanologia - INGV",
+  "regioni": [
+   "Sicilia",
+   "Toscana",
+   "Lazio",
+   "Emilia Romagna",
+   "Campania",
+   "Lombardia"
+  ],
+  "fuori_sicilia": true,
+  "titolo": "Bando di concorso, per titoli e colloquio, riservato al personale in possesso dei requisiti di cui all’articolo 1, commi 312-315 della legge 30 dicembre 2025, n. 199, per l’assunzione a tempo indeterminato a tempo pieno di n. 9 (nove) unità nel profilo professionale di Ricercatore – III livello retributivo presso l’Istituto Nazionale di Geofisica e Vulcanologia (INGV) da destinare a varie sedi dell’Istituto - 9RIC-STAB-VS-12-2026 PROFILO E.",
+  "profilo": "Contabile",
+  "studio": "Vari",
+  "studio_dedotto": false,
+  "posti": 2,
+  "pub": "2026-12-30",
+  "scad": "2027-01-29",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=4f09b5e53d66432da155c178044eb5ff",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "93af891d-9629-4347-a74e-266341c586f9"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Sicilia",
+  "province": [
+   "Sicilia"
+  ],
+  "ente": "Istituto Nazionale di Geofisica e Vulcanologia - INGV",
+  "regioni": [
+   "Emilia Romagna",
+   "Sicilia",
+   "Lombardia",
+   "Campania",
+   "Lazio",
+   "Toscana"
+  ],
+  "fuori_sicilia": true,
+  "titolo": "Bando di concorso, per titoli e colloquio, riservato al personale in possesso dei requisiti di cui all’articolo 1, commi 312-315 della legge 30 dicembre 2025, n. 199, per l’assunzione a tempo indeterminato a tempo pieno di n. 9 (nove) unità nel profilo professionale di Ricercatore – III livello retributivo presso l’Istituto Nazionale di Geofisica e Vulcanologia (INGV) da destinare a varie sedi dell’Istituto - 9RIC-STAB-VS-12-2026 PROFILO F.",
+  "profilo": "Contabile",
+  "studio": "Vari",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-30",
+  "scad": "2027-01-29",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=b7a5bd7aa09e497f8c63479a0838e635",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "46799e69-f33b-4ac3-832b-4fce102d6c64"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Agrigento",
+  "province": [
+   "Agrigento"
+  ],
+  "ente": "Comune di Favara",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "COMUNE DI FAVARA bando di concorso",
+  "profilo": "Amministrativo",
+  "studio": "Laurea",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-30",
+  "scad": "2027-01-19",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=7bd1ec8e4b9440c3967f98963a119b04",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "d7f1ffdf-4def-4bc6-a29e-14084b02cbc7"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Messina",
+  "province": [
+   "Messina"
+  ],
+  "ente": "Comune di Giardini Naxos",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Comune di Giardini Naxos",
+  "profilo": "Contabile",
+  "studio": "Laurea",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-30",
+  "scad": "2027-01-18",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=1a95e6fec6ae4793a25cfcecf3696b95",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "444326ae-645d-41fd-95f7-92447c4a2bec"
+  ],
+  "studio_fonte": "bando PDF (OCR)",
   "analisi": 2
  },
  {
@@ -2263,7 +2987,7 @@
   "studio_dedotto": true,
   "posti": 1,
   "pub": "2026-12-17",
-  "scad": "2026-12-31",
+  "scad": "2027-01-15",
   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=8de031105b514092b7eb4d4b3cc3b9a3",
   "categoria": "Avvisi di mobilità",
   "nota": "",
@@ -2289,7 +3013,7 @@
   "studio_dedotto": true,
   "posti": 1,
   "pub": "2026-12-17",
-  "scad": "2026-12-31",
+  "scad": "2027-01-15",
   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=0dff553ee3f2480bbb407a6e4540232d",
   "categoria": "Avvisi di mobilità",
   "nota": "",
