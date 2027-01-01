@@ -206,6 +206,370 @@
   "analisi": 2
  },
  {
+  "prov": "Messina",
+  "province": [
+   "Messina"
+  ],
+  "ente": "Comune di Sant'Agata di Militello",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "COMUNE DI SANT'AGATA DI MILITELLO - BANDO DI CONCORSO PER LA COPERTURA DI N. 2 POSTI A TEMPO PIENO ED INDETERMINATO DA INQUADRARE AREA DEI FUNZIONARI E DELL'ELEVATA QUALIFICAZIONE (EX CAT. D) EDUCATORE ASILO NIDO -MEDIANTE CONCORSO PER TITOLI ED ESAMI",
+  "profilo": "Educativo/Sociale",
+  "studio": "Laurea",
+  "studio_dedotto": true,
+  "posti": 2,
+  "pub": "2026-12-31",
+  "scad": "2027-01-16",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=4fa032b5097346be88ff90d563e433b0",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "7765c2e4-177c-4287-8260-cc618d11a0a2"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Messina",
+  "province": [
+   "Messina"
+  ],
+  "ente": "Comune di Sant'Agata di Militello",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "COMUNE DI SANT'AGATA DI MILITELLO - CONCORSO PER LA COPERTURA DI N. 1 POSTO A TEMPO PIENO ED DETERMINATO per anni tre DA INQUADRARE AREA DEI FUNZIONARI E DELL'ELEVATA QUALIFICAZIONE - ASSISTENTE SOCIALE -MEDIANTE CONCORSO PER TITOLI E PROVA ORALE",
+  "profilo": "Educativo/Sociale",
+  "studio": "Laurea",
+  "studio_dedotto": true,
+  "posti": 1,
+  "pub": "2026-12-31",
+  "scad": "2027-01-16",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=191b77dd663348bebdbb1ea8c3011528",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "a8638baf-e2c9-45f3-bb84-52d707b856ed"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Catania",
+  "province": [
+   "Catania"
+  ],
+  "ente": "Comune di Pedara",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Avviso di selezione interna per progressione verticale ordinaria tra aree, ai sensi dell’art. 52, comma 1-bis, del D.Lgs. n. 165/2001 dell’art. 13 del CCNL Funzioni Locali del 23/02/2026, per la copertura di n. 1 posto a tempo pieno e indeterminato nell’Area dei Funzionari e dell’Elevata Qualificazione (ex Cat. D), profilo professionale di Funzionario di Vigilanza – Area Vigilanza.",
+  "profilo": "Amministrativo",
+  "studio": "Laurea",
+  "studio_dedotto": true,
+  "posti": 1,
+  "pub": "2026-12-31",
+  "scad": "2027-01-30",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=734f59241ff14ae293dee668b4ed487a",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "73b3c93d-05c6-4b49-a3d6-3d7a2ab1006a"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Catania",
+  "province": [
+   "Catania"
+  ],
+  "ente": "Comune di Giarre",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "APPROVAZIONE AVVISO DI MANIFESTAZIONE DI INTERESSE PER LA INDIVIDUAZIONE DI GRADUATORIE IN CORSO DI VALIDITÀ DA UTILIZZARE MEDIANTE SCORRIMENTO, PREVIO ACCORDO CON LE AMMINISTRAZIONI CHE LE DETENGONO, PER L’ASSUNZIONE DI N. 1 FUNZIONARIO AMMINISTRATIVO (AREA DEI FUNZIONARI E DELL’ELEVATA QUALIFICAZIONE, EX CAT. D",
+  "profilo": "Amministrativo",
+  "studio": "Laurea",
+  "studio_dedotto": true,
+  "posti": 1,
+  "pub": "2026-12-31",
+  "scad": "2027-01-19",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=0dc7ed6c7cd640d89fc5fa36b14a4ff2",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "c0676753-3d1a-4f40-9647-09ea158927d2"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Ragusa",
+  "province": [
+   "Ragusa"
+  ],
+  "ente": "Comune di Ragusa",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "PROCEDURA DI MOBILITÀ VOLONTARIA PER LA COPERTURA, AI SENSI DELL'ART. 30 DEL D. LGS. 30 MARZO 2001, N. 165 E DELL'ART. 42 DEL R.O.U.S., DI N. 1 (UNO) POSTO DI “DIRIGENTE CONTABILE” DA DESTINARE AL SETTORE II, PIANIFICAZIONE RISORSE FINANZIARIE",
+  "profilo": "Contabile",
+  "studio": "Laurea",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-31",
+  "scad": "2027-01-30",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=6d473c6cce7b4e5182c6fff0e062d3a8",
+  "categoria": "Avvisi di mobilità",
+  "nota": "",
+  "media": [
+   "af8f0a7e-8ecf-44a9-b4d4-344f65e09182"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Sicilia",
+  "province": [
+   "Sicilia"
+  ],
+  "ente": "Comune di Mascalucia",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "AVVISO DI MOBILITÀ VOLONTARIA ESTERNA, A TEMPO PARZIALE (18 ore) E INDETERMINATO, PER LA COPERTURA DI N. 1 POSTO DI FUNZIONARIO TECNICO INFORMATICO - FUNZIONARI ED E.Q., EX CAT. D",
+  "profilo": "Tecnico",
+  "studio": "Laurea",
+  "studio_dedotto": true,
+  "posti": 1,
+  "pub": "2026-12-31",
+  "scad": "2027-02-01",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=881bbbe88d434b9299013cd9dd19882f",
+  "categoria": "Avvisi di mobilità",
+  "nota": "",
+  "media": [
+   "57e3af57-1701-4fd4-ab74-185f63ddfb18"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Siracusa",
+  "province": [
+   "Siracusa"
+  ],
+  "ente": "Comune di Siracusa",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "MANIFESTAZIONE DI INTERESSE PER IDONEI IN GRADUATORIE DI CONCORSI PUBBLICI IN CORSO DI VALIDITÀ - N. 2 UNITÀ DI ISTRUTTORE AMMINISTRATIVO – AREA DEGLI ISTRUTTORI - A TEMPO INDETERMINATO E PIENO",
+  "profilo": "Amministrativo",
+  "studio": "Diploma",
+  "studio_dedotto": false,
+  "posti": 2,
+  "pub": "2026-12-31",
+  "scad": "2027-02-01",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=daf26f3b80e14d07bcececf0d8246d22",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "d3f1f15b-352a-49ef-b2b4-3e6cf2663cba"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Siracusa",
+  "province": [
+   "Siracusa"
+  ],
+  "ente": "Comune di Siracusa",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "MANIFESTAZIONE DI INTERESSE PER IDONEI IN GRADUATORIE DI CONCORSI PUBBLICI IN CORSO DI VALIDITÀ - N. 3 UNITÀ DI FUNZIONARIO TECNICO – AREA DEI FUNZIONARI A TEMPO INDETERMINATO E PIENO",
+  "profilo": "Tecnico",
+  "studio": "Laurea",
+  "studio_dedotto": false,
+  "posti": 3,
+  "pub": "2026-12-31",
+  "scad": "2027-02-01",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=b9d36e326399468db67d2e8228fa0f71",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "e86bf6fc-5115-4008-a306-6b375c73def4"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Siracusa",
+  "province": [
+   "Siracusa"
+  ],
+  "ente": "Comune di Siracusa",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "Mobilità ex art. 30 d. lgs. 165/2001 - n. 2 posti di Istruttore amministrativo",
+  "profilo": "Amministrativo",
+  "studio": "Diploma",
+  "studio_dedotto": true,
+  "posti": 2,
+  "pub": "2026-12-31",
+  "scad": "2027-02-01",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=983acb06a5314d988dc40a215215a34c",
+  "categoria": "Avvisi di mobilità",
+  "nota": "",
+  "media": [
+   "c9ac0069-b331-4740-8bca-8e9e9935ef67"
+  ],
+  "studio_fonte": "bando PDF (nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
+  "prov": "Siracusa",
+  "province": [
+   "Siracusa"
+  ],
+  "ente": "Comune di Siracusa",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "PROCEDURA COMPARATIVA DI PROGRESSIONE VERTICALE RISERVATA AL PERSONALE INTERNO N. 1 POSTO DI FUNZIONARIO TECNICO AREA FUNZIONARI – EX CATEGORIA D A TEMPO PIENO E INDETERMINATO",
+  "profilo": "Tecnico",
+  "studio": "Laurea",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-31",
+  "scad": "2027-02-01",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=0ad1ca7d5c0443ab82d14fb7377bb4e2",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "47884143-72cd-4cbd-8cb6-28a3001ee01f"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Siracusa",
+  "province": [
+   "Siracusa"
+  ],
+  "ente": "Comune di Siracusa",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "PROCEDURA COMPARATIVA DI PROGRESSIONE VERTICALE RISERVATA AL PERSONALE INTERNO N. 2 POSTI DI ISTRUTTORE CONTABILE AREA ISTRUTTORI – EX CATEGORIA C A TEMPO PIENO E INDETERMINATO",
+  "profilo": "Contabile",
+  "studio": "Diploma",
+  "studio_dedotto": false,
+  "posti": 2,
+  "pub": "2026-12-31",
+  "scad": "2027-02-01",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=6c6cf109e52748eeb1b9c472b28443ea",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "4f4e2605-5f05-4afd-a2db-2e222ee3383f"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Siracusa",
+  "province": [
+   "Siracusa"
+  ],
+  "ente": "Comune di Siracusa",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "PROCEDURA COMPARATIVA DI PROGRESSIONE VERTICALE RISERVATA AL PERSONALE INTERNO N. 8 POSTI DI ISTRUTTORE AMMINISTRATIVO AREA ISTRUTTORI – EX CATEGORIA C A TEMPO PIENO E INDETERMINATO",
+  "profilo": "Amministrativo",
+  "studio": "Diploma",
+  "studio_dedotto": false,
+  "posti": 8,
+  "pub": "2026-12-31",
+  "scad": "2027-02-01",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9cd3ae16b03b48598431f2d69786c17f",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "f4c88bbb-ad1f-41e7-9739-442cb8c45fd3"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Messina",
+  "province": [
+   "Messina"
+  ],
+  "ente": "Comune di Raccuja",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "CONCORSO PUBBLICO, PER ESAMI, PER LA COPERTURA A TEMPO PARZIALE E INDETERMINATO DI UN POSTO DI “OPERATORE ESPERTO” - AREA DEGLI OPERATORI ESPERTI –CCNL FUNZIONI LOCALI - COMUNE DI RACCUJA",
+  "profilo": "Tecnico",
+  "studio": "Vari",
+  "studio_dedotto": false,
+  "posti": 1,
+  "pub": "2026-12-31",
+  "scad": "2027-01-22",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=b631251e781e431ca1701f1d521d35fd",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "fab3466d-216a-4107-a761-6d17e48b672e"
+  ],
+  "studio_fonte": "bando PDF",
+  "analisi": 2
+ },
+ {
+  "prov": "Catania",
+  "province": [
+   "Catania"
+  ],
+  "ente": "Comune di Pedara",
+  "regioni": [
+   "Sicilia"
+  ],
+  "fuori_sicilia": false,
+  "titolo": "AVVIO PROCEDURA DI STABILIZZAZIONE A TEMPO PARZIALE E INDETER-MINATO, PREVIA PROCEDURA SELETTIVA PER TITOLI E COLLOQUIO RISER-VATA A N.4 ASU IN ATTIVITÀ PRESSO L'ENTE, AI SENSI DELL'ART. 10, COM-MA 3, DELLA L.R. SICILIA 16 GENNAIO 2024, N. 1, COME MODIFICATO DALL'ART. 8 DELLA L.R. SICILIA 28 MAGGIO 2026, N. 13. APPROVAZIONE AVVISO E SCHEMA DI DOMANDA.",
+  "profilo": "Amministrativo",
+  "studio": "Diploma",
+  "studio_dedotto": true,
+  "posti": 4,
+  "pub": "2026-12-31",
+  "scad": "2027-01-10",
+  "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=17e6bcdb23484da3abe9b317175f316a",
+  "categoria": "Concorso",
+  "nota": "",
+  "media": [
+   "603ea873-d7c9-47e2-a872-9b0079aec561"
+  ],
+  "studio_fonte": "bando PDF (OCR, nessun titolo trovato)",
+  "analisi": 2
+ },
+ {
   "prov": "Siracusa",
   "province": [
    "Siracusa"
